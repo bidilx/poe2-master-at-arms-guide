@@ -22,31 +22,31 @@ window.POE2_BUILD_DATA = {
         "Lv.31 산산조각(Sunder) 해금 전까지, 실제 1~2등급 미가공 보조 젬만으로 구성하는 실전 액트 1~2 세팅입니다. 듀얼리스트(Duelist)로 미가공 스킬 젬을 깎을 때 좌측 무기 탭에서 '철퇴(Mace)'를 선택하세요.",
       gemSetups: [
         {
-          role: "Lv.1+ · 맵핑 기절 유발 (1등급 보조 젬)",
+          role: "Lv.1+ · 맵핑 기절 유발 (1등급 보조 젬 · 강타 전용)",
           gems: [
             { name: "몰려오는 강타(Rolling Slam)", type: "str", main: true },
-            { name: "전쟁의 주먹 I(Fist of War I)", type: "str" },
-            { name: "빠른 공격 I(Rapid Attacks I)", type: "dex" }
+            { name: "포악함 I(Brutality I)", type: "str" },
+            { name: "전쟁의 주먹 I(Fist of War I)", type: "str" }
           ],
-          note: "미가공 스킬 젬(1레벨) + 미가공 보조 젬(1레벨)으로 Lv.1부터 바로 세팅 가능합니다. 2등급 보조 젬이 나오면 기절 I(Stun I) 또는 여진 I(Aftershock I)로 취향껏 교체하세요."
+          note: "몰려오는 강타(Rolling Slam)는 '강타(Slam)' 스킬이므로 타격 전용인 충돌 충격파는 장착되지 않습니다. 1등급 추천인 포악함 I + 전쟁의 주먹 I를 끼우고, 2등급 해금 시 기절 I(Stun I)이나 기세(Momentum)로 취향껏 조율하세요."
         },
         {
-          role: "Lv.1+ · 기절 마무리 광역 폭발 (1등급 보조 젬)",
+          role: "Lv.1+ · 기절 마무리 광역 폭발 (1등급 보조 젬 · 타격 전용)",
           gems: [
             { name: "뼈 박살(Boneshatter)", type: "str", main: true },
             { name: "충돌 충격파(Impact Shockwave)", type: "str" },
-            { name: "범위 확대 I(Magnified Area I)", type: "int" }
+            { name: "처형 I(Execute I)", type: "str" }
           ],
-          note: "적 머리 위에 기절 준비(Primed for Stun) 표시가 뜨면 즉시 사용해 화면 전체를 정리합니다. (보조 젬 창에서 '추천 젬만 보기'를 해제하면 모두 선택 가능)"
+          note: "뼈 박살(Boneshatter)은 '근접 타격(Strike)' 스킬이라 충돌 충격파(Impact Shockwave)가 정상 장착됩니다. 기절 준비(Primed for Stun) 상태의 적을 마무리해 충격파로 광역 정리합니다."
         },
         {
           role: "Lv.1+ · 보스 평타 & 격노 수급 (무기 기본 스킬)",
           gems: [
             { name: "철퇴 타격(Mace Strike)", type: "str", main: true },
-            { name: "포악함 I(Brutality I)", type: "str" },
+            { name: "빠른 공격 I(Rapid Attacks I)", type: "dex" },
             { name: "격노 I(Rage I)", type: "str" }
           ],
-          note: "철퇴 장착 시 기본 제공되는 철퇴 타격(Mace Strike)은 마나 소모가 0이고 공속이 빠릅니다. 보스전에서 격노(Rage)를 쌓고 마나를 아끼는 핵심 스킬입니다."
+          note: "철퇴 장착 시 기본 제공되는 철퇴 타격(Mace Strike)에 빠른 공격 I + 격노 I를 끼우면 보스전에서 마나 소모 없이 빠르게 격노(Rage)를 쌓을 수 있습니다."
         },
         {
           role: "Lv.6+ / Lv.10+ / Lv.22+ · 순차 추가 스킬",
@@ -70,7 +70,7 @@ window.POE2_BUILD_DATA = {
         "생명력(Life)과 힘(Strength) 노드를 챙겨 2막 보스전 생존력 확보"
       ],
       checklist: [
-        "Lv.1: 몰려오는 강타 + 뼈 박살 + 철퇴 타격(포악함 I·격노 I) 1등급 보조 젬 세팅",
+        "Lv.1: 몰려오는 강타(포악함 I·전쟁의 주먹 I) + 뼈 박살(충돌 충격파·처형 I) + 철퇴 타격(빠른 공격 I·격노 I) 세팅",
         "Lv.6~10: 지옥불 함성·방어구 파괴자 추가 및 정신력 30 확보 후 재의 전령(Herald of Ash) 활성화",
         "상점 갱신마다 물리 피해(Physical Damage)가 높은 최신 티어 양손 철퇴(Two Hand Mace) 교체",
         "액트 2 세케마의 시련(Trial of the Sekhemas) 클리어 → 마스터 앳 암즈(Master at Arms) 1차 전직(다재다능한 대가)"
