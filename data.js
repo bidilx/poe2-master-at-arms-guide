@@ -16,73 +16,84 @@ window.POE2_BUILD_DATA = {
     {
       id: "step-1",
       shortLabel: "1단계",
-      levelRange: "Lv. 1 – 28 · 액트 1~2",
-      title: "초반 철퇴 스타터 & 기절 연계",
+      levelRange: "Lv. 1 – 30 · 액트 1~2",
+      title: "초반 철퇴 스타터 & 저레벨 젬 세팅",
       summary:
-        "산산조각(Sunder)을 배우기 전까지 몰려오는 강타(Rolling Slam)와 뼈 박살(Boneshatter)의 기절 폭발 연계로 액트 1~2를 빠르게 돌파하는 구간입니다.",
+        "Lv.31 산산조각(Sunder) 해금 전까지, 실제 1~2등급 미가공 보조 젬만으로 구성하는 실전 액트 1~2 세팅입니다. 듀얼리스트(Duelist)로 미가공 스킬 젬을 깎을 때 좌측 무기 탭에서 '철퇴(Mace)'를 선택하세요.",
       gemSetups: [
         {
-          role: "초반 맵핑 · 기절 유발",
+          role: "Lv.1+ · 맵핑 기절 유발 (1등급 보조 젬)",
           gems: [
             { name: "몰려오는 강타(Rolling Slam)", type: "str", main: true },
-            { name: "묵직한 휘두르기(Heavy Swing)", type: "str" },
-            { name: "충돌 충격파(Impact Shockwave)", type: "str" }
+            { name: "전쟁의 주먹 I(Fist of War I)", type: "str" },
+            { name: "빠른 공격 I(Rapid Attacks I)", type: "dex" }
           ],
-          note: "첫 타격으로 적의 기절 게이지를 채운 뒤, 두 번째 타격 전 구르기(Dodge Roll)로 캔슬하거나 뼈 박살(Boneshatter)로 마무리합니다."
+          note: "미가공 스킬 젬(1레벨) + 미가공 보조 젬(1레벨)으로 Lv.1부터 바로 세팅 가능합니다. 2등급 보조 젬이 나오면 기절 I(Stun I) 또는 여진 I(Aftershock I)로 취향껏 교체하세요."
         },
         {
-          role: "기절 마무리 · 광역 폭발",
+          role: "Lv.1+ · 기절 마무리 광역 폭발 (1등급 보조 젬)",
           gems: [
             { name: "뼈 박살(Boneshatter)", type: "str", main: true },
-            { name: "범위 확대(Magnified Area)", type: "int" },
-            { name: "근접 전투(Close Combat)", type: "dex" }
+            { name: "충돌 충격파(Impact Shockwave)", type: "str" },
+            { name: "범위 확대 I(Magnified Area I)", type: "int" }
           ],
-          note: "적 머리 위에 기절 준비(Primed for Stun) 표시가 뜨면 즉시 사용해 화면 전체를 정리합니다."
+          note: "적 머리 위에 기절 준비(Primed for Stun) 표시가 뜨면 즉시 사용해 화면 전체를 정리합니다. (보조 젬 창에서 '추천 젬만 보기'를 해제하면 모두 선택 가능)"
         },
         {
-          role: "함성 · 초반 버프",
+          role: "Lv.1+ · 보스 평타 & 격노 수급 (무기 기본 스킬)",
+          gems: [
+            { name: "철퇴 타격(Mace Strike)", type: "str", main: true },
+            { name: "포악함 I(Brutality I)", type: "str" },
+            { name: "격노 I(Rage I)", type: "str" }
+          ],
+          note: "철퇴 장착 시 기본 제공되는 철퇴 타격(Mace Strike)은 마나 소모가 0이고 공속이 빠릅니다. 보스전에서 격노(Rage)를 쌓고 마나를 아끼는 핵심 스킬입니다."
+        },
+        {
+          role: "Lv.6+ / Lv.10+ / Lv.22+ · 순차 추가 스킬",
           gems: [
             { name: "지옥불 함성(Infernal Cry)", type: "str", main: true },
-            { name: "재의 전령(Herald of Ash)", type: "spirit", main: true }
+            { name: "방어구 파괴자(Armour Breaker)", type: "str", main: true },
+            { name: "재의 전령(Herald of Ash)", type: "spirit", main: true },
+            { name: "도약 강타(Leap Slam)", type: "str", main: true }
           ],
-          note: "정신력(Spirit) 30을 확보하면 즉시 재의 전령(Herald of Ash)을 켜서 과잉살상 점화 폭발로 잡몹 정리 속도를 끌어올립니다."
+          note: "Lv.6(3레벨 젬): 지옥불 함성·방어구 파괴자 해금 → Lv.10(4레벨 정신력 젬, 액트 1 왕의 안개 퀘스트): 재의 전령(정신력 30) 활성화 → Lv.22(7레벨 젬): 도약 강타 이동기 추가."
         }
       ],
       rotation: [
-        "일반 팩: 몰려오는 강타(Rolling Slam) 1타로 기절 준비 상태를 만든 뒤, 뼈 박살(Boneshatter)로 충격파 연쇄 폭발.",
-        "보스전: 지옥불 함성(Infernal Cry) → 철퇴 타격(Mace Strike) 및 몰려오는 강타(Rolling Slam)로 강력 기절(Heavy Stun) 누적.",
-        "선딜이 긴 구간에서는 몰려오는 강타(Rolling Slam) 1타 후 회피 구르기로 후딜을 끊어 안전하게 포지셔닝."
+        "일반 팩(Lv.1~30): 몰려오는 강타(Rolling Slam) 1타로 기절 준비 상태를 만든 뒤, 뼈 박살(Boneshatter)로 충격파 연쇄 폭발.",
+        "보스전(Lv.6+): 방어구 파괴자(Armour Breaker) → 지옥불 함성(Infernal Cry) → 철퇴 타격(Mace Strike)으로 격노 수급 및 몰려오는 강타(Rolling Slam)로 강력 기절(Heavy Stun) 누적.",
+        "선딜이 긴 구간에서는 몰려오는 강타(Rolling Slam) 1타 직후 회피 구르기로 후딜을 끊어 안전하게 포지셔닝."
       ],
       passiveFocus: [
-        "듀얼리스트(Duelist) 시작 지점에서 근접 물리 피해, 양손 무기 피해, 공격 속도 노드 우선 확보",
-        "초반 명중률(Accuracy) 부족이 느껴지면 확고한 기술(Resolute Technique) 방향 또는 정확도 노드 보조",
+        "듀얼리스트(Duelist) 시작 지점에서 좌측 힘/철퇴 영역으로 이동: 박살(Smash) → 집요(Relentless) → 타쇄하는 평결(Crushing Verdict)",
+        "초반 명중률(Accuracy) 부족이 느껴지면 확고한 기술(Resolute Technique) 임시 채택 (Lv.31 산산조각 전환 시 해제)",
         "생명력(Life)과 힘(Strength) 노드를 챙겨 2막 보스전 생존력 확보"
       ],
       checklist: [
+        "Lv.1: 몰려오는 강타 + 뼈 박살 + 철퇴 타격(포악함 I·격노 I) 1등급 보조 젬 세팅",
+        "Lv.6~10: 지옥불 함성·방어구 파괴자 추가 및 정신력 30 확보 후 재의 전령(Herald of Ash) 활성화",
         "상점 갱신마다 물리 피해(Physical Damage)가 높은 최신 티어 양손 철퇴(Two Hand Mace) 교체",
-        "정신력(Spirit) 30 확보 후 재의 전령(Herald of Ash) 활성화",
-        "액트 2 세케마의 시련(Trial of the Sekhemas) 클리어 후 마스터 앳 암즈(Master at Arms) 1차 전직 완료",
-        "1차 전직 노드로 다재다능한 대가(Manifold Master) 선택 및 무기 세트 스킬 포인트 6점 배분"
+        "액트 2 세케마의 시련(Trial of the Sekhemas) 클리어 → 마스터 앳 암즈(Master at Arms) 1차 전직(다재다능한 대가)"
       ],
-      tip: "투별 빌드업 팁: 초반 철퇴 스킬은 공격 속도가 느려 답답할 수 있습니다. 1차 전직 다재다능한 대가(Manifold Master)를 찍으면 무술 무기 능력치 요구치가 20% 줄어들어 상위 철퇴를 훨씬 빠르게 장착할 수 있습니다."
+      tip: "저레벨 주의사항: 묵직한 휘두르기(Heavy Swing)는 4등급 보조 젬(Lv.45+)이고 근접 전투 I(Close Combat I)는 3등급 보조 젬이라 액트 1~2에서는 깎을 수 없습니다. 1단계에서는 반드시 1등급 보조 젬(전쟁의 주먹 I, 빠른 공격 I, 포악함 I, 격노 I, 충돌 충격파, 범위 확대 I) 위주로 세팅하세요!"
     },
     {
       id: "step-2",
       shortLabel: "2단계",
-      levelRange: "Lv. 29 – 55 · 액트 3~4",
+      levelRange: "Lv. 31 – 55 · 액트 3~4",
       title: "산산조각(Sunder) 전환 & 2차 전직",
       summary:
-        "9티어 스킬 젬 산산조각(Sunder)을 습득하는 시점부터 빌드의 정체성이 완성됩니다. 방어구 파괴(Armour Break)와 2차 전직 노드를 결합해 맵핑과 보스전 효율을 동시에 끌어올립니다.",
+        "Lv.31에 9레벨 미가공 스킬 젬으로 산산조각(Sunder)을 해금하는 시점부터 빌드의 정체성이 완성됩니다. 2~4등급 보조 젬(여진 I, 근접 전투 I, Lv.45+ 묵직한 휘두르기)을 순차 합류시킵니다.",
       gemSetups: [
         {
-          role: "메인 주력기 (무기 세트 I)",
+          role: "메인 주력기 (Lv.31+ · 무기 세트 I)",
           gems: [
             { name: "산산조각(Sunder)", type: "str", main: true },
-            { name: "전쟁의 주먹(Fist of War)", type: "str" },
-            { name: "묵직한 휘두르기(Heavy Swing)", type: "str" },
-            { name: "격변(Upheaval)", type: "str" }
+            { name: "전쟁의 주먹 I(Fist of War I)", type: "str" },
+            { name: "격변(Upheaval)", type: "str" },
+            { name: "여진 I(Aftershock I)", type: "str" }
           ],
-          note: "격변(Upheaval)으로 균열 갈래를 늘려 넓은 맵핑 범위를 확보하고, 전쟁의 주먹(Fist of War)으로 주기적 선대 증폭 화력을 챙깁니다."
+          note: "격변(Upheaval, 1등급)으로 균열 갈래를 늘리고, 여진 I(Aftershock I, 2등급)과 전쟁의 주먹 I(1등급)을 연결합니다. 4링크/Lv.45+ 도달 시 묵직한 휘두르기(Heavy Swing, 4등급)를 추가합니다."
         },
         {
           role: "방어구 파괴 · 보스 준비 (무기 세트 III)",
@@ -665,6 +676,9 @@ window.POE2_BUILD_DATA = {
     { cat: "skill", catLabel: "스킬 젬", ko: "지옥불 함성", en: "Infernal Cry", desc: "다음 공격에 화염 피해를 부여하고 함성 범위 내 적 처치 시 화염 폭발을 유발." },
     { cat: "skill", catLabel: "스킬 젬", ko: "도약 강타", en: "Leap Slam", desc: "철퇴 기반 이동기 겸 기절 유발 진입 스킬." },
 
+    { cat: "support", catLabel: "보조 젬", ko: "빠른 공격 I", en: "Rapid Attacks I", desc: "1등급 보조 젬. 보조 대상 공격 스킬의 공격 속도를 높여 초반 철퇴 선딜레이를 완화." },
+    { cat: "support", catLabel: "보조 젬", ko: "격노 I", en: "Rage I", desc: "1등급 보조 젬. 근접 명중 시 격노(Rage)를 획득해 보스전 화력을 빠르게 끌어올림." },
+    { cat: "support", catLabel: "보조 젬", ko: "기절 I", en: "Stun I", desc: "2등급 보조 젬. 기절 축적량을 증폭시켜 몰려오는 강타 → 뼈 박살 연계를 안정화." },
     { cat: "support", catLabel: "보조 젬", ko: "전쟁의 주먹", en: "Fist of War", desc: "일정 주기마다 강타 스킬에 선대의 힘 증폭(Ancestrally Boosted)을 부여해 피해와 범위 대폭 증가." },
     { cat: "support", catLabel: "보조 젬", ko: "여진", en: "Aftershock", desc: "직접 사용하는 강타 스킬에 추가 여진(Aftershock) 폭발 확률을 부여." },
     { cat: "support", catLabel: "보조 젬", ko: "격변", en: "Upheaval", desc: "산산조각(Sunder) 같은 균열 생성 스킬에 추가 균열 갈래를 생성해 맵핑 범위 확대." },
