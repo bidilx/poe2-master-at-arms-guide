@@ -23,6 +23,7 @@
       <nav class="top-nav" aria-label="주요 섹션">
         <a href="#overview" class="nav-link">빌드 개요</a>
         <a href="#steps" class="nav-link">단계별 공략</a>
+        <a href="#passive-tree" class="nav-link">패시브 트리</a>
         <a href="#ascendancy" class="nav-link">전직 노드</a>
         <a href="#gear" class="nav-link">장비 &amp; 옵션</a>
         <a href="#glossary" class="nav-link">공식 명칭 사전</a>
@@ -175,6 +176,22 @@
       <div id="stepContent" class="step-content-wrap"></div>
     </section>
 
+    <!-- Passive Skill Tree Order Section -->
+    <section id="passive-tree" class="section-block">
+      <div class="section-header">
+        <div>
+          <span class="section-eyebrow">PASSIVE SKILL TREE ORDER</span>
+          <h2 class="section-title">패시브 노드 찍는 순서 &amp; 경로 도식</h2>
+          <p class="section-sub">
+            레벨 구간별로 어떤 주요 패시브(Notable)와 핵심 패시브(Keystone)를 먼저 찍어야 하는지 도식 이미지와 번호 순서로 정리했습니다. 이미지를 클릭하면 크게 볼 수 있습니다.
+          </p>
+        </div>
+        <div class="seg-tabs" id="passiveStageTabs" role="tablist" aria-label="패시브 트리 단계 선택"></div>
+      </div>
+
+      <div id="passiveRouteContent" class="passive-route-wrap"></div>
+    </section>
+
     <!-- Ascendancy Section -->
     <section id="ascendancy" class="section-block">
       <div class="section-header">
@@ -249,6 +266,7 @@
             <button type="button" class="seg-btn" data-cat="skill">스킬 젬</button>
             <button type="button" class="seg-btn" data-cat="support">보조 젬</button>
             <button type="button" class="seg-btn" data-cat="spirit">정신력 젬</button>
+            <button type="button" class="seg-btn" data-cat="notable">주요 패시브</button>
             <button type="button" class="seg-btn" data-cat="keystone">핵심 패시브</button>
           </div>
         </div>
@@ -284,6 +302,15 @@
       </div>
     </div>
   </footer>
+
+  <!-- Lightbox Modal for Passive Tree Images -->
+  <div class="lightbox-overlay" id="imageLightbox" role="dialog" aria-modal="true" aria-label="패시브 트리 도식 확대 보기">
+    <div class="lightbox-inner">
+      <button type="button" class="lightbox-close" id="lightboxCloseBtn" aria-label="닫기">✕ 닫기</button>
+      <img id="lightboxImg" src="" alt="" />
+      <p id="lightboxCaption" class="lightbox-caption"></p>
+    </div>
+  </div>
 
   <!-- Toast notification -->
   <div class="toast" id="toast" role="status" aria-live="polite"></div>

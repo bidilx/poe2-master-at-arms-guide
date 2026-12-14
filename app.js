@@ -3,6 +3,7 @@
   const STORAGE_KEY = "poe2_twobyul_maa_checklist_v1";
 
   let activeStepIndex = 0;
+  let activePassiveIndex = 0;
   let activeBranchId = data.ascendancyBranches[0].id;
   let activeGearFilter = "all";
   let activeGlossaryCat = "all";
@@ -225,6 +226,107 @@
     });
   }
 
+  // 4.5 Render Passive Tree Route Section & Lightbox
+  function openLightbox(src, alt, caption) {
+    const overlay = document.getElementById("imageLightbox");
+    const img = document.getElementById("lightboxImg");
+    const cap = document.getElementById("lightboxCaption");
+    img.src = src;
+    img.alt = alt;
+    cap.innerHTML = formatTerms(caption);
+    overlay.classList.add("open");
+    document.body.style.overflow = "hidden";
+  }
+
+  function closeLightbox() {
+    const overlay = document.getElementById("imageLightbox");
+    overlay.classList.remove("open");
+    document.body.style.overflow = "";
+  }
+
+  function renderPassiveTabs() {
+    const tabs = document.getElementById("passiveStageTabs");
+    tabs.innerHTML = data.passiveRoutes
+      .map(
+        (route, idx) => `
+        <button
+          type="button"
+          class="seg-btn ${idx === activePassiveIndex ? "active" : ""}"
+          data-passive-idx="${idx}"
+          role="tab"
+          aria-selected="${idx === activePassiveIndex}"
+        >
+          ${route.tabLabel}
+        </button>
+      `
+      )
+      .join("");
+
+    tabs.querySelectorAll(".seg-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        activePassiveIndex = Number(btn.dataset.passiveIdx);
+        renderPassiveTabs();
+        renderPassiveRoute();
+      });
+    });
+  }
+
+  function renderPassiveRoute() {
+    const route = data.passiveRoutes[activePassiveIndex];
+    const container = document.getElementById("passiveRouteContent");
+
+    const nodesHtml = route.nodes
+      .map(
+        (node) => `
+        <div class="node-order-item">
+          <span class="node-seq ${node.color}">${node.seq}</span>
+          <div class="node-order-body">
+            <div class="node-order-top">
+              <span class="node-order-title">${formatTerms(node.name)}</span>
+              <span class="pill pill-${node.color === "lavender" ? "lavender" : node.color === "peach" ? "peach" : node.color === "sage" ? "sage" : node.color === "rose" ? "rose" : "amber"}">${node.setTag}</span>
+            </div>
+            <p class="node-order-effect">${formatTerms(node.effect)}</p>
+            ${node.anoint ? `<p class="node-anoint">🧪 ${node.anoint}</p>` : ""}
+          </div>
+        </div>
+      `
+      )
+      .join("");
+
+    container.innerHTML = `
+      <div class="passive-route-grid">
+        <div class="card passive-diagram-card">
+          <div class="diagram-frame" id="passiveDiagramTrigger" role="button" tabindex="0" aria-label="패시브 트리 도식 크게 보기">
+            <img src="${route.image}" alt="${route.title} 도식" loading="lazy" />
+            <span class="zoom-badge">🔍 클릭하여 크게 보기</span>
+          </div>
+          <div class="diagram-caption">
+            <span>${formatTerms(route.caption)}</span>
+            <span class="pill pill-lavender">${route.points}</span>
+          </div>
+        </div>
+
+        <div class="card node-order-card">
+          <div>
+            <h3 class="card-title">${formatTerms(route.title)}</h3>
+            <p class="mini-desc" style="margin-top:4px;">번호 순서대로 우선 할당하세요.</p>
+          </div>
+          <div class="node-order-list">${nodesHtml}</div>
+        </div>
+      </div>
+    `;
+
+    const trigger = document.getElementById("passiveDiagramTrigger");
+    const openFn = () => openLightbox(route.image, route.title, `${route.title} — ${route.caption}`);
+    trigger.addEventListener("click", openFn);
+    trigger.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
+        openFn();
+      }
+    });
+  }
+
   // 5. Render Ascendancy Timeline & Branches
   function renderAscendancy() {
     const timeline = document.getElementById("ascendancyTimeline");
@@ -358,6 +460,7 @@
       skill: "pill-rose",
       support: "pill-peach",
       spirit: "pill-sky",
+      notable: "pill-amber",
       keystone: "pill-sage"
     };
 
@@ -418,12 +521,22 @@
       glossaryQuery = e.target.value;
       renderGlossary();
     });
+
+    document.getElementById("lightboxCloseBtn").addEventListener("click", closeLightbox);
+    document.getElementById("imageLightbox").addEventListener("click", (e) => {
+      if (e.target.id === "imageLightbox") closeLightbox();
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") closeLightbox();
+    });
   }
 
   // Init
   renderRatings();
   renderStepperTabs();
   renderStepContent();
+  renderPassiveTabs();
+  renderPassiveRoute();
   renderAscendancy();
   renderGear();
   renderGlossary();

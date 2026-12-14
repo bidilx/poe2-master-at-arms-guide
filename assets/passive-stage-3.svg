@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" font-family="Pretendard, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF9F6"/>
+      <stop offset="100%" stop-color="#FDF2EC"/>
+    </linearGradient>
+    <filter id="shadow3" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#24262B" flood-opacity="0.08"/>
+    </filter>
+    <marker id="aPeach3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D4724E"/>
+    </marker>
+    <marker id="aSage3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3F9274"/>
+    </marker>
+    <marker id="aLav3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#6675D6"/>
+    </marker>
+  </defs>
+
+  <rect width="960" height="520" rx="20" fill="url(#bg3)" stroke="#E8E4DC" stroke-width="2"/>
+  <circle cx="480" cy="265" r="180" fill="none" stroke="#E8E4DC" stroke-dasharray="5 6" stroke-width="1.2"/>
+  <circle cx="480" cy="265" r="320" fill="none" stroke="#E8E4DC" stroke-dasharray="5 6" stroke-width="1.2"/>
+
+  <!-- Header -->
+  <rect x="24" y="20" width="912" height="54" rx="14" fill="#FFFFFF" stroke="#E8E4DC" stroke-width="1.5"/>
+  <rect x="38" y="33" width="68" height="28" rx="14" fill="#FDF0EA" stroke="#F6D5C6"/>
+  <text x="72" y="52" text-anchor="middle" font-size="13" font-weight="700" fill="#D4724E">3단계</text>
+  <text x="120" y="52" font-size="16" font-weight="800" fill="#24262B">아틀라스 입문 · 보스 폭딜 &amp; 함성 완성 (Lv. 56–78 · 약 78pt)</text>
+  <text x="920" y="52" text-anchor="end" font-size="12.5" font-weight="600" fill="#848A96">무기 세트 II(보스) + 세트 III(함성) 시너지</text>
+
+  <!-- Paths -->
+  <path d="M 208 265 L 285 170" stroke="#D4724E" stroke-width="3.5" fill="none" marker-end="url(#aPeach3)"/>
+  <path d="M 480 160 L 560 160" stroke="#D4724E" stroke-width="3.5" fill="none" marker-end="url(#aPeach3)"/>
+  <path d="M 208 265 L 285 360" stroke="#3F9274" stroke-width="3.5" fill="none" marker-end="url(#aSage3)"/>
+  <path d="M 480 365 L 560 365" stroke="#3F9274" stroke-width="3.5" fill="none" marker-end="url(#aSage3)"/>
+  <path d="M 755 160 L 820 228" stroke="#6675D6" stroke-width="2.5" stroke-dasharray="6 5" fill="none" marker-end="url(#aLav3)"/>
+  <path d="M 755 365 L 820 302" stroke="#6675D6" stroke-width="2.5" stroke-dasharray="6 5" fill="none" marker-end="url(#aLav3)"/>
+
+  <!-- Base Anchor -->
+  <g filter="url(#shadow3)">
+    <rect x="44" y="224" width="164" height="82" rx="14" fill="#F3F0EA" stroke="#D9D3C7" stroke-width="2"/>
+    <text x="126" y="253" text-anchor="middle" font-size="13" font-weight="800" fill="#5A5F6B">2단계 코어 완료</text>
+    <text x="126" y="272" text-anchor="middle" font-size="11.5" fill="#848A96">반향하는 충격 · 대지 분널</text>
+    <text x="126" y="290" text-anchor="middle" font-size="11.5" fill="#848A96">거대함 · 꾸짖는 자</text>
+  </g>
+
+  <!-- Node 1: 두개골 타쇄자(Skullcrusher) - 무기 세트 II -->
+  <g filter="url(#shadow3)">
+    <rect x="285" y="116" width="195" height="88" rx="14" fill="#FDF0EA" stroke="#D4724E" stroke-width="2.5"/>
+    <circle cx="298" cy="129" r="13" fill="#D4724E"/>
+    <text x="298" y="134" text-anchor="middle" font-size="12" font-weight="800" fill="#FFFFFF">1</text>
+    <rect x="408" y="123" width="62" height="19" rx="9" fill="#FFFFFF" stroke="#F6D5C6"/>
+    <text x="439" y="136" text-anchor="middle" font-size="10" font-weight="700" fill="#D4724E">무기 세트 II</text>
+    <text x="382" y="157" text-anchor="middle" font-size="14" font-weight="800" fill="#24262B">두개골 타쇄자</text>
+    <text x="382" y="173" text-anchor="middle" font-size="11.5" font-weight="600" fill="#848A96">(Skullcrusher)</text>
+    <text x="382" y="192" text-anchor="middle" font-size="11" fill="#5A5F6B">강력 기절 적 대상 철퇴 피해 20% 증폭</text>
+  </g>
+
+  <!-- Node 2: 격파의 일격(Shattering Blow) - 무기 세트 II -->
+  <g filter="url(#shadow3)">
+    <rect x="560" y="116" width="195" height="88" rx="14" fill="#FDF0EA" stroke="#D4724E" stroke-width="2.5"/>
+    <circle cx="573" cy="129" r="13" fill="#D4724E"/>
+    <text x="573" y="134" text-anchor="middle" font-size="12" font-weight="800" fill="#FFFFFF">2</text>
+    <rect x="683" y="123" width="62" height="19" rx="9" fill="#FFFFFF" stroke="#F6D5C6"/>
+    <text x="714" y="136" text-anchor="middle" font-size="10" font-weight="700" fill="#D4724E">무기 세트 II</text>
+    <text x="657" y="157" text-anchor="middle" font-size="14" font-weight="800" fill="#24262B">격파의 일격</text>
+    <text x="657" y="173" text-anchor="middle" font-size="11.5" font-weight="600" fill="#848A96">(Shattering Blow)</text>
+    <text x="657" y="192" text-anchor="middle" font-size="11" fill="#5A5F6B">강력 기절 적 대상 근접 피해 +50%</text>
+  </g>
+
+  <!-- Node 3: 귀를 찢는 함성(Deafening Cries) - 무기 세트 III -->
+  <g filter="url(#shadow3)">
+    <rect x="285" y="320" width="195" height="88" rx="14" fill="#EAF6F1" stroke="#3F9274" stroke-width="2.5"/>
+    <circle cx="298" cy="333" r="13" fill="#3F9274"/>
+    <text x="298" y="338" text-anchor="middle" font-size="12" font-weight="800" fill="#FFFFFF">3</text>
+    <rect x="405" y="327" width="65" height="19" rx="9" fill="#FFFFFF" stroke="#C5E6D8"/>
+    <text x="437" y="340" text-anchor="middle" font-size="10" font-weight="700" fill="#3F9274">무기 세트 III</text>
+    <text x="382" y="361" text-anchor="middle" font-size="14" font-weight="800" fill="#24262B">귀를 찢는 함성</text>
+    <text x="382" y="377" text-anchor="middle" font-size="11.5" font-weight="600" fill="#848A96">(Deafening Cries)</text>
+    <text x="382" y="396" text-anchor="middle" font-size="11" fill="#5A5F6B">함성 쿨감 +25% · 함성 횟수당 피해 +8%</text>
+  </g>
+
+  <!-- Node 4: 증대자(Escalation) - 무기 세트 III -->
+  <g filter="url(#shadow3)">
+    <rect x="560" y="320" width="195" height="88" rx="14" fill="#EAF6F1" stroke="#3F9274" stroke-width="2.5"/>
+    <circle cx="573" cy="333" r="13" fill="#3F9274"/>
+    <text x="573" y="338" text-anchor="middle" font-size="12" font-weight="800" fill="#FFFFFF">4</text>
+    <rect x="680" y="327" width="65" height="19" rx="9" fill="#FFFFFF" stroke="#C5E6D8"/>
+    <text x="712" y="340" text-anchor="middle" font-size="10" font-weight="700" fill="#3F9274">무기 세트 III</text>
+    <text x="657" y="361" text-anchor="middle" font-size="14" font-weight="800" fill="#24262B">증대자</text>
+    <text x="657" y="377" text-anchor="middle" font-size="11.5" font-weight="600" fill="#848A96">(Escalation)</text>
+    <text x="657" y="396" text-anchor="middle" font-size="11" fill="#5A5F6B">함성 속도 +25% · 서로 다른 함성당 +20%</text>
+  </g>
+
+  <!-- Node 5: 주얼 소켓 & 저항/방어도 -->
+  <g filter="url(#shadow3)">
+    <rect x="786" y="226" width="144" height="78" rx="14" fill="#FFFFFF" stroke="#6675D6" stroke-width="2.5"/>
+    <circle cx="799" cy="239" r="13" fill="#6675D6"/>
+    <text x="799" y="244" text-anchor="middle" font-size="12" font-weight="800" fill="#FFFFFF">5</text>
+    <text x="862" y="256" text-anchor="middle" font-size="13.5" font-weight="800" fill="#24262B">루비 주얼 소켓</text>
+    <text x="862" y="273" text-anchor="middle" font-size="11" font-weight="600" fill="#848A96">(Jewel Sockets)</text>
+    <text x="858" y="291" text-anchor="middle" font-size="11" fill="#5A5F6B">격노 · 여진 · 방어도</text>
+  </g>
+
+  <!-- Legend -->
+  <rect x="24" y="446" width="912" height="52" rx="12" fill="#FFFFFF" stroke="#E8E4DC" stroke-width="1.5"/>
+  <rect x="40" y="462" width="16" height="16" rx="4" fill="#FDF0EA" stroke="#D4724E" stroke-width="2"/>
+  <text x="64" y="475" font-size="12" font-weight="600" fill="#5A5F6B">무기 세트 II (대장간 망치 보스 기절 극딜)</text>
+  <rect x="308" y="462" width="16" height="16" rx="4" fill="#EAF6F1" stroke="#3F9274" stroke-width="2"/>
+  <text x="332" y="475" font-size="12" font-weight="600" fill="#5A5F6B">무기 세트 III (지진/지옥불 함성 회전)</text>
+  <text x="916" y="475" text-anchor="end" font-size="12" font-weight="700" fill="#D4724E">3차 전직: 전쟁의 교훈(Lessons in War) / 전투의 전통</text>
+</svg>

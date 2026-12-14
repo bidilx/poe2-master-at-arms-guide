@@ -238,6 +238,185 @@ window.POE2_BUILD_DATA = {
     }
   ],
 
+  passiveRoutes: [
+    {
+      id: "pr-1",
+      tabLabel: "1단계 (Lv.1–28)",
+      title: "1단계: 액트 1~2 초반 패시브 노드 순서",
+      points: "약 28 포인트",
+      image: "./assets/passive-stage-1.svg",
+      caption: "듀얼리스트(Duelist) 시작점에서 좌측 힘/철퇴 영역으로 이동하며 기절 화력과 기본 방어도를 확보합니다.",
+      nodes: [
+        {
+          seq: "1",
+          color: "lavender",
+          name: "스매시(Smash)",
+          setTag: "공용",
+          effect: "근접 피해 20% 증가, 강력 기절 상태의 적에게 주는 근접 피해 40% 증가. 1막 초반 딜 체감이 가장 큰 첫 목표 노드."
+        },
+        {
+          seq: "2",
+          color: "sage",
+          name: "집요(Relentless)",
+          setTag: "공용 · 생존",
+          effect: "방어도 15% 증가, 1초마다 생명력 0.5% 재생, 힘 +10. 1~2막 보스전 물약 소모를 크게 줄여줍니다."
+        },
+        {
+          seq: "3",
+          color: "peach",
+          name: "타쇄하는 평결(Crushing Verdict)",
+          setTag: "공용 · 강타",
+          effect: "공격 피해 50% 증가, 기절 축적 30% 증가(공격 속도 5% 감소). 구르며 강타(Rolling Slam) → 뼈 부수기(Boneshatter) 기절 호흡을 완성합니다.",
+          anoint: "액체 감정(성유): 선망 · 고통 · 진노"
+        },
+        {
+          seq: "4",
+          color: "lavender",
+          name: "근력(Beef)",
+          setTag: "공용 · 능력치",
+          effect: "힘 +25. 상위 티어 양손 철퇴 장착 요구치를 맞추고 생명력을 보강합니다."
+        },
+        {
+          seq: "5",
+          color: "rose",
+          name: "확고한 기술(Resolute Technique)",
+          setTag: "임시 키스톤",
+          effect: "정확도 평점 2배, 치명타 불가. 초반 명중률이 85% 미만으로 떨어질 때 임시 채택하고, 2단계 산산조각(Sunder) 전환 시 해제합니다."
+        }
+      ]
+    },
+    {
+      id: "pr-2",
+      tabLabel: "2단계 (Lv.29–55)",
+      title: "2단계: 산산조각(Sunder) 전환 & 무기 세트 분기",
+      points: "약 55 포인트",
+      image: "./assets/passive-stage-2.svg",
+      caption: "1차 전직 다재다능한 대가(Manifold Master)로 얻은 무기 세트 포인트를 맵핑(세트 I)과 함성(세트 III)으로 본격 분배합니다.",
+      nodes: [
+        {
+          seq: "1",
+          color: "lavender",
+          name: "반향하는 충격(Reverberating Impact)",
+          setTag: "공용 핵심",
+          effect: "파괴되는 방어구 25% 증가, 공격 효과 범위 12% 증가. 방어구 파괴자(Armour Breaker) + 산산조각(Sunder) 시너지의 출발점."
+        },
+        {
+          seq: "2",
+          color: "lavender",
+          name: "대지 분널(Split the Earth)",
+          setTag: "무기 세트 I",
+          effect: "직접 사용하는 철퇴 강타 스킬이 10% 확률로 추가 여진(Aftershock) 유발. 산산조각(Sunder) 맵핑 체감을 극대화합니다.",
+          anoint: "액체 감정(성유): 고립 · 집착 · 혐오"
+        },
+        {
+          seq: "3",
+          color: "lavender",
+          name: "여진 효과 범위 노드(Aftershock AoE)",
+          setTag: "무기 세트 I",
+          effect: "직접 사용하는 강타 스킬의 여진 효과 범위 30% 증가. 격변(Upheaval) 보조와 함께 화면 전체를 덮는 범위를 만듭니다."
+        },
+        {
+          seq: "4",
+          color: "peach",
+          name: "거대함(Titanic)",
+          setTag: "공용 · 기절",
+          effect: "기절 축적 30% 증가, 기절 한계치 30% 증가, 힘 5% 증가. 중반 보스 기절 속도와 피격 안정성을 동시에 챙깁니다."
+        },
+        {
+          seq: "5",
+          color: "sage",
+          name: "꾸짖는 자(Admonisher)",
+          setTag: "무기 세트 III",
+          effect: "함성 속도 25% 증가, 함성 재사용 대기시간 회복 속도 25% 증가. 지옥불 함성(Infernal Cry)과 지진 함성(Seismic Cry) 시전 감각이 쾌적해집니다."
+        }
+      ]
+    },
+    {
+      id: "pr-3",
+      tabLabel: "3단계 (Lv.56–78)",
+      title: "3단계: 아틀라스 보스 폭딜 & 함성 사이클 완성",
+      points: "약 78 포인트",
+      image: "./assets/passive-stage-3.svg",
+      caption: "무기 세트 II(보스 대장간 망치)에 기절 극딜 노드를, 무기 세트 III(함성)에 함성 쿨감/증폭 노드를 집중 투자합니다.",
+      nodes: [
+        {
+          seq: "1",
+          color: "peach",
+          name: "두개골 타쇄자(Skullcrusher)",
+          setTag: "무기 세트 II",
+          effect: "강력 기절 상태의 적에게 철퇴로 주는 피해 20% 증폭(More). 보스 기절 타이밍 폭딜의 핵심 배율 노드.",
+          anoint: "액체 감정(성유): 진노 · 고립 · 진노"
+        },
+        {
+          seq: "2",
+          color: "peach",
+          name: "격파의 일격(Shattering Blow)",
+          setTag: "무기 세트 II",
+          effect: "강력 기절 상태의 적에게 주는 근접 피해 50% 증가. 두개골 타쇄자(Skullcrusher)와 함께 보스 원콤 화력을 완성합니다."
+        },
+        {
+          seq: "3",
+          color: "sage",
+          name: "귀를 찢는 함성(Deafening Cries)",
+          setTag: "무기 세트 III",
+          effect: "함성 재사용 대기시간 회복 속도 25% 증가, 최근 4초 이내 함성 사용 횟수당 피해 8% 증가."
+        },
+        {
+          seq: "4",
+          color: "sage",
+          name: "증대자(Escalation)",
+          setTag: "무기 세트 III",
+          effect: "함성 속도 25% 증가, 최근 4초 이내 사용한 서로 다른 함성 하나당 피해 20% 증가. 지옥불 함성 + 지진 함성 2중 연계 시 즉시 +40% 피해."
+        },
+        {
+          seq: "5",
+          color: "lavender",
+          name: "루비 주얼 소켓(Jewel Sockets) 2~3개",
+          setTag: "공용 · 스펙업",
+          effect: "명중 시 격노(Rage on Hit), 여진 확률, 강타 피해, 방어도 옵션이 붙은 힘 기반 루비 주얼 장착."
+        }
+      ]
+    },
+    {
+      id: "pr-4",
+      tabLabel: "4단계 (Lv.79+)",
+      title: "4단계: 엔드게임 핵심 키스톤 전환 & 목걸이 성유",
+      points: "95 포인트+",
+      image: "./assets/passive-stage-4.svg",
+      caption: "충분한 힘(Strength)과 생명력 흡수 장비가 갖춰지면 거인의 피(Giant's Blood)와 혈마법(Blood Magic)으로 최종 엔드게임에 안착합니다.",
+      nodes: [
+        {
+          seq: "1",
+          color: "rose",
+          name: "거인의 피(Giant's Blood)",
+          setTag: "핵심 키스톤",
+          effect: "양손 철퇴를 한 손에 장착해 방패(생존) 또는 쌍수 양손 철퇴(극딜)를 운용. 다재다능한 대가(Manifold Master)(-20%)와 바알 유물(-30%)로 힘 요구치 부담을 크게 완화합니다."
+        },
+        {
+          seq: "2",
+          color: "rose",
+          name: "혈마법(Blood Magic)",
+          setTag: "핵심 키스톤",
+          effect: "마나를 제거하고 생명력으로 스킬 소모. 전투의 전통(Traditions of Combat) 카루이 유물(생명력 소모값의 15% 추가 물리 피해)과 최고의 궁합을 발휘합니다."
+        },
+        {
+          seq: "3",
+          color: "lavender",
+          name: "방패 막기 & 최대 격노 클러스터",
+          setTag: "엔드게임 생존",
+          effect: "거인의 피 전환 후 방패 막기 확률(Block Chance)과 최대 격노(Max Rage)를 챙겨 4차 전직 절제(Temperance)의 피해 분산 효율을 최대치(50%)에 가깝게 끌어올립니다."
+        },
+        {
+          seq: "★",
+          color: "amber",
+          name: "목걸이 성유(Anoint) 추천",
+          setTag: "포인트 절약",
+          effect: "트리에서 거리가 먼 핵심 노드를 성유로 챙깁니다. 맵핑 우선 시 대지 분널(Split the Earth: 고립·집착·혐오), 보스 극딜 우선 시 두개골 타쇄자(Skullcrusher: 진노·고립·진노) 추천."
+        }
+      ]
+    }
+  ],
+
   ascendancyOrder: [
     {
       step: "1차 전직",
@@ -500,6 +679,19 @@ window.POE2_BUILD_DATA = {
     { cat: "spirit", catLabel: "정신력 젬", ko: "압도적인 존재감", en: "Overwhelming Presence", desc: "정신력 30 점유. 주변 적의 기절 및 상태 이상 문턱값을 낮춰 기절 유발을 용이하게 함." },
     { cat: "spirit", catLabel: "정신력 젬", ko: "광폭", en: "Berserk", desc: "정신력 30 점유. 활성화 동안 격노(Rage) 효과를 대폭 강화." },
     { cat: "spirit", catLabel: "정신력 젬", ko: "긴요한 시기", en: "Time of Need", desc: "정신력 30 점유. 주기적으로 생명력을 회복하고 저주 및 원소 상태 이상을 자동 제거." },
+
+    { cat: "notable", catLabel: "주요 패시브", ko: "스매시", en: "Smash", desc: "근접 피해 20% 증가, 강력 기절 상태의 적에게 주는 근접 피해 40% 증가." },
+    { cat: "notable", catLabel: "주요 패시브", ko: "집요", en: "Relentless", desc: "방어도 15% 증가, 1초마다 생명력의 0.5% 재생, 힘 +10." },
+    { cat: "notable", catLabel: "주요 패시브", ko: "타쇄하는 평결", en: "Crushing Verdict", desc: "공격 속도 5% 감소, 기절 축적 30% 증가, 공격 피해 50% 증가." },
+    { cat: "notable", catLabel: "주요 패시브", ko: "반향하는 충격", en: "Reverberating Impact", desc: "파괴되는 방어구 25% 증가, 공격 효과 범위 12% 증가." },
+    { cat: "notable", catLabel: "주요 패시브", ko: "대지 분널", en: "Split the Earth", desc: "직접 사용하는 철퇴 강타 스킬이 10% 확률로 추가 여진 유발 (성유: 고립·집착·혐오)." },
+    { cat: "notable", catLabel: "주요 패시브", ko: "두개골 타쇄자", en: "Skullcrusher", desc: "강력 기절 상태의 적에게 철퇴로 주는 피해 20% 증폭 (성유: 진노·고립·진노)." },
+    { cat: "notable", catLabel: "주요 패시브", ko: "격파의 일격", en: "Shattering Blow", desc: "강력 기절 상태의 적에게 주는 근접 피해 50% 증가." },
+    { cat: "notable", catLabel: "주요 패시브", ko: "거대함", en: "Titanic", desc: "기절 축적 30% 증가, 기절 한계치 30% 증가, 힘 5% 증가." },
+    { cat: "notable", catLabel: "주요 패시브", ko: "꾸짖는 자", en: "Admonisher", desc: "함성 속도 25% 증가, 함성 재사용 대기시간 회복 속도 25% 증가." },
+    { cat: "notable", catLabel: "주요 패시브", ko: "귀를 찢는 함성", en: "Deafening Cries", desc: "함성 재사용 대기시간 회복 속도 25% 증가, 최근 4초 내 함성 횟수당 피해 8% 증가." },
+    { cat: "notable", catLabel: "주요 패시브", ko: "증대자", en: "Escalation", desc: "함성 속도 25% 증가, 최근 4초 내 서로 다른 함성 하나당 피해 20% 증가." },
+    { cat: "notable", catLabel: "주요 패시브", ko: "근력", en: "Beef", desc: "힘 +25. 상위 철퇴 및 거인의 피 능력치 요구치 확보용." },
 
     { cat: "keystone", catLabel: "핵심 패시브", ko: "거인의 피", en: "Giant's Blood", desc: "양손 도끼/철퇴/검을 한 손에 장착 가능(무기 능력치 요구치 3배, 힘 기본 생명력 절반)." },
     { cat: "keystone", catLabel: "핵심 패시브", ko: "혈마법", en: "Blood Magic", desc: "마나를 제거하고 모든 스킬 비용을 생명력으로 소모. 카루이 유물과 강력한 시너지." },

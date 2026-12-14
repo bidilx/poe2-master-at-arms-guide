@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" font-family="Pretendard, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF9F6"/>
+      <stop offset="100%" stop-color="#EEF6F2"/>
+    </linearGradient>
+    <filter id="shadow2" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#24262B" flood-opacity="0.08"/>
+    </filter>
+    <marker id="aLav2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#6675D6"/>
+    </marker>
+    <marker id="aPeach2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D4724E"/>
+    </marker>
+    <marker id="aSage2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3F9274"/>
+    </marker>
+  </defs>
+
+  <rect width="960" height="520" rx="20" fill="url(#bg2)" stroke="#E8E4DC" stroke-width="2"/>
+  <circle cx="155" cy="265" r="145" fill="none" stroke="#E8E4DC" stroke-dasharray="5 6" stroke-width="1.2"/>
+  <circle cx="155" cy="265" r="310" fill="none" stroke="#E8E4DC" stroke-dasharray="5 6" stroke-width="1.2"/>
+
+  <!-- Header -->
+  <rect x="24" y="20" width="912" height="54" rx="14" fill="#FFFFFF" stroke="#E8E4DC" stroke-width="1.5"/>
+  <rect x="38" y="33" width="68" height="28" rx="14" fill="#EAF6F1" stroke="#C5E6D8"/>
+  <text x="72" y="52" text-anchor="middle" font-size="13" font-weight="700" fill="#3F9274">2단계</text>
+  <text x="120" y="52" font-size="16" font-weight="800" fill="#24262B">액트 3~4 산산조각(Sunder) 전환 · 무기 세트 분기 (Lv. 29–55 · 약 55pt)</text>
+  <text x="920" y="52" text-anchor="end" font-size="12.5" font-weight="600" fill="#848A96">여진 · 방어구 파괴 · 무기 세트 I/III 분배</text>
+
+  <!-- Paths -->
+  <path d="M 210 265 L 305 265" stroke="#6675D6" stroke-width="3.5" fill="none" marker-end="url(#aLav2)"/>
+  <!-- Split to Top (Weapon Set I: Mapping AoE/Aftershock) -->
+  <path d="M 385 225 Q 435 160 500 155" stroke="#6675D6" stroke-width="3.5" fill="none" marker-end="url(#aLav2)"/>
+  <path d="M 655 155 L 725 155" stroke="#6675D6" stroke-width="3.5" fill="none" marker-end="url(#aLav2)"/>
+  <!-- Split to Bottom (Boss / Stun / Armour Break) -->
+  <path d="M 385 305 Q 435 365 500 370" stroke="#D4724E" stroke-width="3.5" fill="none" marker-end="url(#aPeach2)"/>
+  <path d="M 655 370 L 725 370" stroke="#3F9274" stroke-width="3.5" fill="none" marker-end="url(#aSage2)"/>
+
+  <!-- Travel dots -->
+  <circle cx="258" cy="265" r="6" fill="#FFFFFF" stroke="#6675D6" stroke-width="2.5"/>
+  <circle cx="435" cy="180" r="6" fill="#FFFFFF" stroke="#6675D6" stroke-width="2.5"/>
+  <circle cx="435" cy="348" r="6" fill="#FFFFFF" stroke="#D4724E" stroke-width="2.5"/>
+  <circle cx="690" cy="155" r="6" fill="#FFFFFF" stroke="#6675D6" stroke-width="2.5"/>
+  <circle cx="690" cy="370" r="6" fill="#FFFFFF" stroke="#3F9274" stroke-width="2.5"/>
+
+  <!-- Base Anchor (1단계 완료 지점) -->
+  <g filter="url(#shadow2)">
+    <rect x="46" y="226" width="164" height="78" rx="14" fill="#F3F0EA" stroke="#D9D3C7" stroke-width="2"/>
+    <text x="128" y="253" text-anchor="middle" font-size="13" font-weight="800" fill="#5A5F6B">1단계 코어 완료</text>
+    <text x="128" y="272" text-anchor="middle" font-size="11.5" fill="#848A96">스매시 · 집요 · 평결</text>
+    <text x="128" y="290" text-anchor="middle" font-size="11" font-weight="700" fill="#C45D7B">확고한 기술 해제 권장</text>
+  </g>
+
+  <!-- Node 1: 반향하는 충격(Reverberating Impact) -->
+  <g filter="url(#shadow2)">
+    <rect x="305" y="224" width="170" height="82" rx="14" fill="#FFFFFF" stroke="#6675D6" stroke-width="2.5"/>
+    <circle cx="318" cy="237" r="13" fill="#6675D6"/>
+    <text x="318" y="242" text-anchor="middle" font-size="12" font-weight="800" fill="#FFFFFF">1</text>
+    <text x="396" y="252" text-anchor="middle" font-size="14" font-weight="800" fill="#24262B">반향하는 충격</text>
+    <text x="396" y="269" text-anchor="middle" font-size="11.5" font-weight="600" fill="#848A96">(Reverberating Impact)</text>
+    <text x="390" y="290" text-anchor="middle" font-size="11" fill="#5A5F6B">파괴되는 방어구 +25% · 범위 +12%</text>
+  </g>
+
+  <!-- Node 2 (Top Left): 대지 분널(Split the Earth) - 무기 세트 I -->
+  <g filter="url(#shadow2)">
+    <rect x="500" y="114" width="174" height="84" rx="14" fill="#EEF0FD" stroke="#6675D6" stroke-width="2.5"/>
+    <circle cx="513" cy="127" r="13" fill="#6675D6"/>
+    <text x="513" y="132" text-anchor="middle" font-size="12" font-weight="800" fill="#FFFFFF">2</text>
+    <rect x="605" y="121" width="60" height="19" rx="9" fill="#FFFFFF" stroke="#D4D9F9"/>
+    <text x="635" y="134" text-anchor="middle" font-size="10" font-weight="700" fill="#6675D6">무기 세트 I</text>
+    <text x="587" y="154" text-anchor="middle" font-size="14" font-weight="800" fill="#24262B">대지 분널</text>
+    <text x="587" y="170" text-anchor="middle" font-size="11.5" font-weight="600" fill="#848A96">(Split the Earth)</text>
+    <text x="587" y="188" text-anchor="middle" font-size="11" fill="#5A5F6B">철퇴 강타 추가 여진 확률 +10%</text>
+  </g>
+
+  <!-- Node 3 (Top Right): 여진 범위 클러스터 -->
+  <g filter="url(#shadow2)">
+    <rect x="726" y="114" width="194" height="84" rx="14" fill="#EEF0FD" stroke="#6675D6" stroke-width="2.5"/>
+    <circle cx="739" cy="127" r="13" fill="#6675D6"/>
+    <text x="739" y="132" text-anchor="middle" font-size="12" font-weight="800" fill="#FFFFFF">3</text>
+    <rect x="850" y="121" width="60" height="19" rx="9" fill="#FFFFFF" stroke="#D4D9F9"/>
+    <text x="880" y="134" text-anchor="middle" font-size="10" font-weight="700" fill="#6675D6">무기 세트 I</text>
+    <text x="823" y="154" text-anchor="middle" font-size="14" font-weight="800" fill="#24262B">여진 효과 범위 노드</text>
+    <text x="823" y="170" text-anchor="middle" font-size="11.5" font-weight="600" fill="#848A96">(Aftershock AoE)</text>
+    <text x="823" y="188" text-anchor="middle" font-size="11" fill="#5A5F6B">강타 여진 범위 +30% · 맵핑 극대화</text>
+  </g>
+
+  <!-- Node 4 (Bottom Left): 거대함(Titanic) -->
+  <g filter="url(#shadow2)">
+    <rect x="500" y="328" width="174" height="84" rx="14" fill="#FDF0EA" stroke="#D4724E" stroke-width="2.5"/>
+    <circle cx="513" cy="341" r="13" fill="#D4724E"/>
+    <text x="513" y="346" text-anchor="middle" font-size="12" font-weight="800" fill="#FFFFFF">4</text>
+    <text x="594" y="357" text-anchor="middle" font-size="14" font-weight="800" fill="#24262B">거대함</text>
+    <text x="594" y="373" text-anchor="middle" font-size="11.5" font-weight="600" fill="#848A96">(Titanic)</text>
+    <text x="587" y="394" text-anchor="middle" font-size="11" fill="#5A5F6B">기절 축적 +30% · 기절 한계치 +30% · 힘 +5%</text>
+  </g>
+
+  <!-- Node 5 (Bottom Right): 꾸짖는 자(Admonisher) - 무기 세트 III -->
+  <g filter="url(#shadow2)">
+    <rect x="726" y="328" width="194" height="84" rx="14" fill="#EAF6F1" stroke="#3F9274" stroke-width="2.5"/>
+    <circle cx="739" cy="341" r="13" fill="#3F9274"/>
+    <text x="739" y="346" text-anchor="middle" font-size="12" font-weight="800" fill="#FFFFFF">5</text>
+    <rect x="844" y="335" width="66" height="19" rx="9" fill="#FFFFFF" stroke="#C5E6D8"/>
+    <text x="877" y="348" text-anchor="middle" font-size="10" font-weight="700" fill="#3F9274">무기 세트 III</text>
+    <text x="823" y="368" text-anchor="middle" font-size="14" font-weight="800" fill="#24262B">꾸짖는 자</text>
+    <text x="823" y="384" text-anchor="middle" font-size="11.5" font-weight="600" fill="#848A96">(Admonisher)</text>
+    <text x="823" y="401" text-anchor="middle" font-size="11" fill="#5A5F6B">함성 속도 +25% · 함성 쿨감 +25%</text>
+  </g>
+
+  <!-- Legend -->
+  <rect x="24" y="446" width="912" height="52" rx="12" fill="#FFFFFF" stroke="#E8E4DC" stroke-width="1.5"/>
+  <rect x="40" y="462" width="16" height="16" rx="4" fill="#EEF0FD" stroke="#6675D6" stroke-width="2"/>
+  <text x="64" y="475" font-size="12" font-weight="600" fill="#5A5F6B">무기 세트 I (산산조각 맵핑 전용)</text>
+  <rect x="260" y="462" width="16" height="16" rx="4" fill="#EAF6F1" stroke="#3F9274" stroke-width="2"/>
+  <text x="284" y="475" font-size="12" font-weight="600" fill="#5A5F6B">무기 세트 III (함성 · 방어구 파괴 전용)</text>
+  <text x="916" y="475" text-anchor="end" font-size="12" font-weight="700" fill="#3F9274">2차 전직: 성장기(Formative Years) → 검은 근위대 훈련(Blackguard Training)</text>
+</svg>
