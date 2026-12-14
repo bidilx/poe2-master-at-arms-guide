@@ -38,7 +38,7 @@
   <g filter="url(#shadow4)">
     <rect x="42" y="220" width="168" height="90" rx="14" fill="#F3F0EA" stroke="#D9D3C7" stroke-width="2"/>
     <text x="126" y="248" text-anchor="middle" font-size="13" font-weight="800" fill="#5A5F6B">3단계 코어 완료</text>
-    <text x="126" y="268" text-anchor="middle" font-size="11.5" fill="#848A96">세트 I: 여진 · 대지 분널</text>
+    <text x="126" y="268" text-anchor="middle" font-size="11.5" fill="#848A96">세트 I: 여진 · 대지 분쇄</text>
     <text x="126" y="285" text-anchor="middle" font-size="11.5" fill="#848A96">세트 II: 타쇄자 · 일격</text>
     <text x="126" y="302" text-anchor="middle" font-size="11.5" fill="#848A96">세트 III: 함성 3종</text>
   </g>
@@ -74,7 +74,7 @@
     <text x="629" y="131" text-anchor="middle" font-size="12" font-weight="800" fill="#FFFFFF">3</text>
     <text x="772" y="148" text-anchor="middle" font-size="14.5" font-weight="800" fill="#24262B">방패 막기 &amp; 격노 최대치 보강</text>
     <text x="772" y="166" text-anchor="middle" font-size="11.5" font-weight="600" fill="#848A96">(Block Chance · Max Rage · Armour)</text>
-    <text x="767" y="188" text-anchor="middle" font-size="11" fill="#5A5F6B">거인의 피 방패 막기 + 4차 전직 절제(Temperance) 완성</text>
+    <text x="767" y="188" text-anchor="middle" font-size="11" fill="#5A5F6B">거인의 피 방패 막기 + 4차 전직 절제(Restraint) 완성</text>
   </g>
 
   <!-- Node 4: 목걸이 성유 추천 -->
@@ -83,7 +83,7 @@
     <circle cx="629" cy="330" r="13" fill="#B8862D"/>
     <text x="629" y="335" text-anchor="middle" font-size="12" font-weight="800" fill="#FFFFFF">★</text>
     <text x="772" y="352" text-anchor="middle" font-size="14.5" font-weight="800" fill="#24262B">목걸이 성유(Anoint) 베스트 추천</text>
-    <text x="767" y="374" text-anchor="middle" font-size="11.5" font-weight="700" fill="#5E4618">① 대지 분널(Split the Earth) : 고립 · 집착 · 혐오</text>
+    <text x="767" y="374" text-anchor="middle" font-size="11.5" font-weight="700" fill="#5E4618">① 대지 분쇄(Split the Earth) : 고립 · 집착 · 혐오</text>
     <text x="767" y="394" text-anchor="middle" font-size="11.5" font-weight="700" fill="#5E4618">② 두개골 타쇄자(Skullcrusher) : 진노 · 고립 · 진노</text>
   </g>
 

@@ -19,22 +19,22 @@ window.POE2_BUILD_DATA = {
       levelRange: "Lv. 1 – 28 · 액트 1~2",
       title: "초반 철퇴 스타터 & 기절 연계",
       summary:
-        "산산조각(Sunder)을 배우기 전까지 구르며 강타(Rolling Slam)와 뼈 부수기(Boneshatter)의 기절 폭발 연계로 액트 1~2를 빠르게 돌파하는 구간입니다.",
+        "산산조각(Sunder)을 배우기 전까지 몰려오는 강타(Rolling Slam)와 뼈 박살(Boneshatter)의 기절 폭발 연계로 액트 1~2를 빠르게 돌파하는 구간입니다.",
       gemSetups: [
         {
           role: "초반 맵핑 · 기절 유발",
           gems: [
-            { name: "구르며 강타(Rolling Slam)", type: "str", main: true },
+            { name: "몰려오는 강타(Rolling Slam)", type: "str", main: true },
             { name: "묵직한 휘두르기(Heavy Swing)", type: "str" },
             { name: "충돌 충격파(Impact Shockwave)", type: "str" }
           ],
-          note: "첫 타격으로 적의 기절 게이지를 채운 뒤, 두 번째 타격 전 구르기(Dodge Roll)로 캔슬하거나 뼈 부수기(Boneshatter)로 마무리합니다."
+          note: "첫 타격으로 적의 기절 게이지를 채운 뒤, 두 번째 타격 전 구르기(Dodge Roll)로 캔슬하거나 뼈 박살(Boneshatter)로 마무리합니다."
         },
         {
           role: "기절 마무리 · 광역 폭발",
           gems: [
-            { name: "뼈 부수기(Boneshatter)", type: "str", main: true },
-            { name: "확대된 영역(Magnified Area)", type: "int" },
+            { name: "뼈 박살(Boneshatter)", type: "str", main: true },
+            { name: "범위 확대(Magnified Area)", type: "int" },
             { name: "근접 전투(Close Combat)", type: "dex" }
           ],
           note: "적 머리 위에 기절 준비(Primed for Stun) 표시가 뜨면 즉시 사용해 화면 전체를 정리합니다."
@@ -49,9 +49,9 @@ window.POE2_BUILD_DATA = {
         }
       ],
       rotation: [
-        "일반 팩: 구르며 강타(Rolling Slam) 1타로 기절 준비 상태를 만든 뒤, 뼈 부수기(Boneshatter)로 충격파 연쇄 폭발.",
-        "보스전: 지옥불 함성(Infernal Cry) → 철퇴 타격(Mace Strike) 및 구르며 강타(Rolling Slam)로 강력 기절(Heavy Stun) 누적.",
-        "선딜이 긴 구간에서는 구르며 강타(Rolling Slam) 1타 후 회피 구르기로 후딜을 끊어 안전하게 포지셔닝."
+        "일반 팩: 몰려오는 강타(Rolling Slam) 1타로 기절 준비 상태를 만든 뒤, 뼈 박살(Boneshatter)로 충격파 연쇄 폭발.",
+        "보스전: 지옥불 함성(Infernal Cry) → 철퇴 타격(Mace Strike) 및 몰려오는 강타(Rolling Slam)로 강력 기절(Heavy Stun) 누적.",
+        "선딜이 긴 구간에서는 몰려오는 강타(Rolling Slam) 1타 후 회피 구르기로 후딜을 끊어 안전하게 포지셔닝."
       ],
       passiveFocus: [
         "듀얼리스트(Duelist) 시작 지점에서 근접 물리 피해, 양손 무기 피해, 공격 속도 노드 우선 확보",
@@ -144,7 +144,7 @@ window.POE2_BUILD_DATA = {
           gems: [
             { name: "대장간 망치(Forge Hammer)", type: "str", main: true },
             { name: "지진 함성(Seismic Cry)", type: "str", main: true },
-            { name: "집중된 영역(Concentrated Area)", type: "int" },
+            { name: "범위 집중(Concentrated Area)", type: "int" },
             { name: "근접 전투(Close Combat)", type: "dex" }
           ],
           note: "대장간 망치(Forge Hammer)를 지면에 박아 넣은 뒤 지진 함성(Seismic Cry)을 외치면 용암 균열과 추가 여진이 연쇄 폭발합니다."
@@ -165,7 +165,7 @@ window.POE2_BUILD_DATA = {
         "위험 패턴 시 3무기 세트 중 방패 장착 세트가 있다면 즉시 스왑해 막기(Block)로 생존."
       ],
       passiveFocus: [
-        "3차 전직: 전쟁의 교훈(Lessons in War) → 녹아내린 신의 용광로(Forge of the Molten One) 채택(화염 시너지) 또는 방어 노드 절제(Temperance) 선행",
+        "3차 전직: 전쟁의 교훈(Lessons in War) → 녹아내린 신의 용광로(Forge of the Molten One) 채택(화염 시너지) 또는 방어 노드 절제(Restraint) 선행",
         "함성(Warcry) 재사용 대기시간 회복 속도 및 강화된 공격 피해 노드 확보",
         "원소 저항 75% 상한 달성 및 카오스 저항(Chaos Resistance) 최소 30%+ 확보"
       ],
@@ -193,16 +193,16 @@ window.POE2_BUILD_DATA = {
             { name: "여진(Aftershock)", type: "str" },
             { name: "격변(Upheaval)", type: "str" },
             { name: "묵직한 휘두르기(Heavy Swing)", type: "str" },
-            { name: "순수한 잔혹(Pure Brutality)", type: "str" }
+            { name: "포악함(Brutality)", type: "str" }
           ],
-          note: "순수 물리 세팅 시 순수한 잔혹(Pure Brutality)을, 화염 변환/녹아내린 신의 용광로(Forge of the Molten One) 시너지 세팅 시 원소/근접 전투 보조로 교체합니다."
+          note: "순수 물리 세팅 시 포악함(Brutality)을, 화염 변환/녹아내린 신의 용광로(Forge of the Molten One) 시너지 세팅 시 원소/근접 전투 보조로 교체합니다."
         },
         {
           role: "피너클 보스 일격기 (무기 세트 II)",
           gems: [
             { name: "신들의 망치(Hammer of the Gods)", type: "str", main: true },
             { name: "전쟁의 주먹(Fist of War)", type: "str" },
-            { name: "집중된 영역(Concentrated Area)", type: "int" },
+            { name: "범위 집중(Concentrated Area)", type: "int" },
             { name: "여진(Aftershock)", type: "str" }
           ],
           note: "강력 기절(Heavy Stun)로 영광(Glory) 수치를 채운 뒤 지진 함성(Seismic Cry)과 함께 투하해 보스 체력을 단숨에 삭제합니다."
@@ -215,23 +215,23 @@ window.POE2_BUILD_DATA = {
             { name: "긴요한 시기(Time of Need)", type: "spirit", main: true },
             { name: "압도적인 존재감(Overwhelming Presence)", type: "spirit", main: true }
           ],
-          note: "절제(Temperance) 전직 노드와 광폭(Berserk)을 조합하면 격노(Rage)로 피해 지연과 공격력 증폭을 동시에 얻습니다."
+          note: "절제(Restraint) 전직 노드와 광폭(Berserk)을 조합하면 격노(Rage)로 피해 지연과 공격력 증폭을 동시에 얻습니다."
         }
       ],
       rotation: [
         "고티어 맵핑: 산산조각(Sunder) + 여진(Aftershock) + 검은 근위대의 칼날(Blades of the Blackguard) 연쇄 발동.",
         "피너클 보스: 방어구 파괴자(Armour Breaker) → 대장간 망치(Forge Hammer) → 강력 기절(Heavy Stun)로 영광 누적 → 지진 함성(Seismic Cry) → 신들의 망치(Hammer of the Gods).",
-        "생존 관리: 긴요한 시기(Time of Need)로 저주/상태 이상 자동 정화 + 절제(Temperance) 격노 피해 분산."
+        "생존 관리: 긴요한 시기(Time of Need)로 저주/상태 이상 자동 정화 + 절제(Restraint) 격노 피해 분산."
       ],
       passiveFocus: [
         "거인의 피(Giant's Blood) 채용: 양손 철퇴 + 방패(생존) 또는 쌍수 양손 철퇴(극딜) 구성 (다재다능한 대가(Manifold Master)의 요구치 20% 감소와 시너지)",
-        "선택적 혈마법(Blood Magic) + 전투의 전통(Traditions of Combat) 카루이 유물(생명력 소모값의 15% 추가 물리 피해) 극대화",
-        "4차 전직으로 방어 노드 절제(Temperance) 또는 풍요(Bounty) 완성"
+        "선택적 혈마법(Blood Magic) + 전투의 전통(Traditions of Combat) 카루이 유물(Karui Artefacts)(생명력 소모값의 15% 추가 물리 피해) 극대화",
+        "4차 전직으로 방어 노드 절제(Restraint) 또는 풍요(Abundance) 완성"
       ],
       checklist: [
         "장비 및 패시브에서 힘(Strength) 요구치 확보 후 거인의 피(Giant's Blood) 전환",
         "신들의 망치(Hammer of the Gods) 및 대장간 망치(Forge Hammer) 20레벨 젬 세팅",
-        "4차 전직 완료: 전투의 전통(Traditions of Combat) 또는 절제(Temperance) / 풍요(Bounty) 확정",
+        "4차 전직 완료: 전투의 전통(Traditions of Combat) 또는 절제(Restraint) / 풍요(Abundance) 확정",
         "카오스 저항 75% 근접 및 주얼(Jewel)로 여진/격노/생명력 최적화"
       ],
       tip: "거인의 피(Giant's Blood)는 무기 능력치 요구치를 3배로 늘리지만, 마스터 앳 암즈(Master at Arms)의 다재다능한 대가(Manifold Master)(-20%) 및 바알 유물(-30%)과 조합하면 다른 직업보다 훨씬 낮은 힘 요구치로 양손 철퇴 + 방패 세팅에 안착할 수 있습니다."
@@ -250,7 +250,7 @@ window.POE2_BUILD_DATA = {
         {
           seq: "1",
           color: "lavender",
-          name: "스매시(Smash)",
+          name: "박살(Smash)",
           setTag: "공용",
           effect: "근접 피해 20% 증가, 강력 기절 상태의 적에게 주는 근접 피해 40% 증가. 1막 초반 딜 체감이 가장 큰 첫 목표 노드."
         },
@@ -266,7 +266,7 @@ window.POE2_BUILD_DATA = {
           color: "peach",
           name: "타쇄하는 평결(Crushing Verdict)",
           setTag: "공용 · 강타",
-          effect: "공격 피해 50% 증가, 기절 축적 30% 증가(공격 속도 5% 감소). 구르며 강타(Rolling Slam) → 뼈 부수기(Boneshatter) 기절 호흡을 완성합니다.",
+          effect: "공격 피해 50% 증가, 기절 축적 30% 증가(공격 속도 5% 감소). 몰려오는 강타(Rolling Slam) → 뼈 박살(Boneshatter) 기절 호흡을 완성합니다.",
           anoint: "액체 감정(성유): 선망 · 고통 · 진노"
         },
         {
@@ -303,7 +303,7 @@ window.POE2_BUILD_DATA = {
         {
           seq: "2",
           color: "lavender",
-          name: "대지 분널(Split the Earth)",
+          name: "대지 분쇄(Split the Earth)",
           setTag: "무기 세트 I",
           effect: "직접 사용하는 철퇴 강타 스킬이 10% 확률로 추가 여진(Aftershock) 유발. 산산조각(Sunder) 맵핑 체감을 극대화합니다.",
           anoint: "액체 감정(성유): 고립 · 집착 · 혐오"
@@ -404,14 +404,14 @@ window.POE2_BUILD_DATA = {
           color: "lavender",
           name: "방패 막기 & 최대 격노 클러스터",
           setTag: "엔드게임 생존",
-          effect: "거인의 피 전환 후 방패 막기 확률(Block Chance)과 최대 격노(Max Rage)를 챙겨 4차 전직 절제(Temperance)의 피해 분산 효율을 최대치(50%)에 가깝게 끌어올립니다."
+          effect: "거인의 피 전환 후 방패 막기 확률(Block Chance)과 최대 격노(Max Rage)를 챙겨 4차 전직 절제(Restraint)의 피해 분산 효율을 최대치(50%)에 가깝게 끌어올립니다."
         },
         {
           seq: "★",
           color: "amber",
           name: "목걸이 성유(Anoint) 추천",
           setTag: "포인트 절약",
-          effect: "트리에서 거리가 먼 핵심 노드를 성유로 챙깁니다. 맵핑 우선 시 대지 분널(Split the Earth: 고립·집착·혐오), 보스 극딜 우선 시 두개골 타쇄자(Skullcrusher: 진노·고립·진노) 추천."
+          effect: "트리에서 거리가 먼 핵심 노드를 성유로 챙깁니다. 맵핑 우선 시 대지 분쇄(Split the Earth: 고립·집착·혐오), 보스 극딜 우선 시 두개골 타쇄자(Skullcrusher: 진노·고립·진노) 추천."
         }
       ]
     }
@@ -443,8 +443,8 @@ window.POE2_BUILD_DATA = {
       step: "4차 전직",
       trial: "8 포인트 · 최종 시련",
       name: "절제 / 풍요",
-      en: "Temperance / Bounty",
-      desc: "엔드게임 생존 완성. 격노(Rage) 기반 피해 지연인 절제(Temperance) 또는 최대 생명력 초과 흡수인 풍요(Bounty) 중 장비 세팅에 맞춰 선택."
+      en: "Restraint / Abundance",
+      desc: "엔드게임 생존 완성. 격노(Rage) 기반 피해 지연인 절제(Restraint) 또는 최대 생명력 초과 흡수인 풍요(Abundance) 중 장비 세팅에 맞춰 선택."
     }
   ],
 
@@ -463,7 +463,7 @@ window.POE2_BUILD_DATA = {
           title: "빈민가의 교활함(Slumborn Cunning)",
           badge: "기절 특화",
           recommended: false,
-          desc: "스킬 부여: 사구의 모래(Sand of the Dunes). 적을 강력 기절(Heavy Stun)시킬 때 확장되는 모래 원반이 발동해 주변을 지속 타격합니다. 뼈 부수기/기절 위주 세팅에 적합합니다."
+          desc: "스킬 부여: 사구의 모래(Sand of the Dunes). 적을 강력 기절(Heavy Stun)시킬 때 확장되는 모래 원반이 발동해 주변을 지속 타격합니다. 뼈 박살(Boneshatter)/기절 위주 세팅에 적합합니다."
         },
         {
           title: "구덩이 투사(Pit Fighter)",
@@ -502,19 +502,19 @@ window.POE2_BUILD_DATA = {
       label: "전투의 전통(Traditions of Combat)",
       options: [
         {
-          title: "카루이 유물(Karui Relic)",
+          title: "카루이 유물(Karui Artefacts)",
           badge: "혈마법 추천",
           recommended: true,
           desc: "최대 생명력 +200, 공격이 생명력 소모값의 15%에 해당하는 추가 물리 피해 획득. 혈마법(Blood Magic) + 철퇴 강타 빌드와 최상의 화력·생존 시너지를 냅니다."
         },
         {
-          title: "바알 유물(Vaal Relic)",
+          title: "바알 유물(Vaal Artefacts)",
           badge: "거인의 피 편의",
           recommended: false,
           desc: "무예 무기 능력치 요구 조건 30% 감소, 화염 피해 기반 생명력 흡수, 출혈 악화 확률 10%. 거인의 피(Giant's Blood) 힘 요구치를 획기적으로 낮출 때 유용합니다."
         },
         {
-          title: "마라케스 유물(Maraketh Relic)",
+          title: "마라케스의 유물(Maraketh Artefacts)",
           badge: "힘 스태킹",
           recommended: false,
           desc: "힘(Strength) 15% 증가 및 모래 원반/냉기 점화 연계 보너스 제공. 힘 스태킹이나 사구의 모래(Sand of the Dunes) 변형 빌드에 적합합니다."
@@ -526,19 +526,19 @@ window.POE2_BUILD_DATA = {
       label: "방어 양식(Defensive Style)",
       options: [
         {
-          title: "절제(Temperance)",
+          title: "절제(Restraint)",
           badge: "엔드게임 추천",
           recommended: true,
           desc: "격노(Rage) 하나당 명중 생명력 상실량의 0.5%(최대 50%)를 예방하고 4초에 걸쳐 분산 상실합니다. 광폭(Berserk)과 함께 쓰면 즉사 방지 능력이 탁월합니다."
         },
         {
-          title: "풍요(Bounty)",
+          title: "풍요(Abundance)",
           badge: "지속 전투",
           recommended: false,
           desc: "생명력 흡수가 최대 생명력을 초과해 넘칠 수 있습니다(오버리치). 타수가 많고 물리 흡수 세팅이 잘 갖춰진 맵핑 위주 플레이에 쾌적합니다."
         },
         {
-          title: "유인과 반격(Decoy and Reprisal)",
+          title: "유인과 반격(Bait and Switch)",
           badge: "튕겨내기",
           recommended: false,
           desc: "최근 4초 내 튕겨내지(Deflect) 않았다면 명중을 튕겨내고 격분 충전을 얻습니다. 민첩/회피 혼합 세팅에 어울립니다."
@@ -549,8 +549,8 @@ window.POE2_BUILD_DATA = {
 
   gear: [
     {
-      slot: "양손 철퇴 (주력 무기)",
-      base: "Two Hand Mace",
+      slot: "양손 철퇴(Two Hand Mace)",
+      base: "주력 무기",
       category: "weapon",
       affixes: [
         { tier: 1, text: "물리 피해 증가(% Increased Physical Damage) + 플랫 물리 피해" },
@@ -560,8 +560,8 @@ window.POE2_BUILD_DATA = {
       ]
     },
     {
-      slot: "방패 (거인의 피 / 스왑용)",
-      base: "Tower Shield",
+      slot: "방패(Shield)",
+      base: "대형 방패(Tower Shield)",
       category: "weapon",
       affixes: [
         { tier: 1, text: "높은 방어도(Armour) + 막기 확률(Block Chance)" },
@@ -570,8 +570,8 @@ window.POE2_BUILD_DATA = {
       ]
     },
     {
-      slot: "갑옷 (Body Armour)",
-      base: "Plate / Armour Base",
+      slot: "갑옷(Body Armour)",
+      base: "방어도 기반(Armour)",
       category: "armour",
       affixes: [
         { tier: 1, text: "높은 방어도(Armour) + 최대 생명력(Maximum Life)" },
@@ -580,8 +580,8 @@ window.POE2_BUILD_DATA = {
       ]
     },
     {
-      slot: "투구 (Helmet)",
-      base: "Armour Base",
+      slot: "투구(Helmet)",
+      base: "방어도 기반(Armour)",
       category: "armour",
       affixes: [
         { tier: 1, text: "최대 생명력(Maximum Life) + 부족한 원소 저항" },
@@ -590,8 +590,8 @@ window.POE2_BUILD_DATA = {
       ]
     },
     {
-      slot: "장갑 (Gloves)",
-      base: "Armour Base",
+      slot: "장갑(Gloves)",
+      base: "방어도 기반(Armour)",
       category: "armour",
       affixes: [
         { tier: 1, text: "공격에 플랫 물리 피해 추가 + 공격 속도(Attack Speed)" },
@@ -600,8 +600,8 @@ window.POE2_BUILD_DATA = {
       ]
     },
     {
-      slot: "장화 (Boots)",
-      base: "Armour Base",
+      slot: "장화(Boots)",
+      base: "방어도 기반(Armour)",
       category: "armour",
       affixes: [
         { tier: 1, text: "이동 속도(Movement Speed) 25~35%" },
@@ -610,18 +610,18 @@ window.POE2_BUILD_DATA = {
       ]
     },
     {
-      slot: "목걸이 (Amulet)",
-      base: "Strength / Spirit Base",
+      slot: "목걸이(Amulet)",
+      base: "힘 · 정신력 기반",
       category: "accessory",
       affixes: [
         { tier: 1, text: "근접 스킬 레벨 +(Level of all Melee Skills) + 정신력(Spirit)" },
         { tier: 1, text: "최대 생명력 + 힘(Strength) / 모든 능력치" },
-        { tier: 2, text: "성유(Anoint): 여진 확률 또는 강타 범위 핵심 패시브" }
+        { tier: 2, text: "성유(Anoint): 대지 분쇄(Split the Earth) 또는 두개골 타쇄자(Skullcrusher)" }
       ]
     },
     {
-      slot: "반지 · 허리띠 (Rings & Belt)",
-      base: "Heavy Belt / Breach Ring",
+      slot: "반지 · 허리띠(Ring & Belt)",
+      base: "무거운 허리띠 · 균열 반지",
       category: "accessory",
       affixes: [
         { tier: 1, text: "공격에 플랫 물리 피해 추가 + 원소/카오스 저항 상한 맞춤" },
@@ -630,8 +630,8 @@ window.POE2_BUILD_DATA = {
       ]
     },
     {
-      slot: "주얼 (Jewels)",
-      base: "Ruby (힘 기반)",
+      slot: "주얼(Jewel)",
+      base: "루비(Ruby)",
       category: "accessory",
       affixes: [
         { tier: 1, text: "강타 스킬 피해 / 철퇴 피해 / 여진(Aftershock) 확률" },
@@ -651,14 +651,15 @@ window.POE2_BUILD_DATA = {
     { cat: "ascendancy", catLabel: "전직 노드", ko: "전쟁의 교훈", en: "Lessons in War", desc: "원소 무기 투척 스킬(녹아내린 신의 용광로 등) 3종 중 하나를 선택해 습득." },
     { cat: "ascendancy", catLabel: "전직 노드", ko: "녹아내린 신의 용광로", en: "Forge of the Molten One", desc: "전쟁의 교훈 화염 선택지. 화염 무기를 던져 지면에 박고 추가 화염 연계를 유발." },
     { cat: "ascendancy", catLabel: "전직 노드", ko: "전투의 전통", en: "Traditions of Combat", desc: "카루이/바알/마라케스 유물 중 하나를 선택해 생명력·물리 피해·요구치 감소 등 획득." },
-    { cat: "ascendancy", catLabel: "전직 노드", ko: "절제", en: "Temperance", desc: "격노(Rage) 수치를 활용해 명중 생명력 상실의 최대 50%를 4초에 걸쳐 분산." },
-    { cat: "ascendancy", catLabel: "전직 노드", ko: "풍요", en: "Bounty", desc: "생명력 흡수가 최대 생명력을 초과해 넘칠 수 있도록 허용." },
+    { cat: "ascendancy", catLabel: "전직 노드", ko: "절제", en: "Restraint", desc: "격노(Rage) 수치를 활용해 명중 생명력 상실의 최대 50%를 4초에 걸쳐 분산." },
+    { cat: "ascendancy", catLabel: "전직 노드", ko: "풍요", en: "Abundance", desc: "생명력 흡수가 최대 생명력을 초과해 넘칠 수 있도록 허용." },
+    { cat: "ascendancy", catLabel: "전직 노드", ko: "유인과 반격", en: "Bait and Switch", desc: "최근 4초 내 튕겨내지 않았다면 명중을 튕겨내고 격분 충전을 부여." },
 
     { cat: "skill", catLabel: "스킬 젬", ko: "산산조각", en: "Sunder", desc: "본 빌드의 메인 주력 철퇴 강타 스킬. 전방에 균열 파동을 일으켜 광역 충격파를 발생." },
     { cat: "skill", catLabel: "스킬 젬", ko: "대장간 망치", en: "Forge Hammer", desc: "화염 망치를 지면에 박아 넣은 뒤 함성으로 용암 균열을 폭발시키는 보스 핵심 스킬." },
     { cat: "skill", catLabel: "스킬 젬", ko: "신들의 망치", en: "Hammer of the Gods", desc: "강력 기절(Heavy Stun)로 영광(Glory)을 쌓아 하늘에서 거대한 망치를 낙하시키는 극딜기." },
-    { cat: "skill", catLabel: "스킬 젬", ko: "구르며 강타", en: "Rolling Slam", desc: "액트 1~2 초반 주력 스킬. 전진하며 2연속 강타로 적의 기절 게이지를 빠르게 누적." },
-    { cat: "skill", catLabel: "스킬 젬", ko: "뼈 부수기", en: "Boneshatter", desc: "기절 준비(Primed for Stun) 상태의 적을 타격해 강력한 광역 충격파를 발생." },
+    { cat: "skill", catLabel: "스킬 젬", ko: "몰려오는 강타", en: "Rolling Slam", desc: "액트 1~2 초반 주력 스킬. 전진하며 2연속 강타로 적의 기절 게이지를 빠르게 누적." },
+    { cat: "skill", catLabel: "스킬 젬", ko: "뼈 박살", en: "Boneshatter", desc: "기절 준비(Primed for Stun) 상태의 적을 타격해 강력한 광역 충격파를 발생." },
     { cat: "skill", catLabel: "스킬 젬", ko: "방어구 파괴자", en: "Armour Breaker", desc: "적의 방어구를 빠르게 완전히 파괴해 산산조각(Sunder) 및 주운 판금 시너지를 발동." },
     { cat: "skill", catLabel: "스킬 젬", ko: "지진 함성", en: "Seismic Cry", desc: "주변 적을 도발하고 다음 강타 공격을 강화해 추가 여진(Aftershock)을 발생시키는 핵심 함성." },
     { cat: "skill", catLabel: "스킬 젬", ko: "지옥불 함성", en: "Infernal Cry", desc: "다음 공격에 화염 피해를 부여하고 함성 범위 내 적 처치 시 화염 폭발을 유발." },
@@ -668,10 +669,10 @@ window.POE2_BUILD_DATA = {
     { cat: "support", catLabel: "보조 젬", ko: "여진", en: "Aftershock", desc: "직접 사용하는 강타 스킬에 추가 여진(Aftershock) 폭발 확률을 부여." },
     { cat: "support", catLabel: "보조 젬", ko: "격변", en: "Upheaval", desc: "산산조각(Sunder) 같은 균열 생성 스킬에 추가 균열 갈래를 생성해 맵핑 범위 확대." },
     { cat: "support", catLabel: "보조 젬", ko: "묵직한 휘두르기", en: "Heavy Swing", desc: "공격 속도가 소폭 감소하는 대신 근접 물리 피해를 크게 증폭." },
-    { cat: "support", catLabel: "보조 젬", ko: "순수한 잔혹", en: "Pure Brutality", desc: "원소/카오스 피해를 포기하는 대신 순수 물리 피해를 강력하게 증폭." },
+    { cat: "support", catLabel: "보조 젬", ko: "포악함", en: "Brutality", desc: "원소/카오스 피해를 포기하는 대신 순수 물리 피해를 강력하게 증폭." },
     { cat: "support", catLabel: "보조 젬", ko: "충돌 충격파", en: "Impact Shockwave", desc: "근접 타격으로 적을 강력 기절시킬 때 주변에 추가 여진 충격파 발생." },
-    { cat: "support", catLabel: "보조 젬", ko: "확대된 영역", en: "Magnified Area", desc: "보조 대상 스킬의 효과 범위(AoE)를 증가시켜 맵핑 편의성 강화." },
-    { cat: "support", catLabel: "보조 젬", ko: "집중된 영역", en: "Concentrated Area", desc: "효과 범위가 줄어드는 대신 보스전 단일 화력을 크게 증폭." },
+    { cat: "support", catLabel: "보조 젬", ko: "범위 확대", en: "Magnified Area", desc: "보조 대상 스킬의 효과 범위(AoE)를 증가시켜 맵핑 편의성 강화." },
+    { cat: "support", catLabel: "보조 젬", ko: "범위 집중", en: "Concentrated Area", desc: "효과 범위가 줄어드는 대신 보스전 단일 화력을 크게 증폭." },
     { cat: "support", catLabel: "보조 젬", ko: "근접 전투", en: "Close Combat", desc: "적과 가까운 거리에서 타격할수록 공격 피해가 증폭." },
 
     { cat: "spirit", catLabel: "정신력 젬", ko: "재의 전령", en: "Herald of Ash", desc: "정신력 30 점유. 과잉살상 피해로 적 처치 시 주변 적을 점화하는 화염 폭발 발생." },
@@ -680,11 +681,11 @@ window.POE2_BUILD_DATA = {
     { cat: "spirit", catLabel: "정신력 젬", ko: "광폭", en: "Berserk", desc: "정신력 30 점유. 활성화 동안 격노(Rage) 효과를 대폭 강화." },
     { cat: "spirit", catLabel: "정신력 젬", ko: "긴요한 시기", en: "Time of Need", desc: "정신력 30 점유. 주기적으로 생명력을 회복하고 저주 및 원소 상태 이상을 자동 제거." },
 
-    { cat: "notable", catLabel: "주요 패시브", ko: "스매시", en: "Smash", desc: "근접 피해 20% 증가, 강력 기절 상태의 적에게 주는 근접 피해 40% 증가." },
+    { cat: "notable", catLabel: "주요 패시브", ko: "박살", en: "Smash", desc: "근접 피해 20% 증가, 강력 기절 상태의 적에게 주는 근접 피해 40% 증가." },
     { cat: "notable", catLabel: "주요 패시브", ko: "집요", en: "Relentless", desc: "방어도 15% 증가, 1초마다 생명력의 0.5% 재생, 힘 +10." },
     { cat: "notable", catLabel: "주요 패시브", ko: "타쇄하는 평결", en: "Crushing Verdict", desc: "공격 속도 5% 감소, 기절 축적 30% 증가, 공격 피해 50% 증가." },
     { cat: "notable", catLabel: "주요 패시브", ko: "반향하는 충격", en: "Reverberating Impact", desc: "파괴되는 방어구 25% 증가, 공격 효과 범위 12% 증가." },
-    { cat: "notable", catLabel: "주요 패시브", ko: "대지 분널", en: "Split the Earth", desc: "직접 사용하는 철퇴 강타 스킬이 10% 확률로 추가 여진 유발 (성유: 고립·집착·혐오)." },
+    { cat: "notable", catLabel: "주요 패시브", ko: "대지 분쇄", en: "Split the Earth", desc: "직접 사용하는 철퇴 강타 스킬이 10% 확률로 추가 여진 유발 (성유: 고립·집착·혐오)." },
     { cat: "notable", catLabel: "주요 패시브", ko: "두개골 타쇄자", en: "Skullcrusher", desc: "강력 기절 상태의 적에게 철퇴로 주는 피해 20% 증폭 (성유: 진노·고립·진노)." },
     { cat: "notable", catLabel: "주요 패시브", ko: "격파의 일격", en: "Shattering Blow", desc: "강력 기절 상태의 적에게 주는 근접 피해 50% 증가." },
     { cat: "notable", catLabel: "주요 패시브", ko: "거대함", en: "Titanic", desc: "기절 축적 30% 증가, 기절 한계치 30% 증가, 힘 5% 증가." },
