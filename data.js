@@ -22,22 +22,22 @@ window.POE2_BUILD_DATA = {
         "Lv.31 산산조각(Sunder) 해금 전까지, 실제 1~2등급 미가공 보조 젬만으로 구성하는 실전 액트 1~2 세팅입니다. 듀얼리스트(Duelist)로 미가공 스킬 젬을 깎을 때 좌측 무기 탭에서 '철퇴(Mace)'를 선택하세요.",
       gemSetups: [
         {
-          role: "Lv.1+ · 맵핑 기절 유발 (1등급 보조 젬 · 강타 전용)",
+          role: "Lv.1+ · 맵핑 기절 유발 (1등급 보조 젬 · 강타)",
           gems: [
             { name: "몰려오는 강타(Rolling Slam)", type: "str", main: true },
             { name: "포악함 I(Brutality I)", type: "str" },
             { name: "전쟁의 주먹 I(Fist of War I)", type: "str" }
           ],
-          note: "몰려오는 강타(Rolling Slam)는 '강타(Slam)' 스킬이므로 타격 전용인 충돌 충격파는 장착되지 않습니다. 1등급 추천인 포악함 I + 전쟁의 주먹 I를 끼우고, 2등급 해금 시 기절 I(Stun I)이나 기세(Momentum)로 취향껏 조율하세요."
+          note: "미가공 스킬 젬(1레벨) + 1등급 보조 젬 2개. 몰려오는 강타(Rolling Slam)는 강타(Slam) 스킬이므로 타격 전용인 충돌 충격파는 장착 불가합니다. 2등급 보조 젬 해금 시 기절 I(Stun I)이나 기세(Momentum)로 교체 가능합니다."
         },
         {
-          role: "Lv.1+ · 기절 마무리 광역 폭발 (1등급 보조 젬 · 타격 전용)",
+          role: "Lv.1+ · 기절 마무리 광역 폭발 (1등급 보조 젬 · 타격)",
           gems: [
             { name: "뼈 박살(Boneshatter)", type: "str", main: true },
             { name: "충돌 충격파(Impact Shockwave)", type: "str" },
             { name: "처형 I(Execute I)", type: "str" }
           ],
-          note: "뼈 박살(Boneshatter)은 '근접 타격(Strike)' 스킬이라 충돌 충격파(Impact Shockwave)가 정상 장착됩니다. 기절 준비(Primed for Stun) 상태의 적을 마무리해 충격파로 광역 정리합니다."
+          note: "뼈 박살(Boneshatter)은 근접 타격(Strike) 스킬이므로 충돌 충격파(Impact Shockwave)가 정상 장착됩니다. 기절 준비(Primed for Stun) 상태의 적을 마무리해 광역 충격파를 터뜨립니다."
         },
         {
           role: "Lv.1+ · 보스 평타 & 격노 수급 (무기 기본 스킬)",
@@ -46,17 +46,26 @@ window.POE2_BUILD_DATA = {
             { name: "빠른 공격 I(Rapid Attacks I)", type: "dex" },
             { name: "격노 I(Rage I)", type: "str" }
           ],
-          note: "철퇴 장착 시 기본 제공되는 철퇴 타격(Mace Strike)에 빠른 공격 I + 격노 I를 끼우면 보스전에서 마나 소모 없이 빠르게 격노(Rage)를 쌓을 수 있습니다."
+          note: "철퇴 장착 시 기본 제공되는 마나 소모 0 평타입니다. 보스전에서 빠르게 격노(Rage)를 쌓고 마나를 절약합니다."
         },
         {
-          role: "Lv.6+ / Lv.10+ / Lv.22+ · 순차 추가 스킬",
+          role: "Lv.6+ · 방어구 파괴 (3레벨 스킬 젬)",
           gems: [
-            { name: "지옥불 함성(Infernal Cry)", type: "str", main: true },
             { name: "방어구 파괴자(Armour Breaker)", type: "str", main: true },
-            { name: "재의 전령(Herald of Ash)", type: "spirit", main: true },
-            { name: "도약 강타(Leap Slam)", type: "str", main: true }
+            { name: "방어구 철거자 I(Armour Demolisher I)", type: "str" },
+            { name: "방어구 폭발(Armour Explosion)", type: "str" }
           ],
-          note: "Lv.6(3레벨 젬): 지옥불 함성·방어구 파괴자 해금 → Lv.10(4레벨 정신력 젬, 액트 1 왕의 안개 퀘스트): 재의 전령(정신력 30) 활성화 → Lv.22(7레벨 젬): 도약 강타 이동기 추가."
+          note: "Lv.6(미가공 스킬 젬 3레벨)에 해금. 보스 방어구를 빠르게 완전히 파괴하고, 잡몹 방어구 파괴 시 폭발 피해를 유발합니다."
+        },
+        {
+          role: "Lv.6~22 · 단독 유틸 & 정신력 버프 (각각 별도 슬롯)",
+          standalone: true,
+          gems: [
+            { name: "지옥불 함성(Infernal Cry) [Lv.6+]", type: "str", main: true },
+            { name: "재의 전령(Herald of Ash) [Lv.10+ · 정신력 30]", type: "spirit", main: true },
+            { name: "도약 강타(Leap Slam) [Lv.22+ · 7레벨 젬]", type: "str", main: true }
+          ],
+          note: "위 3개는 서로 연결하는 젬이 아니라 각각 별도 스킬 슬롯에 넣습니다. 액트 1 왕의 안개 퀘스트로 정신력 30과 4레벨 정신력 젬을 얻으면 재의 전령(Herald of Ash)을 켜세요."
         }
       ],
       rotation: [
@@ -96,21 +105,32 @@ window.POE2_BUILD_DATA = {
           note: "격변(Upheaval, 1등급)으로 균열 갈래를 늘리고, 여진 I(Aftershock I, 2등급)과 전쟁의 주먹 I(1등급)을 연결합니다. 4링크/Lv.45+ 도달 시 묵직한 휘두르기(Heavy Swing, 4등급)를 추가합니다."
         },
         {
-          role: "방어구 파괴 · 보스 준비 (무기 세트 III)",
+          role: "방어구 파괴 스킬 (무기 세트 III)",
           gems: [
             { name: "방어구 파괴자(Armour Breaker)", type: "str", main: true },
-            { name: "도약 강타(Leap Slam)", type: "str", main: true },
-            { name: "지옥불 함성(Infernal Cry)", type: "str", main: true }
+            { name: "방어구 철거자 I(Armour Demolisher I)", type: "str" },
+            { name: "방어구 폭발(Armour Explosion)", type: "str" }
           ],
-          note: "산산조각(Sunder)은 방어구가 완전히 파괴된 적에게 확정 치명타/추가 시너지를 내므로 보스전에서 방어구 파괴자(Armour Breaker)를 먼저 넣습니다."
+          note: "보스전에서 방어구를 완전히 파괴해 산산조각(Sunder) 화력과 주운 판금(Scavenged Plating) 방어도 중첩을 동시에 발동시킵니다."
         },
         {
-          role: "정신력(Spirit) 버프 세팅",
+          role: "이동기 · 함성 (각각 별도 슬롯 · 무기 세트 III)",
+          standalone: true,
           gems: [
-            { name: "재의 전령(Herald of Ash)", type: "spirit", main: true },
-            { name: "주운 판금(Scavenged Plating)", type: "spirit", main: true }
+            { name: "도약 강타(Leap Slam) + 기절 I(Stun I)", type: "str", main: true },
+            { name: "지옥불 함성(Infernal Cry) + 지속시간 연장 I(Persistence I)", type: "str", main: true },
+            { name: "지진 함성(Seismic Cry) [Lv.41+ · 11레벨 젬]", type: "str", main: true }
           ],
-          note: "방어구 파괴 시 주운 판금(Scavenged Plating) 중첩이 쌓여 방어도가 크게 증폭됩니다."
+          note: "Lv.41에 11레벨 미가공 스킬 젬을 얻으면 지진 함성(Seismic Cry)을 추가해 다음 강타에 추가 여진을 부여합니다."
+        },
+        {
+          role: "정신력(Spirit) 버프 (각각 별도 슬롯 · 총 60)",
+          standalone: true,
+          gems: [
+            { name: "재의 전령(Herald of Ash) [정신력 30]", type: "spirit", main: true },
+            { name: "주운 판금(Scavenged Plating) [정신력 30]", type: "spirit", main: true }
+          ],
+          note: "방어구 파괴 시 주운 판금(Scavenged Plating) 중첩이 쌓여 중첩당 방어도가 4% 증폭(최대 10중첩)됩니다."
         }
       ],
       rotation: [
@@ -151,21 +171,31 @@ window.POE2_BUILD_DATA = {
           note: "여진(Aftershock)이 합류하면 산산조각(Sunder) 1타로 2중 파동이 터지며 1~10티어 맵핑 속도가 비약적으로 상승합니다."
         },
         {
-          role: "보스 폭딜 연계 (무기 세트 II)",
+          role: "보스 주력 투척기 (무기 세트 II · 산산조각과 보조 젬 비중복)",
           gems: [
             { name: "대장간 망치(Forge Hammer)", type: "str", main: true },
-            { name: "지진 함성(Seismic Cry)", type: "str", main: true },
+            { name: "화염 조율(Fire Infusion)", type: "str" },
             { name: "범위 집중(Concentrated Area)", type: "int" },
-            { name: "근접 전투(Close Combat)", type: "dex" }
+            { name: "근접 전투 I(Close Combat I)", type: "dex" }
           ],
-          note: "대장간 망치(Forge Hammer)를 지면에 박아 넣은 뒤 지진 함성(Seismic Cry)을 외치면 용암 균열과 추가 여진이 연쇄 폭발합니다."
+          note: "대장간 망치(Forge Hammer)를 지면에 박아 넣은 뒤 별도 슬롯의 지진 함성(Seismic Cry)을 외치면 용암 균열이 폭발합니다. (4개 보조 젬 모두 PoE2DB 호환 확인)"
         },
         {
-          role: "정신력(Spirit) 오라 확장",
+          role: "보스 강화 함성 (무기 세트 III · 별도 슬롯)",
           gems: [
-            { name: "재의 전령(Herald of Ash)", type: "spirit", main: true },
-            { name: "주운 판금(Scavenged Plating)", type: "spirit", main: true },
-            { name: "압도적인 존재감(Overwhelming Presence)", type: "spirit", main: true }
+            { name: "지진 함성(Seismic Cry)", type: "str", main: true },
+            { name: "재사용 대기시간 회복 I(Cooldown Recovery I)", type: "int" },
+            { name: "격앙된 함성 I(Enraged Warcry I)", type: "str" }
+          ],
+          note: "지진 함성(Seismic Cry)은 대장간 망치(Forge Hammer)와 링크하는 보조 젬이 아니라 별도 함성 슬롯입니다. 재사용 대기시간 회복 I로 회전율을 높입니다."
+        },
+        {
+          role: "정신력(Spirit) 오라 확장 (각각 별도 슬롯 · 총 90)",
+          standalone: true,
+          gems: [
+            { name: "재의 전령(Herald of Ash) [정신력 30]", type: "spirit", main: true },
+            { name: "주운 판금(Scavenged Plating) [정신력 30]", type: "spirit", main: true },
+            { name: "압도적인 존재감(Overwhelming Presence) [정신력 30]", type: "spirit", main: true }
           ],
           note: "갑옷/목걸이에서 정신력(Spirit) 90 이상을 확보해 압도적인 존재감(Overwhelming Presence)을 추가하면 보스 기절 문턱값이 낮아집니다."
         }
@@ -200,33 +230,35 @@ window.POE2_BUILD_DATA = {
           role: "최종 맵핑 6링크 (무기 세트 I)",
           gems: [
             { name: "산산조각(Sunder)", type: "str", main: true },
-            { name: "전쟁의 주먹(Fist of War)", type: "str" },
-            { name: "여진(Aftershock)", type: "str" },
+            { name: "전쟁의 주먹 I(Fist of War I)", type: "str" },
+            { name: "여진 I(Aftershock I)", type: "str" },
             { name: "격변(Upheaval)", type: "str" },
             { name: "묵직한 휘두르기(Heavy Swing)", type: "str" },
-            { name: "포악함(Brutality)", type: "str" }
+            { name: "포악함 I(Brutality I)", type: "str" }
           ],
-          note: "순수 물리 세팅 시 포악함(Brutality)을, 화염 변환/녹아내린 신의 용광로(Forge of the Molten One) 시너지 세팅 시 원소/근접 전투 보조로 교체합니다."
+          note: "PoE2DB 호환 100% 확인된 순수 물리 6링크입니다. 화염 변환/녹아내린 신의 용광로(Forge of the Molten One) 시너지 세팅 시 포악함 I만 원소/근접 전투 보조로 교체합니다."
         },
         {
-          role: "피너클 보스 일격기 (무기 세트 II)",
+          role: "피너클 보스 일격기 (무기 세트 II · 상위 등급 분리)",
           gems: [
             { name: "신들의 망치(Hammer of the Gods)", type: "str", main: true },
-            { name: "전쟁의 주먹(Fist of War)", type: "str" },
+            { name: "전쟁의 주먹 II(Fist of War II)", type: "str" },
+            { name: "여진 II(Aftershock II)", type: "str" },
             { name: "범위 집중(Concentrated Area)", type: "int" },
-            { name: "여진(Aftershock)", type: "str" }
+            { name: "근접 전투 I(Close Combat I)", type: "dex" }
           ],
-          note: "강력 기절(Heavy Stun)로 영광(Glory) 수치를 채운 뒤 지진 함성(Seismic Cry)과 함께 투하해 보스 체력을 단숨에 삭제합니다."
+          note: "강력 기절(Heavy Stun)로 영광(Glory) 수치를 채운 뒤 지진 함성(Seismic Cry)과 함께 투하합니다. 산산조각(Sunder)과 겹치지 않도록 보조 젬 등급(I / II)을 분리하거나 비중복 보조 젬을 사용합니다."
         },
         {
-          role: "최종 정신력(Spirit) 방어·화력",
+          role: "최종 정신력(Spirit) 버프 (각각 별도 슬롯 · 총 120)",
+          standalone: true,
           gems: [
-            { name: "주운 판금(Scavenged Plating)", type: "spirit", main: true },
-            { name: "광폭(Berserk)", type: "spirit", main: true },
-            { name: "긴요한 시기(Time of Need)", type: "spirit", main: true },
-            { name: "압도적인 존재감(Overwhelming Presence)", type: "spirit", main: true }
+            { name: "주운 판금(Scavenged Plating) [30]", type: "spirit", main: true },
+            { name: "광폭(Berserk) [30]", type: "spirit", main: true },
+            { name: "긴요한 시기(Time of Need) [30]", type: "spirit", main: true },
+            { name: "압도적인 존재감(Overwhelming Presence) [30]", type: "spirit", main: true }
           ],
-          note: "절제(Restraint) 전직 노드와 광폭(Berserk)을 조합하면 격노(Rage)로 피해 지연과 공격력 증폭을 동시에 얻습니다."
+          note: "절제(Restraint) 전직 노드와 광폭(Berserk)을 조합하면 격노(Rage)로 피해 지연과 공격력 증폭을 동시에 얻습니다. (정신력 90 구간이면 긴요한 시기 또는 압도적인 존재감 중 택1)"
         }
       ],
       rotation: [
@@ -316,7 +348,7 @@ window.POE2_BUILD_DATA = {
           color: "lavender",
           name: "대지 분쇄(Split the Earth)",
           setTag: "무기 세트 I",
-          effect: "직접 사용하는 철퇴 강타 스킬이 10% 확률로 추가 여진(Aftershock) 유발. 산산조각(Sunder) 맵핑 체감을 극대화합니다.",
+          effect: "직접 사용하는 철퇴 강타 스킬이 20%의 초과 확률로 여진(Aftershock) 유발. 산산조각(Sunder) 맵핑 체감을 극대화합니다.",
           anoint: "액체 감정(성유): 고립 · 집착 · 혐오"
         },
         {
@@ -699,7 +731,7 @@ window.POE2_BUILD_DATA = {
     { cat: "notable", catLabel: "주요 패시브", ko: "집요", en: "Relentless", desc: "방어도 15% 증가, 1초마다 생명력의 0.5% 재생, 힘 +10." },
     { cat: "notable", catLabel: "주요 패시브", ko: "타쇄하는 평결", en: "Crushing Verdict", desc: "공격 속도 5% 감소, 기절 축적 30% 증가, 공격 피해 50% 증가." },
     { cat: "notable", catLabel: "주요 패시브", ko: "반향하는 충격", en: "Reverberating Impact", desc: "파괴되는 방어구 25% 증가, 공격 효과 범위 12% 증가." },
-    { cat: "notable", catLabel: "주요 패시브", ko: "대지 분쇄", en: "Split the Earth", desc: "직접 사용하는 철퇴 강타 스킬이 10% 확률로 추가 여진 유발 (성유: 고립·집착·혐오)." },
+    { cat: "notable", catLabel: "주요 패시브", ko: "대지 분쇄", en: "Split the Earth", desc: "직접 사용하는 철퇴 강타 스킬이 20%의 초과 확률로 여진 유발 (성유: 고립·집착·혐오)." },
     { cat: "notable", catLabel: "주요 패시브", ko: "두개골 타쇄자", en: "Skullcrusher", desc: "강력 기절 상태의 적에게 철퇴로 주는 피해 20% 증폭 (성유: 진노·고립·진노)." },
     { cat: "notable", catLabel: "주요 패시브", ko: "격파의 일격", en: "Shattering Blow", desc: "강력 기절 상태의 적에게 주는 근접 피해 50% 증가." },
     { cat: "notable", catLabel: "주요 패시브", ko: "거대함", en: "Titanic", desc: "기절 축적 30% 증가, 기절 한계치 30% 증가, 힘 5% 증가." },
