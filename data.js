@@ -16,28 +16,34 @@ window.POE2_BUILD_DATA = {
     {
       id: "step-1",
       shortLabel: "1단계",
-      levelRange: "Lv. 1 – 30 · 액트 1~2",
-      title: "초반 철퇴 스타터 & 저레벨 젬 세팅",
+      levelRange: "Lv. 1 – 13 · 액트 1 전체",
+      title: "액트 1 스타터 · 1등급 보조 젬 풀세팅",
       summary:
-        "Lv.31 산산조각(Sunder) 해금 전까지, 실제 1~2등급 미가공 보조 젬만으로 구성하는 실전 액트 1~2 세팅입니다. 듀얼리스트(Duelist)로 미가공 스킬 젬을 깎을 때 좌측 무기 탭에서 '철퇴(Mace)'를 선택하세요.",
+        "Lv.1 시작부터 액트 1 최종 보스까지 생략 없이 쓰는 구간입니다. 듀얼리스트(Duelist)로 미가공 스킬 젬을 깎을 때 좌측 무기 탭에서 '철퇴(Mace)'를 선택하고, 보조 젬 창 하단 '추천 젬만 보기'를 해제하세요.",
+      targets: [
+        { label: "스킬·보조 젬", value: "1~4레벨 스킬 / 1등급 보조" },
+        { label: "정신력(Spirit)", value: "30 (액트 1 왕의 안개)" },
+        { label: "핵심 저항", value: "냉기 저항 30~50% (1막 보스)" },
+        { label: "무기 교체", value: "물리 피해 높은 양손 철퇴" }
+      ],
       gemSetups: [
         {
-          role: "Lv.1+ · 맵핑 기절 유발 (1등급 보조 젬 · 강타)",
+          role: "Lv.1+ · 맵핑 기절 유발 (강타 · 1등급 보조 젬)",
           gems: [
             { name: "몰려오는 강타(Rolling Slam)", type: "str", main: true },
             { name: "포악함 I(Brutality I)", type: "str" },
             { name: "전쟁의 주먹 I(Fist of War I)", type: "str" }
           ],
-          note: "미가공 스킬 젬(1레벨) + 1등급 보조 젬 2개. 몰려오는 강타(Rolling Slam)는 강타(Slam) 스킬이므로 타격 전용인 충돌 충격파는 장착 불가합니다. 2등급 보조 젬 해금 시 기절 I(Stun I)이나 기세(Momentum)로 교체 가능합니다."
+          note: "미가공 스킬 젬 1레벨로 습득. 강타(Slam) 스킬이므로 타격 전용인 충돌 충격파는 장착 불가입니다. 1타로 기절 게이지를 채우는 주력 시동기입니다."
         },
         {
-          role: "Lv.1+ · 기절 마무리 광역 폭발 (1등급 보조 젬 · 타격)",
+          role: "Lv.1+ · 기절 마무리 광역 폭발 (근접 타격 · 1등급 보조 젬)",
           gems: [
             { name: "뼈 박살(Boneshatter)", type: "str", main: true },
             { name: "충돌 충격파(Impact Shockwave)", type: "str" },
             { name: "처형 I(Execute I)", type: "str" }
           ],
-          note: "뼈 박살(Boneshatter)은 근접 타격(Strike) 스킬이므로 충돌 충격파(Impact Shockwave)가 정상 장착됩니다. 기절 준비(Primed for Stun) 상태의 적을 마무리해 광역 충격파를 터뜨립니다."
+          note: "근접 타격(Strike) 스킬이라 충돌 충격파(Impact Shockwave)가 정상 장착됩니다. 적 머리 위 기절 준비 표시가 뜨면 즉시 눌러 무리를 한 번에 정리합니다."
         },
         {
           role: "Lv.1+ · 보스 평타 & 격노 수급 (무기 기본 스킬)",
@@ -46,82 +52,184 @@ window.POE2_BUILD_DATA = {
             { name: "빠른 공격 I(Rapid Attacks I)", type: "dex" },
             { name: "격노 I(Rage I)", type: "str" }
           ],
-          note: "철퇴 장착 시 기본 제공되는 마나 소모 0 평타입니다. 보스전에서 빠르게 격노(Rage)를 쌓고 마나를 절약합니다."
+          note: "철퇴 장착 시 무료 제공(마나 소모 0). 보스전에서 격노(Rage)를 빠르게 쌓고 마나 물약을 아끼는 용도입니다."
         },
         {
-          role: "Lv.6+ · 방어구 파괴 (3레벨 스킬 젬)",
+          role: "Lv.6+ · 방어구 파괴 (3레벨 스킬 젬 · 1등급 보조 젬)",
           gems: [
             { name: "방어구 파괴자(Armour Breaker)", type: "str", main: true },
             { name: "방어구 철거자 I(Armour Demolisher I)", type: "str" },
             { name: "방어구 폭발(Armour Explosion)", type: "str" }
           ],
-          note: "Lv.6(미가공 스킬 젬 3레벨)에 해금. 보스 방어구를 빠르게 완전히 파괴하고, 잡몹 방어구 파괴 시 폭발 피해를 유발합니다."
+          note: "Lv.6에 3레벨 미가공 스킬 젬이 나오면 즉시 습득합니다. 보스 방어구를 완전히 파괴해 물리 피해를 크게 끌어올립니다."
         },
         {
-          role: "Lv.6~22 · 단독 유틸 & 정신력 버프 (각각 별도 슬롯)",
+          role: "Lv.6+ · 보스 화염 함성 (3레벨 스킬 젬)",
+          gems: [
+            { name: "지옥불 함성(Infernal Cry)", type: "str", main: true },
+            { name: "지속시간 연장 I(Prolonged Duration I)", type: "str" }
+          ],
+          note: "보스나 희귀 몹 앞에서 먼저 외쳐 다음 강타에 화염 추가 피해와 처치 시 폭발을 부여합니다."
+        },
+        {
+          role: "Lv.10+ · 정신력 버프 (4레벨 정신력 젬 · 정신력 30)",
           standalone: true,
           gems: [
-            { name: "지옥불 함성(Infernal Cry) [Lv.6+]", type: "str", main: true },
-            { name: "재의 전령(Herald of Ash) [Lv.10+ · 정신력 30]", type: "spirit", main: true },
-            { name: "도약 강타(Leap Slam) [Lv.22+ · 7레벨 젬]", type: "str", main: true }
+            { name: "재의 전령(Herald of Ash) [맵핑 추천 · 30]", type: "spirit", main: true },
+            { name: "주운 판금(Scavenged Plating) [생존 택1 · 30]", type: "spirit", main: true }
           ],
-          note: "위 3개는 서로 연결하는 젬이 아니라 각각 별도 스킬 슬롯에 넣습니다. 액트 1 왕의 안개 퀘스트로 정신력 30과 4레벨 정신력 젬을 얻으면 재의 전령(Herald of Ash)을 켜세요."
+          note: "액트 1 왕의 안개 퀘스트로 정신력 30을 얻습니다. 기본은 재의 전령(Herald of Ash)을 켜고, 1막 보스가 아프면 방어구 파괴자와 함께 주운 판금(Scavenged Plating)으로 스왑하세요."
         }
       ],
       rotation: [
-        "일반 팩(Lv.1~30): 몰려오는 강타(Rolling Slam) 1타로 기절 준비 상태를 만든 뒤, 뼈 박살(Boneshatter)로 충격파 연쇄 폭발.",
-        "보스전(Lv.6+): 방어구 파괴자(Armour Breaker) → 지옥불 함성(Infernal Cry) → 철퇴 타격(Mace Strike)으로 격노 수급 및 몰려오는 강타(Rolling Slam)로 강력 기절(Heavy Stun) 누적.",
-        "선딜이 긴 구간에서는 몰려오는 강타(Rolling Slam) 1타 직후 회피 구르기로 후딜을 끊어 안전하게 포지셔닝."
+        "잡몹 팩: 몰려오는 강타(Rolling Slam) 1타로 기절 준비 상태를 만든 뒤, 2타 대신 뼈 박살(Boneshatter)로 충격파 연쇄 폭발.",
+        "보스전: 방어구 파괴자(Armour Breaker)로 방어구 완전 파괴 → 지옥불 함성(Infernal Cry) → 철퇴 타격(Mace Strike)으로 격노 누적 후 몰려오는 강타(Rolling Slam) 2타까지 적중.",
+        "위험 패턴 회피: 몰려오는 강타(Rolling Slam) 1타 직후 회피 구르기로 후딜레이를 끊고 옆으로 빠집니다."
       ],
       passiveFocus: [
-        "듀얼리스트(Duelist) 시작 지점에서 좌측 힘/철퇴 영역으로 이동: 박살(Smash) → 집요(Relentless) → 타쇄하는 평결(Crushing Verdict)",
-        "초반 명중률(Accuracy) 부족이 느껴지면 확고한 기술(Resolute Technique) 임시 채택 (Lv.31 산산조각 전환 시 해제)",
-        "생명력(Life)과 힘(Strength) 노드를 챙겨 2막 보스전 생존력 확보"
+        "듀얼리스트(Duelist) 시작점에서 좌측 힘/철퇴 구역(워리어 방향)으로 이동",
+        "1순위: 박살(Smash) — 근접 피해 +20%, 강력 기절 적 대상 근접 피해 +40%",
+        "2순위: 집요(Relentless) — 방어도 +15%, 초당 생명력 재생 0.5%, 힘 +10"
       ],
       checklist: [
         "Lv.1: 몰려오는 강타(포악함 I·전쟁의 주먹 I) + 뼈 박살(충돌 충격파·처형 I) + 철퇴 타격(빠른 공격 I·격노 I) 세팅",
-        "Lv.6~10: 지옥불 함성·방어구 파괴자 추가 및 정신력 30 확보 후 재의 전령(Herald of Ash) 활성화",
-        "상점 갱신마다 물리 피해(Physical Damage)가 높은 최신 티어 양손 철퇴(Two Hand Mace) 교체",
-        "액트 2 세케마의 시련(Trial of the Sekhemas) 클리어 → 마스터 앳 암즈(Master at Arms) 1차 전직(다재다능한 대가)"
+        "Lv.6: 방어구 파괴자 + 지옥불 함성 추가",
+        "Lv.10: 액트 1 왕의 안개 클리어 → 정신력 30 확보 및 재의 전령(Herald of Ash) 활성화",
+        "1막 최종 보스 진입 전 반지/방어구에서 냉기 저항 30~50% 및 최신 양손 철퇴 교체"
       ],
-      tip: "저레벨 주의사항: 묵직한 휘두르기(Heavy Swing)는 4등급 보조 젬(Lv.45+)이고 근접 전투 I(Close Combat I)는 3등급 보조 젬이라 액트 1~2에서는 깎을 수 없습니다. 1단계에서는 반드시 1등급 보조 젬(전쟁의 주먹 I, 빠른 공격 I, 포악함 I, 격노 I, 충돌 충격파, 범위 확대 I) 위주로 세팅하세요!"
+      tip: "액트 1에서 가장 중요한 스펙업은 '무기 물리 피해'입니다. 마을에 들를 때마다 상점(벤더)의 양손 철퇴를 확인하고, 물리 피해 증가(%)나 플랫 물리 피해가 붙은 상위 철퇴로 바로 갈아끼우세요."
     },
     {
       id: "step-2",
       shortLabel: "2단계",
-      levelRange: "Lv. 31 – 55 · 액트 3~4",
-      title: "산산조각(Sunder) 전환 & 2차 전직",
+      levelRange: "Lv. 14 – 30 · 액트 2 전체",
+      title: "2등급 보조 젬 · 도약 강타 & 1차 전직(3무기 세트)",
       summary:
-        "Lv.31에 9레벨 미가공 스킬 젬으로 산산조각(Sunder)을 해금하는 시점부터 빌드의 정체성이 완성됩니다. 2~4등급 보조 젬(여진 I, 근접 전투 I, Lv.45+ 묵직한 휘두르기)을 순차 합류시킵니다.",
+        "액트 2 구간입니다. 2등급 보조 젬 해금, Lv.22 도약 강타(Leap Slam) 이동기 추가, 그리고 세케마의 시련(Trial of the Sekhemas) 1차 전직으로 마스터 앳 암즈(Master at Arms)의 핵심인 다재다능한 대가(Manifold Master)를 개방합니다.",
+      targets: [
+        { label: "스킬·보조 젬", value: "5~8레벨 젬 / 2등급 보조" },
+        { label: "전직 목표", value: "1차: 다재다능한 대가(Manifold Master)" },
+        { label: "핵심 저항", value: "번개 저항 40~60% (2막 보스)" },
+        { label: "목표 생명력", value: "생명력 650 ~ 1,100+" }
+      ],
       gemSetups: [
         {
-          role: "메인 주력기 (Lv.31+ · 무기 세트 I)",
+          role: "맵핑 주력 (무기 세트 I · 2등급 보조 젬 업그레이드)",
+          gems: [
+            { name: "몰려오는 강타(Rolling Slam)", type: "str", main: true },
+            { name: "포악함 II(Brutality II)", type: "str" },
+            { name: "전쟁의 주먹 I(Fist of War I)", type: "str" }
+          ],
+          note: "2등급 보조 젬이 드랍되면 포악함 I을 포악함 II(Brutality II)로 올립니다. 기절이 모자라면 기절 I(Stun I)이나 기세(Momentum)로 교체해 쓰세요."
+        },
+        {
+          role: "기절 폭발 마무리 (무기 세트 I)",
+          gems: [
+            { name: "뼈 박살(Boneshatter)", type: "str", main: true },
+            { name: "충돌 충격파(Impact Shockwave)", type: "str" },
+            { name: "처형 I(Execute I)", type: "str" }
+          ],
+          note: "Lv.31 산산조각(Sunder) 전환 전까지 액트 2 맵핑의 핵심 광역기입니다."
+        },
+        {
+          role: "Lv.22+ · 이동기 & 진입 기절 (7레벨 스킬 젬)",
+          gems: [
+            { name: "도약 강타(Leap Slam)", type: "str", main: true },
+            { name: "기절 I(Stun I)", type: "str" },
+            { name: "범위 확대 I(Magnified Area I)", type: "int" }
+          ],
+          note: "Lv.22(7레벨 스킬 젬)에 해금. 지형지물 도약 및 잡몹 무리 진입용으로 뼈 박살(Boneshatter) 연계를 훨씬 빠르게 만들어 줍니다."
+        },
+        {
+          role: "방어구 파괴 & 함성 (무기 세트 III)",
+          gems: [
+            { name: "지옥불 함성(Infernal Cry)", type: "str", main: true },
+            { name: "격노하는 함성(Raging Cry)", type: "str" },
+            { name: "지속시간 연장 I(Prolonged Duration I)", type: "str" }
+          ],
+          note: "2등급 보조 젬 격노하는 함성(Raging Cry)을 달면 함성 시전만으로 격노를 수급할 수 있습니다. 방어구 파괴자(Armour Breaker)는 1단계 링크 유지."
+        },
+        {
+          role: "Lv.26+ · 정신력 버프 선택지 (8레벨 정신력 젬)",
+          standalone: true,
+          gems: [
+            { name: "재의 전령(Herald of Ash) [30]", type: "spirit", main: true },
+            { name: "주운 판금(Scavenged Plating) [30]", type: "spirit", main: true },
+            { name: "긴요한 시기(Time of Need) [Lv.26+ · 30]", type: "spirit", main: true },
+            { name: "압도적인 존재감(Overwhelming Presence) [Lv.26+ · 30]", type: "spirit", main: true }
+          ],
+          note: "현재 보유 정신력(30 또는 장비 포함 60) 한도 내에서 선택합니다. 2막 보스전 생존이 빡빡하면 긴요한 시기(Time of Need)가 큰 도움이 됩니다."
+        }
+      ],
+      rotation: [
+        "맵핑: 도약 강타(Leap Slam)로 진입 → 몰려오는 강타(Rolling Slam) 1타 → 뼈 박살(Boneshatter) 폭발.",
+        "보스전: 방어구 파괴자(Armour Breaker) → 지옥불 함성(Infernal Cry) → 철퇴 타격(Mace Strike) + 몰려오는 강타(Rolling Slam) 반복.",
+        "1차 전직 이후: 스킬 창(G)에서 맵핑 스킬은 무기 세트 I, 함성·방어구 파괴는 무기 세트 III에 체크해 자동 스왑을 세팅합니다."
+      ],
+      passiveFocus: [
+        "3순위: 타쇄하는 평결(Crushing Verdict) — 공격 피해 +50%, 기절 축적 +30%",
+        "4순위: 근력(Beef) — 힘 +25 (상위 철퇴 장착 요구치 확보)",
+        "5순위(선택): 명중률이 85% 미만이면 확고한 기술(Resolute Technique) 임시 채택 (Lv.31 산산조각 전환 시 해제)"
+      ],
+      checklist: [
+        "액트 2 세케마의 시련(Trial of the Sekhemas) 클리어 → 마스터 앳 암즈(Master at Arms) 1차 전직",
+        "1차 전직 노드로 다재다능한 대가(Manifold Master) 선택 (무기 세트 3개 + 무기 세트 포인트 6점 + 무기 요구치 -20%)",
+        "Lv.22 도달 시 도약 강타(Leap Slam) 습득 및 이동기 등록",
+        "2막 최종 보스 대비 번개 저항 40~60% 확보 및 최신 양손 철퇴 교체"
+      ],
+      tip: "다재다능한 대가(Manifold Master)를 찍으면 무술 무기 능력치 요구치가 20% 줄어들어 상위 철퇴를 남들보다 일찍 들 수 있습니다. 무기 세트 포인트 6점은 우선 세트 I(양손/강타 피해)에 투자해 액트 2 돌파 속도를 높이세요."
+    },
+    {
+      id: "step-3",
+      shortLabel: "3단계",
+      levelRange: "Lv. 31 – 40 · 액트 3 전체",
+      title: "산산조각(Sunder) & 대장간 망치 전환 · 2차 전직",
+      summary:
+        "빌드의 진짜 시작점입니다! Lv.31에 9레벨 미가공 스킬 젬으로 산산조각(Sunder)과 대장간 망치(Forge Hammer)를 해금해 주력기를 교체하고, 혼돈의 시련(Trial of Chaos) 2차 전직을 완료합니다.",
+      targets: [
+        { label: "핵심 해금", value: "Lv.31 산산조각 · 대장간 망치 (9레벨 젬)" },
+        { label: "보조 젬 등급", value: "3등급 보조 (근접 전투 I · 쿨감 I)" },
+        { label: "전직 목표", value: "2차: 성장기 → 검은 근위대 훈련" },
+        { label: "목표 스펙", value: "생명력 1,200~1,600 / 정신력 60+" }
+      ],
+      gemSetups: [
+        {
+          role: "Lv.31+ · 메인 맵핑 주력기 (무기 세트 I · 4링크 권장)",
           gems: [
             { name: "산산조각(Sunder)", type: "str", main: true },
             { name: "전쟁의 주먹 I(Fist of War I)", type: "str" },
             { name: "격변(Upheaval)", type: "str" },
             { name: "여진 I(Aftershock I)", type: "str" }
           ],
-          note: "격변(Upheaval, 1등급)으로 균열 갈래를 늘리고, 여진 I(Aftershock I, 2등급)과 전쟁의 주먹 I(1등급)을 연결합니다. 4링크/Lv.45+ 도달 시 묵직한 휘두르기(Heavy Swing, 4등급)를 추가합니다."
+          note: "하급 쥬얼러 오브(Lesser Jeweller's Orb)를 산산조각(Sunder)에 최우선 사용해 4링크(보조 3개)를 여세요. 격변(1등급)으로 3갈래 균열을 만들고 여진 I(2등급)으로 2중 폭발을 터뜨립니다."
         },
         {
-          role: "방어구 파괴 스킬 (무기 세트 III)",
+          role: "Lv.31+ · 보스 투척 화력기 (무기 세트 II · 산산조각과 비중복)",
+          gems: [
+            { name: "대장간 망치(Forge Hammer)", type: "str", main: true },
+            { name: "화염 조율(Fire Attunement)", type: "str" },
+            { name: "범위 집중(Concentrated Area)", type: "int" },
+            { name: "근접 전투 I(Close Combat I)", type: "dex" }
+          ],
+          note: "9레벨 스킬 젬으로 함께 해금. 보스 발밑에 망치를 던져 박아 둔 뒤 지옥불 함성(Infernal Cry)을 외치면 용암 균열이 폭발합니다."
+        },
+        {
+          role: "방어구 파괴 (무기 세트 III)",
           gems: [
             { name: "방어구 파괴자(Armour Breaker)", type: "str", main: true },
             { name: "방어구 철거자 I(Armour Demolisher I)", type: "str" },
             { name: "방어구 폭발(Armour Explosion)", type: "str" }
           ],
-          note: "보스전에서 방어구를 완전히 파괴해 산산조각(Sunder) 화력과 주운 판금(Scavenged Plating) 방어도 중첩을 동시에 발동시킵니다."
+          note: "산산조각(Sunder)은 방어구가 완전히 파괴된 적에게 확정 치명타 보너스가 적용되므로 보스전 필수 선행 스킬입니다."
         },
         {
-          role: "이동기 · 함성 (각각 별도 슬롯 · 무기 세트 III)",
+          role: "함성 & 이동기 (각각 별도 슬롯 · 무기 세트 III)",
           standalone: true,
           gems: [
-            { name: "도약 강타(Leap Slam) + 기절 I(Stun I)", type: "str", main: true },
-            { name: "지옥불 함성(Infernal Cry) + 지속시간 연장 I(Persistence I)", type: "str", main: true },
-            { name: "지진 함성(Seismic Cry) [Lv.41+ · 11레벨 젬]", type: "str", main: true }
+            { name: "지옥불 함성(Infernal Cry) + 재사용 대기시간 회복 I(Cooldown Recovery I)", type: "str", main: true },
+            { name: "도약 강타(Leap Slam) + 기절 I(Stun I)", type: "str", main: true }
           ],
-          note: "Lv.41에 11레벨 미가공 스킬 젬을 얻으면 지진 함성(Seismic Cry)을 추가해 다음 강타에 추가 여진을 부여합니다."
+          note: "3등급 보조 젬 재사용 대기시간 회복 I(Cooldown Recovery I)을 함성에 연결해 회전율을 높입니다."
         },
         {
           role: "정신력(Spirit) 버프 (각각 별도 슬롯 · 총 60)",
@@ -130,101 +238,199 @@ window.POE2_BUILD_DATA = {
             { name: "재의 전령(Herald of Ash) [정신력 30]", type: "spirit", main: true },
             { name: "주운 판금(Scavenged Plating) [정신력 30]", type: "spirit", main: true }
           ],
-          note: "방어구 파괴 시 주운 판금(Scavenged Plating) 중첩이 쌓여 중첩당 방어도가 4% 증폭(최대 10중첩)됩니다."
+          note: "액트 3 진행 중 추가 정신력 30(총 60)을 확보하면 재의 전령과 주운 판금을 동시에 켭니다."
         }
       ],
       rotation: [
-        "이동 및 진입: 도약 강타(Leap Slam)로 무리 진입 → 산산조각(Sunder) 1~2회로 전방 균열 정리.",
-        "희귀/보스전: 방어구 파괴자(Armour Breaker)로 방어구 완전 파괴 → 지옥불 함성(Infernal Cry) → 산산조각(Sunder) 강타.",
-        "무기 세트 I(맵핑 범위/공속)와 세트 III(함성/유틸)를 스킬별 자동 스왑으로 지정해 번거로움 제거."
+        "맵핑: 도약 강타(Leap Slam) 진입 → 산산조각(Sunder) 1~2회로 화면 정리 (검은 근위대의 칼날 자동 발동).",
+        "보스전: 방어구 파괴자(Armour Breaker)로 방어구 완전 파괴 → 대장간 망치(Forge Hammer) 투척 → 지옥불 함성(Infernal Cry)으로 용암 균열 폭발 → 산산조각(Sunder) 연속 강타.",
+        "주의: 확고한 기술(Resolute Technique)을 임시로 찍어뒀다면 산산조각(Sunder)의 방어구 파괴 치명타 시너지를 살리기 위해 이 시점에 해제하세요."
       ],
       passiveFocus: [
-        "강타(Slam) 효과 범위(AoE), 여진(Aftershock) 확률, 방어구 파괴(Armour Break) 효율 노드 집중 투자",
-        "2차 전직으로 성장기(Formative Years) → 검은 근위대 훈련(Blackguard Training) 또는 빈민가의 교활함(Slumborn Cunning) 해금",
-        "원소 저항(화염/냉기/번개) 50~75% 구간 맞춤 시작"
+        "1순위: 반향하는 충격(Reverberating Impact) — 파괴되는 방어구 +25%, 공격 효과 범위 +12%",
+        "2순위(무기 세트 I): 대지 분쇄(Split the Earth) — 철퇴 강타 20% 초과 확률로 여진 유발",
+        "3순위(무기 세트 I): 여진 효과 범위 노드(여진 범위 +30%) 확보"
       ],
       checklist: [
-        "스킬 젬 티어 9 확보 즉시 산산조각(Sunder) 주력 전환",
-        "스킬 창에서 산산조각(Sunder)은 무기 세트 I, 함성/유틸은 무기 세트 III로 자동 할당",
-        "혼돈의 시련(Trial of Chaos) 2차 전직 완료 및 성장기(Formative Years) 하위 스타일 선택",
-        "정신력(Spirit) 60 확보 후 재의 전령(Herald of Ash) + 주운 판금(Scavenged Plating) 동시 운용"
+        "Lv.31 도달 즉시 9레벨 스킬 젬으로 산산조각(Sunder) & 대장간 망치(Forge Hammer) 전환",
+        "하급 쥬얼러 오브로 산산조각(Sunder) 4링크(보조 3소켓) 개방",
+        "확고한 기술(Resolute Technique) 임시 채택 상태였다면 골드로 환불 해제",
+        "액트 3 혼돈의 시련(Trial of Chaos) 2차 전직 → 성장기(Formative Years) → 검은 근위대 훈련(Blackguard Training)"
       ],
-      tip: "강타 스킬과 가장 궁합이 좋은 2차 전직은 검은 근위대의 칼날(Blades of the Blackguard)입니다. 강타 범위 내 묻힌 칼날이 추가 발동해 맵핑 빈틈을 메워 줍니다. 기절 중심 플레이를 선호한다면 사구의 모래(Sand of the Dunes)도 훌륭합니다."
+      tip: "산산조각(Sunder)은 전방으로 느리게 뻗어나가는 균열 파동이므로, 적 코앞이 아니라 약간 거리를 두고 쏘면 안전하게 화면 전체를 쓸 수 있습니다. 2차 전직 검은 근위대의 칼날(Blades of the Blackguard)이 합류하면 근접 빈틈까지 깔끔하게 채워집니다."
     },
     {
-      id: "step-3",
-      shortLabel: "3단계",
-      levelRange: "Lv. 56 – 78 · 아틀라스 입문",
-      title: "대장간 망치(Forge Hammer) + 지진 함성(Seismic Cry) 완성",
+      id: "step-4",
+      shortLabel: "4단계",
+      levelRange: "Lv. 41 – 57 · 액트 4 & 캠페인 마감",
+      title: "지진 함성 · 묵직한 휘두르기 · 신들의 망치 해금",
       summary:
-        "아틀라스 지도(Waystone) 진입 구간입니다. 대장간 망치(Forge Hammer)와 지진 함성(Seismic Cry)을 결합한 보스 폭딜 루틴을 완성하고, 3차 전직으로 화력과 유틸을 크게 끌어올립니다.",
+        "캠페인 후반~엔드게임 진입 직전 구간입니다. Lv.41 지진 함성(Seismic Cry), Lv.45+ 4등급 보조 젬(묵직한 휘두르기·격앙된 함성 I), Lv.52 신들의 망치(Hammer of the Gods)가 순차 해금되며 보스 폭딜 루틴이 완성됩니다.",
+      targets: [
+        { label: "핵심 해금", value: "Lv.41 지진 함성 / Lv.52 신들의 망치" },
+        { label: "보조 젬 등급", value: "4등급 보조 (묵직한 휘두르기 · 여진 II)" },
+        { label: "저항 목표", value: "화염·냉기·번개 3원소 저항 75% 마감" },
+        { label: "목표 생명력", value: "생명력 1,800 ~ 2,300+" }
+      ],
       gemSetups: [
         {
-          role: "맵핑 주력 5링크 (무기 세트 I)",
+          role: "메인 맵핑 주력기 (무기 세트 I · 4~5링크)",
           gems: [
             { name: "산산조각(Sunder)", type: "str", main: true },
-            { name: "전쟁의 주먹(Fist of War)", type: "str" },
-            { name: "여진(Aftershock)", type: "str" },
+            { name: "전쟁의 주먹 I(Fist of War I)", type: "str" },
             { name: "격변(Upheaval)", type: "str" },
+            { name: "여진 I(Aftershock I)", type: "str" },
             { name: "묵직한 휘두르기(Heavy Swing)", type: "str" }
           ],
-          note: "여진(Aftershock)이 합류하면 산산조각(Sunder) 1타로 2중 파동이 터지며 1~10티어 맵핑 속도가 비약적으로 상승합니다."
+          note: "Lv.45+(아이템 레벨 45+) 4등급 보조 젬으로 묵직한 휘두르기(Heavy Swing)가 해금됩니다. 상급 쥬얼러 오브로 5링크가 열리면 바로 5번째 젬으로 투입하세요."
         },
         {
-          role: "보스 주력 투척기 (무기 세트 II · 산산조각과 보조 젬 비중복)",
-          gems: [
-            { name: "대장간 망치(Forge Hammer)", type: "str", main: true },
-            { name: "화염 조율(Fire Infusion)", type: "str" },
-            { name: "범위 집중(Concentrated Area)", type: "int" },
-            { name: "근접 전투 I(Close Combat I)", type: "dex" }
-          ],
-          note: "대장간 망치(Forge Hammer)를 지면에 박아 넣은 뒤 별도 슬롯의 지진 함성(Seismic Cry)을 외치면 용암 균열이 폭발합니다. (4개 보조 젬 모두 PoE2DB 호환 확인)"
-        },
-        {
-          role: "보스 강화 함성 (무기 세트 III · 별도 슬롯)",
+          role: "Lv.41+ · 보스 강화 함성 (11레벨 스킬 젬 · 무기 세트 III)",
           gems: [
             { name: "지진 함성(Seismic Cry)", type: "str", main: true },
             { name: "재사용 대기시간 회복 I(Cooldown Recovery I)", type: "int" },
             { name: "격앙된 함성 I(Enraged Warcry I)", type: "str" }
           ],
-          note: "지진 함성(Seismic Cry)은 대장간 망치(Forge Hammer)와 링크하는 보조 젬이 아니라 별도 함성 슬롯입니다. 재사용 대기시간 회복 I로 회전율을 높입니다."
+          note: "Lv.41 해금. 지진 함성(Seismic Cry)을 외치면 다음 강타 공격이 강화되어 추가 여진이 터집니다. 격앙된 함성 I(4등급)은 격노를 소모해 함성 강화 피해를 더 끌어올립니다."
         },
         {
-          role: "정신력(Spirit) 오라 확장 (각각 별도 슬롯 · 총 90)",
+          role: "Lv.52+ · 피니시 일격기 (13레벨 스킬 젬 · 무기 세트 II)",
+          gems: [
+            { name: "신들의 망치(Hammer of the Gods)", type: "str", main: true },
+            { name: "전쟁의 주먹 II(Fist of War II)", type: "str" },
+            { name: "여진 II(Aftershock II)", type: "str" },
+            { name: "범위 집중(Concentrated Area)", type: "int" }
+          ],
+          note: "Lv.52 해금. 강력 기절(Heavy Stun)로 영광(Glory) 수치를 채워 투하하는 초고화력 스킬입니다. 산산조각(Sunder)과 겹치지 않게 II 등급 보조 젬으로 분리합니다."
+        },
+        {
+          role: "대장간 망치 & 방어구 파괴 (별도 슬롯)",
           standalone: true,
           gems: [
-            { name: "재의 전령(Herald of Ash) [정신력 30]", type: "spirit", main: true },
-            { name: "주운 판금(Scavenged Plating) [정신력 30]", type: "spirit", main: true },
-            { name: "압도적인 존재감(Overwhelming Presence) [정신력 30]", type: "spirit", main: true }
+            { name: "대장간 망치(Forge Hammer) + 화염 조율 + 근접 전투 I", type: "str", main: true },
+            { name: "방어구 파괴자(Armour Breaker) + 방어구 철거자 I + 방어구 폭발", type: "str", main: true }
           ],
-          note: "갑옷/목걸이에서 정신력(Spirit) 90 이상을 확보해 압도적인 존재감(Overwhelming Presence)을 추가하면 보스 기절 문턱값이 낮아집니다."
+          note: "보스전에서 대장간 망치를 박아 두고 지진 함성으로 터뜨리는 연계는 엔드게임까지 그대로 이어집니다."
+        },
+        {
+          role: "정신력(Spirit) 버프 (각각 별도 슬롯 · 60~90)",
+          standalone: true,
+          gems: [
+            { name: "재의 전령(Herald of Ash) [30]", type: "spirit", main: true },
+            { name: "주운 판금(Scavenged Plating) [30]", type: "spirit", main: true },
+            { name: "압도적인 존재감(Overwhelming Presence) [정신력 90 시 · 30]", type: "spirit", main: true }
+          ],
+          note: "갑옷/목걸이에서 정신력 +30 이상을 챙겨 총 90이 되면 압도적인 존재감(Overwhelming Presence)을 켜서 보스 기절 속도를 끌어올립니다."
         }
       ],
       rotation: [
-        "맵핑: 도약 강타(Leap Slam) → 산산조각(Sunder) 반복. 정예 몹에는 지옥불 함성(Infernal Cry) 추가.",
-        "보스 딜사이클: 방어구 파괴자(Armour Breaker) → 대장간 망치(Forge Hammer) 투척 → 지진 함성(Seismic Cry)으로 강화 및 폭발 → 산산조각(Sunder) 연속 타격.",
-        "위험 패턴 시 3무기 세트 중 방패 장착 세트가 있다면 즉시 스왑해 막기(Block)로 생존."
+        "맵핑: 도약 강타(Leap Slam) → 산산조각(Sunder) 반복. 희귀 몹에는 지진 함성(Seismic Cry) → 산산조각(Sunder).",
+        "보스전(Lv.52+): 방어구 파괴자(Armour Breaker) → 대장간 망치(Forge Hammer) → 지진 함성(Seismic Cry)으로 폭발 & 강화 → 강력 기절(Heavy Stun)로 영광 누적 → 신들의 망치(Hammer of the Gods) 투하.",
+        "생존 관리: 아틀라스 진입 전 반지·장화·허리띠에서 3원소 저항을 반드시 75%로 맞춥니다."
       ],
       passiveFocus: [
-        "3차 전직: 전쟁의 교훈(Lessons in War) → 녹아내린 신의 용광로(Forge of the Molten One) 채택(화염 시너지) 또는 방어 노드 절제(Restraint) 선행",
-        "함성(Warcry) 재사용 대기시간 회복 속도 및 강화된 공격 피해 노드 확보",
-        "원소 저항 75% 상한 달성 및 카오스 저항(Chaos Resistance) 최소 30%+ 확보"
+        "1순위(공용): 거대함(Titanic) — 기절 축적 +30%, 기절 한계치 +30%, 힘 +5%",
+        "2순위(무기 세트 III): 꾸짖는 자(Admonisher) — 함성 속도 +25%, 함성 쿨감 +25%",
+        "3순위(무기 세트 III): 귀를 찢는 함성(Deafening Cries) — 함성 쿨감 +25%, 최근 함성 횟수당 피해 +8%"
       ],
       checklist: [
-        "3원소 저항 75% 상한 및 생명력(Life) 2,500+ 달성",
-        "대장간 망치(Forge Hammer) + 지진 함성(Seismic Cry) 보스 연계 세팅 완료",
-        "3차 전직 완료 및 무기 세트 II 보스 전용 패시브 트리 분기 세팅",
-        "상위 철퇴(높은 물리 DPS + 공격 속도 또는 근접 스킬 레벨 +) 교체"
+        "Lv.41: 지진 함성(Seismic Cry) 습득 및 무기 세트 III 할당",
+        "Lv.45+: 4등급 보조 젬 묵직한 휘두르기(Heavy Swing) · 여진 II(Aftershock II) 확보",
+        "Lv.52: 신들의 망치(Hammer of the Gods) 습득 및 무기 세트 II 세팅",
+        "캠페인 종료 시점 3원소 저항 75% 상한 및 생명력 1,800+ 달성"
       ],
-      tip: "아틀라스 초반에 마나 소모가 빠듯하다면 반지나 장갑에서 물리 공격 피해의 마나 흡수(Mana Leech) 1줄을 챙기거나, 엔드게임 전환 시 혈마법(Blood Magic) + 생명력 흡수 구조로 넘어갈 준비를 하세요."
+      tip: "아틀라스에 막 진입했을 때 마나가 부족하면 반지나 장갑에서 '물리 공격 피해의 마나 흡수(Mana Leech)' 1줄만 챙겨도 마나 물약 의존도가 사라집니다."
     },
     {
-      id: "step-4",
-      shortLabel: "4단계",
-      levelRange: "Lv. 79+ · 엔드게임 완성",
-      title: "거인의 피(Giant's Blood) & 신들의 망치(Hammer of the Gods)",
+      id: "step-5",
+      shortLabel: "5단계",
+      levelRange: "Lv. 58 – 78 · 아틀라스 T1~T10",
+      title: "광폭(Berserk) 해금 · 3차 전직 & 보스 극딜 완성",
       summary:
-        "투별의 철퇴 마스터 앳 암즈(Master at Arms) 최종 완성 단계입니다. 거인의 피(Giant's Blood)로 양손 철퇴를 한 손에 들고, 신들의 망치(Hammer of the Gods)와 4차 전직 노드로 피너클 보스까지 제압합니다.",
+        "아틀라스 경로석(Waystone) T1~T10 등반 구간입니다. Lv.58 광폭(Berserk) 정신력 젬 해금, 3차 전직 완료, 무기 세트 II 보스 기절 극딜 패시브와 루비 주얼 세팅으로 고티어 진입 기반을 다집니다.",
+      targets: [
+        { label: "핵심 해금", value: "Lv.58 광폭(Berserk · 14레벨 정신력 젬)" },
+        { label: "전직 목표", value: "3차: 전쟁의 교훈 / 전투의 전통" },
+        { label: "저항 목표", value: "3원소 75% + 카오스 저항 30~50%+" },
+        { label: "목표 생명력", value: "생명력 2,500 ~ 3,200+" }
+      ],
+      gemSetups: [
+        {
+          role: "메인 맵핑 5링크 (무기 세트 I)",
+          gems: [
+            { name: "산산조각(Sunder)", type: "str", main: true },
+            { name: "전쟁의 주먹 I(Fist of War I)", type: "str" },
+            { name: "여진 I(Aftershock I)", type: "str" },
+            { name: "격변(Upheaval)", type: "str" },
+            { name: "묵직한 휘두르기(Heavy Swing)", type: "str" }
+          ],
+          note: "5링크 산산조각(Sunder) + 검은 근위대의 칼날(Blades of the Blackguard)로 T10까지 쾌적하게 고속 맵핑합니다."
+        },
+        {
+          role: "보스 일격기 5링크 (무기 세트 II)",
+          gems: [
+            { name: "신들의 망치(Hammer of the Gods)", type: "str", main: true },
+            { name: "전쟁의 주먹 II(Fist of War II)", type: "str" },
+            { name: "여진 II(Aftershock II)", type: "str" },
+            { name: "범위 집중(Concentrated Area)", type: "int" },
+            { name: "근접 전투 I(Close Combat I)", type: "dex" }
+          ],
+          note: "무기 세트 II에 두개골 타쇄자(Skullcrusher) + 격파의 일격(Shattering Blow)을 배정해 보스 기절 시 폭발적인 피해를 냅니다."
+        },
+        {
+          role: "보스 연계 투척 & 함성 (무기 세트 II / III · 별도 슬롯)",
+          standalone: true,
+          gems: [
+            { name: "대장간 망치(Forge Hammer) + 화염 조율 + 포악함 II", type: "str", main: true },
+            { name: "지진 함성(Seismic Cry) + 재사용 대기시간 회복 I + 격앙된 함성 I", type: "str", main: true },
+            { name: "방어구 파괴자(Armour Breaker) + 방어구 철거자 I + 방어구 폭발", type: "str", main: true }
+          ],
+          note: "보스전 시작 시 방어구 파괴 → 대장간 망치 → 지진 함성 순서로 기절과 영광을 빠르게 쌓습니다."
+        },
+        {
+          role: "Lv.58+ · 정신력(Spirit) 오라 (각각 별도 슬롯 · 총 90~120)",
+          standalone: true,
+          gems: [
+            { name: "주운 판금(Scavenged Plating) [30]", type: "spirit", main: true },
+            { name: "광폭(Berserk) [Lv.58+ · 30]", type: "spirit", main: true },
+            { name: "재의 전령(Herald of Ash) [맵핑용 · 30]", type: "spirit", main: true },
+            { name: "압도적인 존재감(Overwhelming Presence) [보스/120 시 · 30]", type: "spirit", main: true }
+          ],
+          note: "Lv.58에 14레벨 미가공 정신력 젬으로 광폭(Berserk)을 해금합니다. 격노(Rage) 수급용 루비 주얼(명중 시 격노)을 함께 세팅하세요."
+        }
+      ],
+      rotation: [
+        "T1~T10 맵핑: 도약 강타(Leap Slam) → 산산조각(Sunder) 1~2회 (재의 전령 연쇄 폭발).",
+        "지도 보스: 방어구 파괴자(Armour Breaker) → 대장간 망치(Forge Hammer) → 지진 함성(Seismic Cry) → 강력 기절(Heavy Stun) 직후 신들의 망치(Hammer of the Gods).",
+        "위험 구간: 방패 스왑 세트를 구성해 두면 보스 광역기 타이밍에 막기(Block)로 안전하게 버틸 수 있습니다."
+      ],
+      passiveFocus: [
+        "1순위(무기 세트 II): 두개골 타쇄자(Skullcrusher) — 강력 기절 적 대상 철퇴 피해 20% 증폭",
+        "2순위(무기 세트 II): 격파의 일격(Shattering Blow) — 강력 기절 적 대상 근접 피해 +50%",
+        "3순위(무기 세트 III): 증대자(Escalation) — 함성 속도 +25%, 최근 서로 다른 함성당 피해 +20%",
+        "4순위(공용): 루비 주얼 소켓 2~3개 개방 (명중 시 격노 · 여진 확률 · 강타 피해)"
+      ],
+      checklist: [
+        "Lv.58: 14레벨 정신력 젬으로 광폭(Berserk) 해금 및 명중 시 격노(Rage on Hit) 수급원 확보",
+        "3차 전직 완료: 전쟁의 교훈(녹아내린 신의 용광로) 또는 전투의 전통(카루이 유물 / 바알 유물)",
+        "물리 DPS 500+ 이상 양손 철퇴 및 근접 스킬 레벨 +(무기/장갑/목걸이) 업그레이드",
+        "카오스 저항 30~50%+ 확보 및 목걸이 성유(대지 분쇄 또는 두개골 타쇄자) 부여"
+      ],
+      tip: "T6 이상부터 카오스 피해로 급사하는 구간이 나옵니다. 딜 옵션 하나를 양보하더라도 반지·허리띠에서 카오스 저항을 최소 30% 이상 챙겨 두면 레벨업이 훨씬 수월합니다."
+    },
+    {
+      id: "step-6",
+      shortLabel: "6단계",
+      levelRange: "Lv. 79+ · T11~T15 & 피너클",
+      title: "6링크 · 거인의 피 & 혈마법 · 4차 전직 최종 완성",
+      summary:
+        "투별의 철퇴 마스터 앳 암즈(Master at Arms) 최종 엔드게임 완성 단계입니다. 거인의 피(Giant's Blood)로 양손 철퇴 + 대형 방패(또는 쌍수 양손 철퇴)를 장착하고, 혈마법(Blood Magic) + 4차 전직 절제(Restraint)로 피너클 보스까지 제압합니다.",
+      targets: [
+        { label: "핵심 키스톤", value: "거인의 피 + 혈마법 (힘 요구치 충족 시)" },
+        { label: "전직 완성", value: "4차: 절제(Restraint) / 풍요(Abundance)" },
+        { label: "저항·방어", value: "3원소 75% · 카오스 75% · 방어도 극대화" },
+        { label: "목표 생명력", value: "생명력 3,500 ~ 4,500+ (방패 막기)" }
+      ],
       gemSetups: [
         {
           role: "최종 맵핑 6링크 (무기 세트 I)",
@@ -239,7 +445,7 @@ window.POE2_BUILD_DATA = {
           note: "PoE2DB 호환 100% 확인된 순수 물리 6링크입니다. 화염 변환/녹아내린 신의 용광로(Forge of the Molten One) 시너지 세팅 시 포악함 I만 원소/근접 전투 보조로 교체합니다."
         },
         {
-          role: "피너클 보스 일격기 (무기 세트 II · 상위 등급 분리)",
+          role: "피너클 보스 일격기 (무기 세트 II · II 등급 분리)",
           gems: [
             { name: "신들의 망치(Hammer of the Gods)", type: "str", main: true },
             { name: "전쟁의 주먹 II(Fist of War II)", type: "str" },
@@ -247,7 +453,7 @@ window.POE2_BUILD_DATA = {
             { name: "범위 집중(Concentrated Area)", type: "int" },
             { name: "근접 전투 I(Close Combat I)", type: "dex" }
           ],
-          note: "강력 기절(Heavy Stun)로 영광(Glory) 수치를 채운 뒤 지진 함성(Seismic Cry)과 함께 투하합니다. 산산조각(Sunder)과 겹치지 않도록 보조 젬 등급(I / II)을 분리하거나 비중복 보조 젬을 사용합니다."
+          note: "강력 기절(Heavy Stun)로 영광(Glory) 수치를 채운 뒤 지진 함성(Seismic Cry)과 함께 투하합니다. 산산조각(Sunder)과 겹치지 않게 I / II 등급을 분리합니다."
         },
         {
           role: "최종 정신력(Spirit) 버프 (각각 별도 슬롯 · 총 120)",
@@ -262,22 +468,22 @@ window.POE2_BUILD_DATA = {
         }
       ],
       rotation: [
-        "고티어 맵핑: 산산조각(Sunder) + 여진(Aftershock) + 검은 근위대의 칼날(Blades of the Blackguard) 연쇄 발동.",
-        "피너클 보스: 방어구 파괴자(Armour Breaker) → 대장간 망치(Forge Hammer) → 강력 기절(Heavy Stun)로 영광 누적 → 지진 함성(Seismic Cry) → 신들의 망치(Hammer of the Gods).",
-        "생존 관리: 긴요한 시기(Time of Need)로 저주/상태 이상 자동 정화 + 절제(Restraint) 격노 피해 분산."
+        "T15 고티어 맵핑: 산산조각(Sunder) + 여진 + 검은 근위대의 칼날(Blades of the Blackguard) 연쇄 발동.",
+        "피너클 보스: 방어구 파괴자(Armour Breaker) → 대장간 망치(Forge Hammer) → 지진 함성(Seismic Cry) → 강력 기절(Heavy Stun)로 영광 누적 → 신들의 망치(Hammer of the Gods) 투하.",
+        "생존 관리: 거인의 피 대형 방패 막기(Block) + 긴요한 시기(Time of Need) 저주/상태 이상 자동 정화 + 절제(Restraint) 격노 피해 분산."
       ],
       passiveFocus: [
-        "거인의 피(Giant's Blood) 채용: 양손 철퇴 + 방패(생존) 또는 쌍수 양손 철퇴(극딜) 구성 (다재다능한 대가(Manifold Master)의 요구치 20% 감소와 시너지)",
-        "선택적 혈마법(Blood Magic) + 전투의 전통(Traditions of Combat) 카루이 유물(Karui Artefacts)(생명력 소모값의 15% 추가 물리 피해) 극대화",
-        "4차 전직으로 방어 노드 절제(Restraint) 또는 풍요(Abundance) 완성"
+        "1순위: 거인의 피(Giant's Blood) — 양손 철퇴 한 손 장착 + 대형 방패(생존) 또는 쌍수 양손 철퇴(극딜)",
+        "2순위: 혈마법(Blood Magic) — 전투의 전통 카루이 유물(Karui Artefacts: 생명력 소모의 15% 추가 물리 피해) 시너지 극대화",
+        "3순위: 방패 막기 확률(Block Chance) & 최대 격노(Max Rage) 보강으로 4차 전직 절제(Restraint) 효율 극대화"
       ],
       checklist: [
-        "장비 및 패시브에서 힘(Strength) 요구치 확보 후 거인의 피(Giant's Blood) 전환",
-        "신들의 망치(Hammer of the Gods) 및 대장간 망치(Forge Hammer) 20레벨 젬 세팅",
-        "4차 전직 완료: 전투의 전통(Traditions of Combat) 또는 절제(Restraint) / 풍요(Abundance) 확정",
-        "카오스 저항 75% 근접 및 주얼(Jewel)로 여진/격노/생명력 최적화"
+        "장비·패시브 힘(Strength) 요구치 확보 후 거인의 피(Giant's Blood) + 대형 방패 전환",
+        "혈마법(Blood Magic) 전환 시 충분한 생명력 흡수(Life Leech) 및 재생 확인",
+        "4차 전직 완료: 절제(Restraint) 또는 풍요(Abundance) 확정",
+        "산산조각(Sunder) 6링크 완성, 20레벨 젬 및 퀄리티 20% 마감, 카오스 저항 75% 근접"
       ],
-      tip: "거인의 피(Giant's Blood)는 무기 능력치 요구치를 3배로 늘리지만, 마스터 앳 암즈(Master at Arms)의 다재다능한 대가(Manifold Master)(-20%) 및 바알 유물(-30%)과 조합하면 다른 직업보다 훨씬 낮은 힘 요구치로 양손 철퇴 + 방패 세팅에 안착할 수 있습니다."
+      tip: "거인의 피(Giant's Blood)는 무기 능력치 요구치를 3배로 늘리지만, 마스터 앳 암즈(Master at Arms)의 다재다능한 대가(Manifold Master)(-20%) 및 바알 유물(Vaal Artefacts)(-30%)과 조합하면 다른 직업보다 훨씬 낮은 힘 요구치로 양손 철퇴 + 방패 세팅에 안착할 수 있습니다."
     }
   ],
 

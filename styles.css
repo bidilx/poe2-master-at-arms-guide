@@ -558,7 +558,7 @@ body {
 /* Stepper Tabs */
 .stepper-tabs {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 12px;
 }
 
@@ -668,6 +668,35 @@ body {
   margin: 0;
   font-size: 14px;
   color: var(--text-secondary);
+}
+
+.step-targets-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.target-chip {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 9px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.target-label {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--text-muted);
+}
+
+.target-val {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--text);
 }
 
 /* Gem Links */
@@ -1421,6 +1450,7 @@ body {
   .hero-meta-grid,
   .pros-cons-grid,
   .stepper-tabs,
+  .step-targets-grid,
   .ascendancy-timeline,
   .gear-grid,
   .asc-branch-grid {
