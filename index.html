@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>투별 POE2 마스터 앳 암즈(Master at Arms) 단계별 빌드 공략</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Sticky Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <span class="brand-badge">POE2 1.0</span>
+        <div class="brand-text">
+          <span class="brand-title">마스터 앳 암즈<span class="en-term">(Master at Arms)</span></span>
+          <span class="brand-sub">투별(Twobyul) 철퇴 산산조각(Sunder) 단계별 공략</span>
+        </div>
+      </div>
+
+      <nav class="top-nav" aria-label="주요 섹션">
+        <a href="#overview" class="nav-link">빌드 개요</a>
+        <a href="#steps" class="nav-link">단계별 공략</a>
+        <a href="#ascendancy" class="nav-link">전직 노드</a>
+        <a href="#gear" class="nav-link">장비 &amp; 옵션</a>
+        <a href="#glossary" class="nav-link">공식 명칭 사전</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="progress-pill" title="단계별 체크리스트 완료율">
+          <span class="progress-label">진행도</span>
+          <div class="progress-track">
+            <div class="progress-fill" id="headerProgressFill"></div>
+          </div>
+          <span class="progress-pct" id="headerProgressPct">0%</span>
+        </div>
+        <button type="button" class="btn-pob" id="copyPobBtn" title="poe.ninja POB 링크 복사">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+            <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+          </svg>
+          <span>POB 복사</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero / Overview -->
+    <section id="overview" class="hero-section">
+      <div class="hero-main card">
+        <div class="hero-eyebrow">
+          <span class="pill pill-lavender">듀얼리스트(Duelist)</span>
+          <span class="pill pill-peach">철퇴(Mace) · 강타(Slam)</span>
+          <span class="pill pill-sage">1.0 정식 출시 스타터</span>
+        </div>
+
+        <h1 class="hero-title">
+          투별의 <span class="accent-text">마스터 앳 암즈(Master at Arms)</span><br />
+          철퇴 산산조각(Sunder) 단계별 빌드 공략
+        </h1>
+
+        <p class="hero-desc">
+          스트리머 <strong>투별(Twobyul)</strong>이 패스 오브 엑자일 2(Path of Exile 2) 1.0 정식 출시 시즌 공식 스타터로 채택하고 다듬어 온
+          <strong>마스터 앳 암즈(Master at Arms, 일명 마앳암)</strong> 철퇴 강타 빌드입니다.
+          <strong>다재다능한 대가(Manifold Master)</strong>의 3무기 세트 시스템과
+          <strong>산산조각(Sunder)</strong> · <strong>대장간 망치(Forge Hammer)</strong> · <strong>지진 함성(Seismic Cry)</strong> 연계를 통해
+          액트부터 엔드게임 아틀라스까지 안정적이고 묵직한 타격감으로 돌파할 수 있도록 단계별로 정리했습니다.
+        </p>
+
+        <div class="hero-meta-grid">
+          <div class="meta-box">
+            <span class="meta-label">주력 맵핑 스킬</span>
+            <strong class="meta-value">산산조각<span class="en-term">(Sunder)</span></strong>
+          </div>
+          <div class="meta-box">
+            <span class="meta-label">보스 폭딜 연계</span>
+            <strong class="meta-value">대장간 망치<span class="en-term">(Forge Hammer)</span> + 지진 함성<span class="en-term">(Seismic Cry)</span></strong>
+          </div>
+          <div class="meta-box">
+            <span class="meta-label">핵심 전직 시너지</span>
+            <strong class="meta-value">다재다능한 대가<span class="en-term">(Manifold Master)</span></strong>
+          </div>
+          <div class="meta-box">
+            <span class="meta-label">참고 POB · 채널</span>
+            <div class="meta-links">
+              <a href="https://poe.ninja/poe2/pob/2d16b" target="_blank" rel="noopener noreferrer" class="text-link">poe.ninja POB (2d16b) ↗</a>
+              <span class="dot">·</span>
+              <a href="https://www.youtube.com/@Twobyul" target="_blank" rel="noopener noreferrer" class="text-link">투별 유튜브 ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="hero-side card">
+        <div class="side-header">
+          <h2 class="card-title">빌드 지표 요약</h2>
+          <span class="badge-soft">국밥형 스타터</span>
+        </div>
+
+        <div class="rating-list" id="ratingList"></div>
+
+        <div class="weapon-sets-card">
+          <h3 class="mini-title">3무기 세트 운용 개요 <span class="en-term">(Weapon Sets)</span></h3>
+          <p class="mini-desc">
+            <strong>다재다능한 대가(Manifold Master)</strong>로 해금되는 3개의 무기 세트에 역할별 패시브를 분배합니다.
+          </p>
+          <div class="weapon-set-rows">
+            <div class="wset wset-1">
+              <span class="wset-tag">세트 I</span>
+              <div>
+                <strong>맵핑 주력 (양손 철퇴)</strong>
+                <span>산산조각(Sunder) · 효과 범위 및 공격 속도 특화</span>
+              </div>
+            </div>
+            <div class="wset wset-2">
+              <span class="wset-tag">세트 II</span>
+              <div>
+                <strong>보스 · 기절 특화 (양손 철퇴 / 방패 스왑)</strong>
+                <span>대장간 망치(Forge Hammer) · 신들의 망치(Hammer of the Gods)</span>
+              </div>
+            </div>
+            <div class="wset wset-3">
+              <span class="wset-tag">세트 III</span>
+              <div>
+                <strong>함성 · 방어구 파괴 유틸</strong>
+                <span>지진 함성(Seismic Cry) · 지옥불 함성(Infernal Cry) · 방어구 파괴자(Armour Breaker)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Pros & Cons -->
+    <section class="pros-cons-grid">
+      <div class="card pc-card pc-pros">
+        <h2 class="card-title">빌드 강점</h2>
+        <ul class="clean-list">
+          <li><strong>시원한 광역 클리어:</strong> <strong>산산조각(Sunder)</strong>의 균열 파동과 <strong>재의 전령(Herald of Ash)</strong> 연쇄 폭발로 맵핑 쾌적도가 높음</li>
+          <li><strong>유연한 3무기 세트 전환:</strong> <strong>다재다능한 대가(Manifold Master)</strong> 덕분에 맵핑·보스·함성용 패시브를 손실 없이 분리 운용</li>
+          <li><strong>강력한 보스 폭딜:</strong> <strong>강력 기절(Heavy Stun)</strong> 후 <strong>지진 함성(Seismic Cry)</strong> + <strong>대장간 망치(Forge Hammer)</strong> / <strong>신들의 망치(Hammer of the Gods)</strong> 일격 화력</li>
+          <li><strong>높은 생존 잠재력:</strong> <strong>주운 판금(Scavenged Plating)</strong> 방어도 증폭과 <strong>절제(Temperance)</strong> 또는 <strong>풍요(Bounty)</strong>를 통한 근접 안정성</li>
+        </ul>
+      </div>
+      <div class="card pc-card pc-cons">
+        <h2 class="card-title">유의사항 및 보완 포인트</h2>
+        <ul class="clean-list">
+          <li><strong>초반 느린 선딜레이:</strong> 1~2막 초반 철퇴 공속이 느려 <strong>구르며 강타(Rolling Slam)</strong> 취소(회피 구르기)와 <strong>뼈 부수기(Boneshatter)</strong> 호흡 적응 필요</li>
+          <li><strong>무기 업그레이드 의존도:</strong> 공격 기반 빌드이므로 물리 피해(Physical Damage)가 높은 철퇴를 구간마다 꾸준히 교체해야 딜 체감이 유지됨</li>
+          <li><strong>능력치 요구치 관리:</strong> 엔드게임에서 <strong>거인의 피(Giant's Blood)</strong> 채용 시 힘(Strength) 요구치가 3배로 증가하므로 <strong>다재다능한 대가(Manifold Master)</strong> 및 장비 힘 옵션을 미리 확보</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Step-by-Step Guide Section -->
+    <section id="steps" class="section-block">
+      <div class="section-header">
+        <div>
+          <span class="section-eyebrow">STEP-BY-STEP PROGRESSION</span>
+          <h2 class="section-title">단계별 육성 및 빌드업 로드맵</h2>
+          <p class="section-sub">
+            액트 1 초반 스타터부터 엔드게임 아틀라스 완성까지 4단계로 나눴습니다. 각 단계의 체크리스트는 브라우저에 자동 저장됩니다.
+          </p>
+        </div>
+        <button type="button" class="btn-ghost" id="resetChecklistBtn">체크리스트 초기화</button>
+      </div>
+
+      <!-- Stepper Tabs -->
+      <div class="stepper-tabs" id="stepperTabs" role="tablist" aria-label="육성 단계 선택"></div>
+
+      <!-- Active Step Content -->
+      <div id="stepContent" class="step-content-wrap"></div>
+    </section>
+
+    <!-- Ascendancy Section -->
+    <section id="ascendancy" class="section-block">
+      <div class="section-header">
+        <div>
+          <span class="section-eyebrow">ASCENDANCY PATH</span>
+          <h2 class="section-title">마스터 앳 암즈(Master at Arms) 전직 노드 순서</h2>
+          <p class="section-sub">
+            마스터 앳 암즈(Master at Arms)는 선택형(Pick-one) 노드 비중이 높습니다. 투별 빌드업 흐름 기준 권장 순서와 대안 선택지를 비교해 보세요.
+          </p>
+        </div>
+      </div>
+
+      <div class="ascendancy-timeline" id="ascendancyTimeline"></div>
+
+      <div class="card asc-branch-card">
+        <div class="asc-branch-header">
+          <div>
+            <h3 class="card-title">선택형 전직 클러스터 상세 비교</h3>
+            <p class="mini-desc">클러스터 탭을 눌러 각 선택지의 공식 효과와 추천 상황을 확인하세요.</p>
+          </div>
+          <div class="seg-tabs" id="ascBranchTabs" role="tablist"></div>
+        </div>
+        <div class="asc-branch-grid" id="ascBranchGrid"></div>
+      </div>
+    </section>
+
+    <!-- Gear & Stat Priority Section -->
+    <section id="gear" class="section-block">
+      <div class="section-header">
+        <div>
+          <span class="section-eyebrow">EQUIPMENT &amp; AFFIX PRIORITY</span>
+          <h2 class="section-title">부위별 장비 세팅 &amp; 옵션 우선순위</h2>
+          <p class="section-sub">
+            장비 교체 시 우선적으로 챙겨야 할 접두/접미 옵션과 엔드게임 핵심 패시브 연계 기준입니다.
+          </p>
+        </div>
+        <div class="seg-tabs" id="gearFilterTabs" role="tablist">
+          <button type="button" class="seg-btn active" data-gear-filter="all">전체 부위</button>
+          <button type="button" class="seg-btn" data-gear-filter="weapon">무기</button>
+          <button type="button" class="seg-btn" data-gear-filter="armour">방어구</button>
+          <button type="button" class="seg-btn" data-gear-filter="accessory">장신구 · 주얼</button>
+        </div>
+      </div>
+
+      <div class="gear-grid" id="gearGrid"></div>
+    </section>
+
+    <!-- Official Terminology Glossary -->
+    <section id="glossary" class="section-block">
+      <div class="section-header">
+        <div>
+          <span class="section-eyebrow">OFFICIAL POE2 TERMINOLOGY</span>
+          <h2 class="section-title">패스 오브 엑자일 2 공식 명칭 색인 <span class="en-term">(한글명(영문명))</span></h2>
+          <p class="section-sub">
+            PoE2DB 한국어 공식 데이터베이스 기준으로 통일된 명칭입니다. 인게임 거래소나 패시브 트리 검색 시 영문명/한글명을 바로 찾아보세요.
+          </p>
+        </div>
+      </div>
+
+      <div class="card glossary-card">
+        <div class="glossary-controls">
+          <div class="search-wrap">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input type="search" id="glossarySearch" placeholder="한글명 또는 영문명으로 검색 (예: 산산조각, Sunder, Manifold)..." />
+          </div>
+          <div class="seg-tabs" id="glossaryCategoryTabs">
+            <button type="button" class="seg-btn active" data-cat="all">전체</button>
+            <button type="button" class="seg-btn" data-cat="ascendancy">전직 노드</button>
+            <button type="button" class="seg-btn" data-cat="skill">스킬 젬</button>
+            <button type="button" class="seg-btn" data-cat="support">보조 젬</button>
+            <button type="button" class="seg-btn" data-cat="spirit">정신력 젬</button>
+            <button type="button" class="seg-btn" data-cat="keystone">핵심 패시브</button>
+          </div>
+        </div>
+
+        <div class="glossary-table-wrap">
+          <table class="glossary-table">
+            <thead>
+              <tr>
+                <th>분류</th>
+                <th>공식 명칭 (한글명(영문명))</th>
+                <th>핵심 역할 및 빌드 활용</th>
+              </tr>
+            </thead>
+            <tbody id="glossaryBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>
+        본 가이드는 스트리머 <strong>투별(Twobyul)</strong>의 Path of Exile 2 1.0 마스터 앳 암즈(Master at Arms) 철퇴 빌드를 기반으로,
+        PoE2 공식 한국어/영문 명칭을 적용해 단계별로 재구성한 참고용 공략 사이트입니다.
+      </p>
+      <div class="footer-links">
+        <a href="https://www.youtube.com/@Twobyul" target="_blank" rel="noopener noreferrer">투별 유튜브 채널</a>
+        <span>·</span>
+        <a href="https://poe.ninja/poe2/pob/2d16b" target="_blank" rel="noopener noreferrer">참고 POB (poe.ninja)</a>
+        <span>·</span>
+        <a href="https://poe2db.tw/kr" target="_blank" rel="noopener noreferrer">PoE2DB 공식 한글 DB</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
