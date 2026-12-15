@@ -1,6 +1,7 @@
 (function () {
   const data = window.POE2_BUILD_DATA;
   const STORAGE_KEY = "poe2_twobyul_maa_checklist_v1";
+  const LEAGUE_STORAGE_KEY = "poe2_twobyul_maa_league_v1";
 
   let activeStepIndex = 0;
   let activePassiveIndex = 0;
@@ -8,7 +9,49 @@
   let activeGearFilter = "all";
   let activeGlossaryCat = "all";
   let glossaryQuery = "";
+  let selectedLeague = loadLeague();
   let checkedMap = loadChecklist();
+
+  function loadLeague() {
+    try {
+      return localStorage.getItem(LEAGUE_STORAGE_KEY) || "Conquerors of Wraeclast";
+    } catch {
+      return "Conquerors of Wraeclast";
+    }
+  }
+
+  function buildTradeUrl(tradeCfg) {
+    if (!tradeCfg) return `https://www.pathofexile.com/trade2/search/poe2/${encodeURIComponent(selectedLeague)}`;
+    const filters = {};
+    if (tradeCfg.category) {
+      filters.type_filters = { filters: { category: { option: tradeCfg.category } } };
+    }
+    if (tradeCfg.maxLvl || tradeCfg.minLvl) {
+      filters.req_filters = {
+        filters: {
+          lvl: {
+            ...(tradeCfg.minLvl ? { min: tradeCfg.minLvl } : {}),
+            ...(tradeCfg.maxLvl ? { max: tradeCfg.maxLvl } : {})
+          }
+        }
+      };
+    }
+    const eq = {};
+    if (tradeCfg.minPdps) eq.pdps = { min: tradeCfg.minPdps };
+    if (tradeCfg.minAr) eq.ar = { min: tradeCfg.minAr };
+    if (tradeCfg.minSpirit) eq.spirit = { min: tradeCfg.minSpirit };
+    if (Object.keys(eq).length > 0) {
+      filters.equipment_filters = { filters: eq };
+    }
+    const payload = {
+      query: {
+        status: { option: "online" },
+        filters
+      },
+      sort: { price: "asc" }
+    };
+    return `https://www.pathofexile.com/trade2/search/poe2/${encodeURIComponent(selectedLeague)}?q=${encodeURIComponent(JSON.stringify(payload))}`;
+  }
 
   function loadChecklist() {
     try {
@@ -155,6 +198,22 @@
       )
       .join("");
 
+    const stageGearHtml = (step.stageGear || [])
+      .map(
+        (sg) => `
+        <div class="stage-gear-item">
+          <div class="stage-gear-top">
+            <span class="stage-gear-slot">${formatTerms(sg.slot)}</span>
+            <a class="btn-trade" href="${buildTradeUrl(sg.trade)}" target="_blank" rel="noopener noreferrer">
+              🛒 ${sg.tradeLabel} ↗
+            </a>
+          </div>
+          <p class="stage-gear-desc">${formatTerms(sg.desc)}</p>
+        </div>
+      `
+      )
+      .join("");
+
     const passiveHtml = step.passiveFocus
       .map((line) => `<li>${formatTerms(line)}</li>`)
       .join("");
@@ -212,6 +271,12 @@
             <h3 class="card-title">단계 완료 체크리스트</h3>
             <p class="mini-desc" style="margin-top:4px;">항목을 클릭해 현재 진행 상황을 기록하세요.</p>
             <div class="checklist">${checklistHtml}</div>
+          </div>
+
+          <div class="card">
+            <h3 class="card-title">이 구간 장비 교체 &amp; 거래소 구매</h3>
+            <p class="mini-desc" style="margin-top:4px;">버튼을 누르면 현재 선택한 리그(${selectedLeague})의 공식 PoE2 거래소 검색으로 바로 이동합니다.</p>
+            <div class="stage-gear-list">${stageGearHtml}</div>
           </div>
 
           <div class="card">
@@ -309,7 +374,7 @@
       <div class="passive-route-grid">
         <div class="card passive-diagram-card">
           <div class="diagram-frame" id="passiveDiagramTrigger" role="button" tabindex="0" aria-label="패시브 트리 도식 크게 보기">
-            <img src="${route.image}?v=8" alt="${route.title} 도식" />
+            <img src="${route.image}?v=9" alt="${route.title} 도식" />
             <span class="zoom-badge">🔍 클릭하여 크게 보기</span>
           </div>
           <div class="diagram-caption">
@@ -329,7 +394,7 @@
     `;
 
     const trigger = document.getElementById("passiveDiagramTrigger");
-    const openFn = () => openLightbox(`${route.image}?v=8`, route.title, `${route.title} — ${route.caption}`);
+    const openFn = () => openLightbox(`${route.image}?v=9`, route.title, `${route.title} — ${route.caption}`);
     trigger.addEventListener("click", openFn);
     trigger.addEventListener("keydown", (e) => {
       if (e.key === "Enter" || e.key === " ") {
@@ -484,6 +549,12 @@
               )
               .join("")}
           </ul>
+          <div class="gear-footer">
+            <span class="gear-trade-hint">가격 오름차순 · 온라인</span>
+            <a class="btn-trade" href="${buildTradeUrl(g.trade)}" target="_blank" rel="noopener noreferrer">
+              🛒 거래소 검색 ↗
+            </a>
+          </div>
         </article>
       `
       )
@@ -541,6 +612,20 @@
 
   // Event Bindings
   function bindEvents() {
+    const leagueSelect = document.getElementById("leagueSelect");
+    if (leagueSelect) {
+      leagueSelect.value = selectedLeague;
+      leagueSelect.addEventListener("change", (e) => {
+        selectedLeague = e.target.value;
+        try {
+          localStorage.setItem(LEAGUE_STORAGE_KEY, selectedLeague);
+        } catch {}
+        renderStepContent();
+        renderGear();
+        showToast(`거래소 리그가 "${selectedLeague}"(으)로 변경되었습니다.`);
+      });
+    }
+
     document.getElementById("copyPobBtn").addEventListener("click", async () => {
       try {
         await navigator.clipboard.writeText(data.pobUrl);

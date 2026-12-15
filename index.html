@@ -6,7 +6,7 @@
   <title>투별 POE2 마스터 앳 암즈(Master at Arms) 단계별 빌드 공략</title>
   <link rel="preconnect" href="https://cdn.jsdelivr.net" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-  <link rel="stylesheet" href="./styles.css?v=8" />
+  <link rel="stylesheet" href="./styles.css?v=9" />
 </head>
 <body>
   <!-- Sticky Header -->
@@ -167,6 +167,21 @@
           </p>
         </div>
         <button type="button" class="btn-ghost" id="resetChecklistBtn">체크리스트 초기화</button>
+      </div>
+
+      <div class="trade-bar">
+        <div class="trade-bar-left">
+          <strong>🛒 공식 거래소(Trade) 원클릭 링크 설정</strong>
+          <span>선택한 리그 기준으로 모든 단계별·부위별 구매 링크가 자동 생성됩니다.</span>
+        </div>
+        <label style="display:flex; align-items:center; gap:8px; font-size:12.5px; font-weight:700; color:var(--text-secondary);">
+          <span>리그:</span>
+          <select id="leagueSelect" class="league-select" aria-label="거래소 리그 선택">
+            <option value="Conquerors of Wraeclast">Conquerors of Wraeclast (1.0 리그)</option>
+            <option value="Hardcore Conquerors of Wraeclast">Hardcore Conquerors of Wraeclast</option>
+            <option value="Standard">Standard (스탠다드)</option>
+          </select>
+        </label>
       </div>
 
       <!-- Stepper Tabs -->
@@ -343,7 +358,7 @@
   <!-- Toast notification -->
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="./data.js?v=8"></script>
-  <script src="./app.js?v=8"></script>
+  <script src="./data.js?v=9"></script>
+  <script src="./app.js?v=9"></script>
 </body>
 </html>

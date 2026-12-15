@@ -91,6 +91,36 @@ window.POE2_BUILD_DATA = {
         "1순위: 박살(Smash) — 근접 피해 +20%, 강력 기절 적 대상 근접 피해 +40%",
         "2순위: 집요(Relentless) — 방어도 +15%, 초당 생명력 재생 0.5%, 힘 +10"
       ],
+      stageGear: [
+              {
+                      "slot": "양손 철퇴(Two Hand Mace) · Lv.1–13",
+                      "desc": "상점(벤더) 갱신마다 물리 피해 증가(%) 또는 플랫 물리 피해가 붙은 양손 철퇴로 교체. 거래소 검색 시 1~2엑잘 이하 초반 고DPS 철퇴 확보.",
+                      "tradeLabel": "초반 양손 철퇴 검색",
+                      "trade": {
+                              "category": "weapon.twomace",
+                              "maxLvl": 13,
+                              "minPdps": 35
+                      }
+              },
+              {
+                      "slot": "장화(Boots) · 이동 속도 최우선",
+                      "desc": "이동 속도 10~15% 이상 장화를 구하면 액트 1 진행 속도가 체감상 2배 빨라집니다.",
+                      "tradeLabel": "Lv.13 이하 장화 검색",
+                      "trade": {
+                              "category": "armour.boots",
+                              "maxLvl": 13
+                      }
+              },
+              {
+                      "slot": "반지(Ring) · 냉기 저항 보강",
+                      "desc": "1막 최종 보스 대비 사파이어 반지(냉기 저항) 1~2개 착용 권장.",
+                      "tradeLabel": "초반 반지 검색",
+                      "trade": {
+                              "category": "accessory.ring",
+                              "maxLvl": 13
+                      }
+              }
+      ],
       checklist: [
         "Lv.1: 몰려오는 강타(포악함 I·전쟁의 주먹 I) + 뼈 박살(충돌 충격파·처형 I) + 철퇴 타격(빠른 공격 I·격노 I) 세팅",
         "Lv.6: 방어구 파괴자 + 지옥불 함성 추가",
@@ -171,6 +201,37 @@ window.POE2_BUILD_DATA = {
         "4순위: 근력(Beef) — 힘 +25 (상위 철퇴 장착 요구치 확보)",
         "5순위(선택): 명중률이 85% 미만이면 확고한 기술(Resolute Technique) 임시 채택 (Lv.31 산산조각 전환 시 해제)"
       ],
+      stageGear: [
+              {
+                      "slot": "양손 철퇴(Two Hand Mace) · Lv.14–30",
+                      "desc": "물리 DPS 80~140+ 양손 철퇴. 1차 전직 다재다능한 대가(Manifold Master)의 무기 요구치 -20% 덕분에 상위 철퇴를 일찍 들 수 있습니다.",
+                      "tradeLabel": "Lv.30 이하 양손 철퇴",
+                      "trade": {
+                              "category": "weapon.twomace",
+                              "maxLvl": 30,
+                              "minPdps": 90
+                      }
+              },
+              {
+                      "slot": "갑옷(Body Armour) · 방어도 + 생명력",
+                      "desc": "높은 방어도(Armour) + 최대 생명력 + 번개 저항(2막 보스 대비) 우선.",
+                      "tradeLabel": "Lv.30 이하 갑옷",
+                      "trade": {
+                              "category": "armour.chest",
+                              "maxLvl": 30,
+                              "minAr": 150
+                      }
+              },
+              {
+                      "slot": "장갑(Gloves) · 플랫 물리 피해 + 공격 속도",
+                      "desc": "공격에 물리 피해 추가와 공격 속도가 붙은 장갑은 철퇴 초반 선딜을 크게 줄여줍니다.",
+                      "tradeLabel": "Lv.30 이하 장갑",
+                      "trade": {
+                              "category": "armour.gloves",
+                              "maxLvl": 30
+                      }
+              }
+      ],
       checklist: [
         "액트 2 세케마의 시련(Trial of the Sekhemas) 클리어 → 마스터 앳 암즈(Master at Arms) 1차 전직",
         "1차 전직 노드로 다재다능한 대가(Manifold Master) 선택 (무기 세트 3개 + 무기 세트 포인트 6점 + 무기 요구치 -20%)",
@@ -250,6 +311,37 @@ window.POE2_BUILD_DATA = {
         "1순위: 반향하는 충격(Reverberating Impact) — 파괴되는 방어구 +25%, 공격 효과 범위 +12%",
         "2순위(무기 세트 I): 대지 분쇄(Split the Earth) — 철퇴 강타 20% 초과 확률로 여진 유발",
         "3순위(무기 세트 I): 여진 효과 범위 노드(여진 범위 +30%) 확보"
+      ],
+      stageGear: [
+              {
+                      "slot": "양손 철퇴(Two Hand Mace) · Lv.31–40 (산산조각 전환)",
+                      "desc": "산산조각(Sunder) 전환 시점! 물리 DPS 180~260+ 또는 근접 스킬 레벨 + 붙은 양손 철퇴를 구하면 액트 3가 녹습니다.",
+                      "tradeLabel": "Lv.40 이하 양손 철퇴",
+                      "trade": {
+                              "category": "weapon.twomace",
+                              "maxLvl": 40,
+                              "minPdps": 180
+                      }
+              },
+              {
+                      "slot": "갑옷(Body Armour) · 정신력(Spirit) 옵션 확보",
+                      "desc": "정신력 +30 이상 붙은 갑옷을 챙기면 재의 전령 + 주운 판금 + 추가 오라까지 여유롭게 켤 수 있습니다.",
+                      "tradeLabel": "정신력 갑옷 검색",
+                      "trade": {
+                              "category": "armour.chest",
+                              "maxLvl": 45,
+                              "minSpirit": 30
+                      }
+              },
+              {
+                      "slot": "장화(Boots) · 이동 속도 20%+ & 원소 저항",
+                      "desc": "이동 속도 20% 이상 + 최대 생명력 + 화염/냉기/번개 저항 조합.",
+                      "tradeLabel": "Lv.40 이하 장화",
+                      "trade": {
+                              "category": "armour.boots",
+                              "maxLvl": 40
+                      }
+              }
       ],
       checklist: [
         "Lv.31 도달 즉시 9레벨 스킬 젬으로 산산조각(Sunder) & 대장간 망치(Forge Hammer) 전환",
@@ -333,6 +425,37 @@ window.POE2_BUILD_DATA = {
         "2순위(무기 세트 III): 꾸짖는 자(Admonisher) — 함성 속도 +25%, 함성 쿨감 +25%",
         "3순위(무기 세트 III): 귀를 찢는 함성(Deafening Cries) — 함성 쿨감 +25%, 최근 함성 횟수당 피해 +8%"
       ],
+      stageGear: [
+              {
+                      "slot": "양손 철퇴(Two Hand Mace) · Lv.41–57",
+                      "desc": "물리 DPS 320~450+ 양손 철퇴. 4막 보스와 아틀라스 입문 직전 가장 가성비 좋은 업그레이드 부위입니다.",
+                      "tradeLabel": "Lv.57 이하 양손 철퇴",
+                      "trade": {
+                              "category": "weapon.twomace",
+                              "maxLvl": 57,
+                              "minPdps": 320
+                      }
+              },
+              {
+                      "slot": "목걸이(Amulet) · 정신력 + 근접 스킬 레벨",
+                      "desc": "정신력(Spirit) +30 이상 또는 모든 근접 스킬 레벨 +1~2 목걸이. 아틀라스 진입 전 3원소 저항 75% 마감용으로 활용.",
+                      "tradeLabel": "정신력 목걸이 검색",
+                      "trade": {
+                              "category": "accessory.amulet",
+                              "maxLvl": 57,
+                              "minSpirit": 30
+                      }
+              },
+              {
+                      "slot": "반지 · 허리띠 · 3원소 저항 75% & 마나 흡수",
+                      "desc": "반지에서 물리 공격 피해의 마나 흡수(Mana Leech) 1줄 + 부족한 원소 저항을 마감하세요.",
+                      "tradeLabel": "Lv.57 이하 반지",
+                      "trade": {
+                              "category": "accessory.ring",
+                              "maxLvl": 57
+                      }
+              }
+      ],
       checklist: [
         "Lv.41: 지진 함성(Seismic Cry) 습득 및 무기 세트 III 할당",
         "Lv.45+: 4등급 보조 젬 묵직한 휘두르기(Heavy Swing) · 여진 II(Aftershock II) 확보",
@@ -410,6 +533,37 @@ window.POE2_BUILD_DATA = {
         "3순위(무기 세트 III): 증대자(Escalation) — 함성 속도 +25%, 최근 서로 다른 함성당 피해 +20%",
         "4순위(공용): 루비 주얼 소켓 2~3개 개방 (명중 시 격노 · 여진 확률 · 강타 피해)"
       ],
+      stageGear: [
+              {
+                      "slot": "양손 철퇴(Two Hand Mace) · Lv.58–78 (T1~T10)",
+                      "desc": "물리 DPS 520+ 양손 철퇴 + 근접 스킬 레벨 +3~5. 보스 원콤 화력의 핵심입니다.",
+                      "tradeLabel": "PDPS 500+ 양손 철퇴",
+                      "trade": {
+                              "category": "weapon.twomace",
+                              "maxLvl": 78,
+                              "minPdps": 500
+                      }
+              },
+              {
+                      "slot": "갑옷(Body Armour) · 고방어도 + 정신력",
+                      "desc": "방어도 1,000+ · 정신력 30~50 · 최대 생명력 · 카오스 저항 확보.",
+                      "tradeLabel": "고방어도·정신력 갑옷",
+                      "trade": {
+                              "category": "armour.chest",
+                              "maxLvl": 78,
+                              "minAr": 900,
+                              "minSpirit": 30
+                      }
+              },
+              {
+                      "slot": "루비 주얼(Ruby Jewel) · 명중 시 격노 & 여진",
+                      "desc": "광폭(Berserk)과 절제(Restraint) 대비용으로 명중 시 격노(Rage on Hit), 강타 피해, 여진 확률 루비 주얼 2~3개 구비.",
+                      "tradeLabel": "주얼(Jewel) 검색",
+                      "trade": {
+                              "category": "jewel"
+                      }
+              }
+      ],
       checklist: [
         "Lv.58: 14레벨 정신력 젬으로 광폭(Berserk) 해금 및 명중 시 격노(Rage on Hit) 수급원 확보",
         "3차 전직 완료: 전쟁의 교훈(녹아내린 신의 용광로) 또는 전투의 전통(카루이 유물 / 바알 유물)",
@@ -477,6 +631,35 @@ window.POE2_BUILD_DATA = {
         "2순위: 혈마법(Blood Magic) — 전투의 전통 카루이 유물(Karui Artefacts: 생명력 소모의 15% 추가 물리 피해) 시너지 극대화",
         "3순위: 방패 막기 확률(Block Chance) & 최대 격노(Max Rage) 보강으로 4차 전직 절제(Restraint) 효율 극대화"
       ],
+      stageGear: [
+              {
+                      "slot": "최종 양손 철퇴(Two Hand Mace) · Lv.79+",
+                      "desc": "물리 DPS 700+ 및 근접 스킬 레벨 +5~7. 거인의 피(Giant's Blood) 전환 시 요구 힘(Strength)을 반드시 확인하세요.",
+                      "tradeLabel": "PDPS 700+ 엔드 철퇴",
+                      "trade": {
+                              "category": "weapon.twomace",
+                              "minPdps": 700
+                      }
+              },
+              {
+                      "slot": "대형 방패(Tower Shield) · 거인의 피 전용",
+                      "desc": "방어도 700+ · 높은 막기 확률 · 최대 생명력 · 원소/카오스 저항.",
+                      "tradeLabel": "엔드 대형 방패 검색",
+                      "trade": {
+                              "category": "armour.shield",
+                              "minAr": 700
+                      }
+              },
+              {
+                      "slot": "장갑(Gloves) · 근접 스킬 레벨 +2 & 공속",
+                      "desc": "엔드게임 핵심 딜 부위. 근접 스킬 레벨 +2 + 플랫 물리 피해 + 공격 속도 + 생명력.",
+                      "tradeLabel": "엔드 장갑 검색",
+                      "trade": {
+                              "category": "armour.gloves",
+                              "minAr": 200
+                      }
+              }
+      ],
       checklist: [
         "장비·패시브 힘(Strength) 요구치 확보 후 거인의 피(Giant's Blood) + 대형 방패 전환",
         "혈마법(Blood Magic) 전환 시 충분한 생명력 흡수(Life Leech) 및 재생 확인",
@@ -490,7 +673,7 @@ window.POE2_BUILD_DATA = {
   passiveRoutes: [
     {
       id: "pr-1",
-      tabLabel: "1단계 (Lv.1–28)",
+      tabLabel: "1~2단계 (Lv.1–30)",
       title: "1단계: 액트 1~2 초반 패시브 노드 순서",
       points: "약 28 포인트",
       image: "./assets/passive-stage-1.svg",
@@ -536,7 +719,7 @@ window.POE2_BUILD_DATA = {
     },
     {
       id: "pr-2",
-      tabLabel: "2단계 (Lv.29–55)",
+      tabLabel: "3단계 (Lv.31–40)",
       title: "2단계: 산산조각(Sunder) 전환 & 무기 세트 분기",
       points: "약 55 포인트",
       image: "./assets/passive-stage-2.svg",
@@ -582,7 +765,7 @@ window.POE2_BUILD_DATA = {
     },
     {
       id: "pr-3",
-      tabLabel: "3단계 (Lv.56–78)",
+      tabLabel: "4~5단계 (Lv.41–78)",
       title: "3단계: 아틀라스 보스 폭딜 & 함성 사이클 완성",
       points: "약 78 포인트",
       image: "./assets/passive-stage-3.svg",
@@ -628,7 +811,7 @@ window.POE2_BUILD_DATA = {
     },
     {
       id: "pr-4",
-      tabLabel: "4단계 (Lv.79+)",
+      tabLabel: "6단계 (Lv.79+)",
       title: "4단계: 엔드게임 핵심 키스톤 전환 & 목걸이 성유",
       points: "95 포인트+",
       image: "./assets/passive-stage-4.svg",
@@ -882,6 +1065,7 @@ window.POE2_BUILD_DATA = {
   gear: [
     {
       slot: "양손 철퇴(Two Hand Mace)",
+      trade: { category: "weapon.twomace", minPdps: 500 },
       base: "주력 무기",
       category: "weapon",
       affixes: [
@@ -893,6 +1077,7 @@ window.POE2_BUILD_DATA = {
     },
     {
       slot: "방패(Shield)",
+      trade: { category: "armour.shield", minAr: 500 },
       base: "대형 방패(Tower Shield)",
       category: "weapon",
       affixes: [
@@ -903,6 +1088,7 @@ window.POE2_BUILD_DATA = {
     },
     {
       slot: "갑옷(Body Armour)",
+      trade: { category: "armour.chest", minAr: 800, minSpirit: 30 },
       base: "방어도 기반(Armour)",
       category: "armour",
       affixes: [
@@ -913,6 +1099,7 @@ window.POE2_BUILD_DATA = {
     },
     {
       slot: "투구(Helmet)",
+      trade: { category: "armour.helmet", minAr: 300 },
       base: "방어도 기반(Armour)",
       category: "armour",
       affixes: [
@@ -923,6 +1110,7 @@ window.POE2_BUILD_DATA = {
     },
     {
       slot: "장갑(Gloves)",
+      trade: { category: "armour.gloves", minAr: 150 },
       base: "방어도 기반(Armour)",
       category: "armour",
       affixes: [
@@ -933,6 +1121,7 @@ window.POE2_BUILD_DATA = {
     },
     {
       slot: "장화(Boots)",
+      trade: { category: "armour.boots", minAr: 150 },
       base: "방어도 기반(Armour)",
       category: "armour",
       affixes: [
@@ -943,6 +1132,7 @@ window.POE2_BUILD_DATA = {
     },
     {
       slot: "목걸이(Amulet)",
+      trade: { category: "accessory.amulet", minSpirit: 30 },
       base: "힘 · 정신력 기반",
       category: "accessory",
       affixes: [
@@ -953,6 +1143,7 @@ window.POE2_BUILD_DATA = {
     },
     {
       slot: "반지 · 허리띠(Ring & Belt)",
+      trade: { category: "accessory.ring" },
       base: "무거운 허리띠 · 균열 반지",
       category: "accessory",
       affixes: [
@@ -963,6 +1154,7 @@ window.POE2_BUILD_DATA = {
     },
     {
       slot: "주얼(Jewel)",
+      trade: { category: "jewel" },
       base: "루비(Ruby)",
       category: "accessory",
       affixes: [
