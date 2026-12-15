@@ -674,24 +674,24 @@ window.POE2_BUILD_DATA = {
     {
       id: "pr-1",
       tabLabel: "1~2단계 (Lv.1–30)",
-      title: "1단계: 액트 1~2 초반 패시브 노드 순서",
-      points: "약 28 포인트",
+      title: "1~2단계: 실제 POE2 트리 초반 경로 (31pt)",
+      points: "실제 경로 31pt",
       image: "./assets/passive-stage-1.svg",
-      caption: "듀얼리스트(Duelist) 시작점에서 좌측 힘/철퇴 영역으로 이동하며 기절 화력과 기본 방어도를 확보합니다.",
+      caption: "PoE2DB 1.0 실제 좌표 기준: 듀얼리스트(Duelist) 시작점에서 좌측 힘/철퇴 구역으로 이동하며 음영 표시된 가지 1→5 순서대로 찍습니다.",
       nodes: [
         {
           seq: "1",
-          color: "lavender",
-          name: "박살(Smash)",
-          setTag: "공용",
-          effect: "근접 피해 20% 증가, 강력 기절 상태의 적에게 주는 근접 피해 40% 증가. 1막 초반 딜 체감이 가장 큰 첫 목표 노드."
-        },
-        {
-          seq: "2",
           color: "sage",
           name: "집요(Relentless)",
           setTag: "공용 · 생존",
-          effect: "방어도 15% 증가, 1초마다 생명력 0.5% 재생, 힘 +10. 1~2막 보스전 물약 소모를 크게 줄여줍니다."
+          effect: "방어도 15% 증가, 1초마다 생명력 0.5% 재생, 힘 +10. 듀얼리스트에서 좌측으로 나가면서 가장 먼저 만나는 핵심 생존 가지입니다."
+        },
+        {
+          seq: "2",
+          color: "lavender",
+          name: "박살(Smash)",
+          setTag: "공용 · 화력",
+          effect: "근접 피해 20% 증가, 강력 기절 상태의 적에게 주는 근접 피해 40% 증가. 집요(Relentless) 바로 이어지는 첫 주력 딜 가지."
         },
         {
           seq: "3",
@@ -713,28 +713,28 @@ window.POE2_BUILD_DATA = {
           color: "rose",
           name: "확고한 기술(Resolute Technique)",
           setTag: "임시 키스톤",
-          effect: "정확도 평점 2배, 치명타 불가. 초반 명중률이 85% 미만으로 떨어질 때 임시 채택하고, 2단계 산산조각(Sunder) 전환 시 해제합니다."
+          effect: "정확도 2배, 치명타 명중 불가. 초반 명중률이 85% 미만일 때만 임시 채택하고, 3단계 산산조각(Sunder) 전환 시 해제합니다."
         }
       ]
     },
     {
       id: "pr-2",
       tabLabel: "3단계 (Lv.31–40)",
-      title: "2단계: 산산조각(Sunder) 전환 & 무기 세트 분기",
-      points: "약 55 포인트",
+      title: "3단계: 산산조각 전환 · 여진 & 기절 가지 (45pt)",
+      points: "실제 경로 45pt",
       image: "./assets/passive-stage-2.svg",
-      caption: "1차 전직 다재다능한 대가(Manifold Master)로 얻은 무기 세트 포인트를 맵핑(세트 I)과 함성(세트 III)으로 본격 분배합니다.",
+      caption: "이전 경로(보라)에서 이어지는 신규 가지 1→3을 음영 하이라이트로 표시했습니다. 2번 대지 분쇄는 무기 세트 I 전용으로 배정합니다.",
       nodes: [
         {
           seq: "1",
           color: "lavender",
           name: "반향하는 충격(Reverberating Impact)",
           setTag: "공용 핵심",
-          effect: "파괴되는 방어구 25% 증가, 공격 효과 범위 12% 증가. 방어구 파괴자(Armour Breaker) + 산산조각(Sunder) 시너지의 출발점."
+          effect: "파괴되는 방어구 25% 증가, 공격 효과 범위 12% 증가. 박살(Smash) 클러스터 바로 옆(+2pt)에 붙어 있어 최우선 확보합니다."
         },
         {
           seq: "2",
-          color: "lavender",
+          color: "sage",
           name: "대지 분쇄(Split the Earth)",
           setTag: "무기 세트 I",
           effect: "직접 사용하는 철퇴 강타 스킬이 20%의 초과 확률로 여진(Aftershock) 유발. 산산조각(Sunder) 맵핑 체감을 극대화합니다.",
@@ -742,41 +742,27 @@ window.POE2_BUILD_DATA = {
         },
         {
           seq: "3",
-          color: "lavender",
-          name: "여진 효과 범위 노드(Aftershock AoE)",
-          setTag: "무기 세트 I",
-          effect: "직접 사용하는 강타 스킬의 여진 효과 범위 30% 증가. 격변(Upheaval) 보조와 함께 화면 전체를 덮는 범위를 만듭니다."
-        },
-        {
-          seq: "4",
           color: "peach",
           name: "거대함(Titanic)",
           setTag: "공용 · 기절",
           effect: "기절 축적 30% 증가, 기절 한계치 30% 증가, 힘 5% 증가. 중반 보스 기절 속도와 피격 안정성을 동시에 챙깁니다."
-        },
-        {
-          seq: "5",
-          color: "sage",
-          name: "꾸짖는 자(Admonisher)",
-          setTag: "무기 세트 III",
-          effect: "함성 속도 25% 증가, 함성 재사용 대기시간 회복 속도 25% 증가. 지옥불 함성(Infernal Cry)과 지진 함성(Seismic Cry) 시전 감각이 쾌적해집니다."
         }
       ]
     },
     {
       id: "pr-3",
       tabLabel: "4~5단계 (Lv.41–78)",
-      title: "3단계: 아틀라스 보스 폭딜 & 함성 사이클 완성",
-      points: "약 78 포인트",
+      title: "4~5단계: 보스 기절 극딜(세트 II) & 함성(세트 III) (68pt)",
+      points: "실제 경로 68pt",
       image: "./assets/passive-stage-3.svg",
-      caption: "무기 세트 II(보스 대장간 망치)에 기절 극딜 노드를, 무기 세트 III(함성)에 함성 쿨감/증폭 노드를 집중 투자합니다.",
+      caption: "주황 음영(1~2번)은 무기 세트 II 보스 기절 극딜 가지, 민트 음영(3~5번)은 무기 세트 III 함성 쿨감·증폭 가지입니다.",
       nodes: [
         {
           seq: "1",
           color: "peach",
           name: "두개골 타쇄자(Skullcrusher)",
           setTag: "무기 세트 II",
-          effect: "강력 기절 상태의 적에게 철퇴로 주는 피해 20% 증폭(More). 보스 기절 타이밍 폭딜의 핵심 배율 노드.",
+          effect: "강력 기절 상태의 적에게 철퇴로 주는 피해 20% 증폭(More). 대지 분쇄(Split the Earth) 바로 맞은편(+3pt) 핵심 배율 가지.",
           anoint: "액체 감정(성유): 진노 · 고립 · 진노"
         },
         {
@@ -784,66 +770,59 @@ window.POE2_BUILD_DATA = {
           color: "peach",
           name: "격파의 일격(Shattering Blow)",
           setTag: "무기 세트 II",
-          effect: "강력 기절 상태의 적에게 주는 근접 피해 50% 증가. 두개골 타쇄자(Skullcrusher)와 함께 보스 원콤 화력을 완성합니다."
+          effect: "강력 기절 상태의 적에게 주는 근접 피해 50% 증가. 두개골 타쇄자와 함께 신들의 망치 보스 원콤 화력을 완성합니다."
         },
         {
           seq: "3",
+          color: "sage",
+          name: "꾸짖는 자(Admonisher)",
+          setTag: "무기 세트 III",
+          effect: "함성 속도 25% 증가, 함성 재사용 대기시간 회복 속도 25% 증가."
+        },
+        {
+          seq: "4",
           color: "sage",
           name: "귀를 찢는 함성(Deafening Cries)",
           setTag: "무기 세트 III",
           effect: "함성 재사용 대기시간 회복 속도 25% 증가, 최근 4초 이내 함성 사용 횟수당 피해 8% 증가."
         },
         {
-          seq: "4",
+          seq: "5",
           color: "sage",
           name: "증대자(Escalation)",
           setTag: "무기 세트 III",
-          effect: "함성 속도 25% 증가, 최근 4초 이내 사용한 서로 다른 함성 하나당 피해 20% 증가. 지옥불 함성 + 지진 함성 2중 연계 시 즉시 +40% 피해."
-        },
-        {
-          seq: "5",
-          color: "lavender",
-          name: "루비 주얼 소켓(Jewel Sockets) 2~3개",
-          setTag: "공용 · 스펙업",
-          effect: "명중 시 격노(Rage on Hit), 여진 확률, 강타 피해, 방어도 옵션이 붙은 힘 기반 루비 주얼 장착."
+          effect: "함성 속도 25% 증가, 최근 4초 이내 사용한 서로 다른 함성 하나당 피해 20% 증가."
         }
       ]
     },
     {
       id: "pr-4",
       tabLabel: "6단계 (Lv.79+)",
-      title: "4단계: 엔드게임 핵심 키스톤 전환 & 목걸이 성유",
-      points: "95 포인트+",
+      title: "6단계: 거인의 피 & 혈마법 핵심 키스톤 완성 (72pt+)",
+      points: "실제 코어 72pt + 자유 25pt",
       image: "./assets/passive-stage-4.svg",
-      caption: "충분한 힘(Strength)과 생명력 흡수 장비가 갖춰지면 거인의 피(Giant's Blood)와 혈마법(Blood Magic)으로 최종 엔드게임에 안착합니다.",
+      caption: "기존 경로에서 거인의 피(+1pt)와 혈마법(+3pt)이 바로 인접해 있습니다. 남은 25~30포인트는 주변 루비 주얼 소켓과 방패 막기/격노 노드에 투자합니다.",
       nodes: [
         {
           seq: "1",
           color: "rose",
           name: "거인의 피(Giant's Blood)",
-          setTag: "핵심 키스톤",
-          effect: "양손 철퇴를 한 손에 장착해 방패(생존) 또는 쌍수 양손 철퇴(극딜)를 운용. 다재다능한 대가(Manifold Master)(-20%)와 바알 유물(-30%)로 힘 요구치 부담을 크게 완화합니다."
+          setTag: "핵심 키스톤 (+1pt)",
+          effect: "양손 철퇴를 한 손에 장착해 대형 방패와 동시 착용. 다재다능한 대가(-20%) 및 바알 유물(-30%)로 힘 요구치 부담을 크게 완화합니다."
         },
         {
           seq: "2",
           color: "rose",
           name: "혈마법(Blood Magic)",
-          setTag: "핵심 키스톤",
-          effect: "마나를 제거하고 생명력으로 스킬 소모. 전투의 전통(Traditions of Combat) 카루이 유물(생명력 소모값의 15% 추가 물리 피해)과 최고의 궁합을 발휘합니다."
-        },
-        {
-          seq: "3",
-          color: "lavender",
-          name: "방패 막기 & 최대 격노 클러스터",
-          setTag: "엔드게임 생존",
-          effect: "거인의 피 전환 후 방패 막기 확률(Block Chance)과 최대 격노(Max Rage)를 챙겨 4차 전직 절제(Restraint)의 피해 분산 효율을 최대치(50%)에 가깝게 끌어올립니다."
+          setTag: "핵심 키스톤 (+3pt)",
+          effect: "마나 제거 · 생명력으로 스킬 소모. 카루이 유물(Karui Artefacts: 생명력 소모의 15% 추가 물리 피해)과 최고의 궁합."
         },
         {
           seq: "★",
           color: "amber",
           name: "목걸이 성유(Anoint) 추천",
           setTag: "포인트 절약",
-          effect: "트리에서 거리가 먼 핵심 노드를 성유로 챙깁니다. 맵핑 우선 시 대지 분쇄(Split the Earth: 고립·집착·혐오), 보스 극딜 우선 시 두개골 타쇄자(Skullcrusher: 진노·고립·진노) 추천."
+          effect: "맵핑 우선 시 대지 분쇄(Split the Earth: 고립·집착·혐오), 보스 극딜 우선 시 두개골 타쇄자(Skullcrusher: 진노·고립·진노) 추천."
         }
       ]
     }
