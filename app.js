@@ -374,7 +374,7 @@
       <div class="passive-route-grid">
         <div class="card passive-diagram-card">
           <div class="diagram-frame" id="passiveDiagramTrigger" role="button" tabindex="0" aria-label="패시브 트리 도식 크게 보기">
-            <img src="${route.image}?v=11" alt="${route.title} 도식" />
+            <img src="${route.image}?v=12" alt="${route.title} 도식" />
             <span class="zoom-badge">🔍 클릭하여 크게 보기</span>
           </div>
           <div class="diagram-caption">
@@ -394,7 +394,7 @@
     `;
 
     const trigger = document.getElementById("passiveDiagramTrigger");
-    const openFn = () => openLightbox(`${route.image}?v=11`, route.title, `${route.title} — ${route.caption}`);
+    const openFn = () => openLightbox(`${route.image}?v=12`, route.title, `${route.title} — ${route.caption}`);
     trigger.addEventListener("click", openFn);
     trigger.addEventListener("keydown", (e) => {
       if (e.key === "Enter" || e.key === " ") {
