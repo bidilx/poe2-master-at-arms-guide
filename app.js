@@ -70,8 +70,19 @@
     }
   }
 
+  const UNIQUE_PATTERNS = [
+    "신앙의 망치\\(The Hammer of Faith\\)",
+    "체르노보그의 기둥\\(Chernobog's Pillar\\)",
+    "심연의 존재\\(Abyssus\\)",
+    "흐림노르의 찬가 참나무 대망치\\(Hrimnor's Hymn\\)",
+    "흐림노르의 찬가\\(Hrimnor's Hymn\\)"
+  ];
+  const UNIQUE_REGEX = new RegExp(`(${UNIQUE_PATTERNS.join("|")})`, "g");
+
   function formatTerms(text) {
-    return text.replace(/\(([A-Za-z0-9'’\-\s/+]+)\)/g, '<span class="en-term">($1)</span>');
+    let out = text.replace(UNIQUE_REGEX, '<span class="unique-item">$1</span>');
+    out = out.replace(/\(([A-Za-z0-9'’\-\s/+]+)\)/g, '<span class="en-term">($1)</span>');
+    return out;
   }
 
   function showToast(msg) {
@@ -374,7 +385,7 @@
       <div class="passive-route-grid">
         <div class="card passive-diagram-card">
           <div class="diagram-frame" id="passiveDiagramTrigger" role="button" tabindex="0" aria-label="패시브 트리 도식 크게 보기">
-            <img src="${route.image}?v=12" alt="${route.title} 도식" />
+            <img src="${route.image}?v=13" alt="${route.title} 도식" />
             <span class="zoom-badge">🔍 클릭하여 크게 보기</span>
           </div>
           <div class="diagram-caption">
@@ -394,7 +405,7 @@
     `;
 
     const trigger = document.getElementById("passiveDiagramTrigger");
-    const openFn = () => openLightbox(`${route.image}?v=12`, route.title, `${route.title} — ${route.caption}`);
+    const openFn = () => openLightbox(`${route.image}?v=13`, route.title, `${route.title} — ${route.caption}`);
     trigger.addEventListener("click", openFn);
     trigger.addEventListener("keydown", (e) => {
       if (e.key === "Enter" || e.key === " ") {

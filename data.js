@@ -646,8 +646,8 @@ window.POE2_BUILD_DATA = {
       ],
       stageGear: [
               {
-                      "slot": "최종 양손 철퇴(Two Hand Mace) · Lv.79+",
-                      "desc": "물리 DPS 700+ 및 근접 스킬 레벨 +5~7. 거인의 피(Giant's Blood) 전환 시 요구 힘(Strength)을 반드시 확인하세요.",
+                      "slot": "최종 양손 철퇴(Two Hand Mace) · 신앙의 망치(The Hammer of Faith)",
+                      "desc": "투별 실제 POB(2d5c5) 착용 고유 무기 신앙의 망치(The Hammer of Faith) 또는 물리 DPS 700+ 희귀 양손 철퇴. 거인의 피(Giant's Blood) 전환 시 요구 힘(Strength)을 확인하세요.",
                       "tradeLabel": "PDPS 700+ 엔드 철퇴",
                       "trade": {
                               "category": "weapon.twomace",
@@ -655,8 +655,8 @@ window.POE2_BUILD_DATA = {
                       }
               },
               {
-                      "slot": "대형 방패(Tower Shield) · 거인의 피 전용",
-                      "desc": "방어도 700+ · 높은 막기 확률 · 최대 생명력 · 원소/카오스 저항.",
+                      "slot": "대형 방패(Tower Shield) · 체르노보그의 기둥(Chernobog's Pillar)",
+                      "desc": "투별 실제 POB(2d5c5) 착용 고유 방패 체르노보그의 기둥(Chernobog's Pillar) 또는 방어도 700+·높은 막기 확률 희귀 대형 방패.",
                       "tradeLabel": "엔드 대형 방패 검색",
                       "trade": {
                               "category": "armour.shield",
@@ -664,8 +664,8 @@ window.POE2_BUILD_DATA = {
                       }
               },
               {
-                      "slot": "장갑(Gloves) · 근접 스킬 레벨 +2 & 공속",
-                      "desc": "엔드게임 핵심 딜 부위. 근접 스킬 레벨 +2 + 플랫 물리 피해 + 공격 속도 + 생명력.",
+                      "slot": "투구 심연의 존재(Abyssus) & 장갑 근접 레벨 +2",
+                      "desc": "투별 실제 POB(2d5c5) 고유 투구 심연의 존재(Abyssus)로 화력을 극대화하고, 장갑에서 근접 스킬 레벨 +2·플랫 물리 피해·공속·생명력을 챙깁니다.",
                       "tradeLabel": "엔드 장갑 검색",
                       "trade": {
                               "category": "armour.gloves",
@@ -1074,8 +1074,8 @@ window.POE2_BUILD_DATA = {
       affixes: [
         { tier: 1, text: "물리 피해 증가(% Increased Physical Damage) + 플랫 물리 피해" },
         { tier: 1, text: "근접 스킬 레벨 +(Level of all Melee Skills) · 공격 속도" },
-        { tier: 2, text: "힘(Strength) 또는 능력치 요구치 감소(거인의 피 대비)" },
-        { tier: 3, text: "치명타 피해 보너스(방어구 파괴 산산조각 연계 시)" }
+        { tier: 2, text: "가성비 고유: 흐림노르의 찬가 참나무 대망치(Hrimnor's Hymn)" },
+        { tier: 3, text: "투별 POB 최종 고유: 신앙의 망치(The Hammer of Faith)" }
       ]
     },
     {
@@ -1086,7 +1086,7 @@ window.POE2_BUILD_DATA = {
       affixes: [
         { tier: 1, text: "높은 방어도(Armour) + 막기 확률(Block Chance)" },
         { tier: 1, text: "최대 생명력(Maximum Life) + 원소 저항" },
-        { tier: 2, text: "물리 피해 감소(Additional Physical Damage Reduction)" }
+        { tier: 2, text: "투별 POB 최종 고유: 체르노보그의 기둥(Chernobog's Pillar)" }
       ]
     },
     {
@@ -1108,7 +1108,7 @@ window.POE2_BUILD_DATA = {
       affixes: [
         { tier: 1, text: "최대 생명력(Maximum Life) + 부족한 원소 저항" },
         { tier: 2, text: "정확도 평점(Accuracy Rating) · 힘(Strength)" },
-        { tier: 3, text: "방어도(Armour) + 카오스 저항" }
+        { tier: 3, text: "투별 POB 최종 고유: 심연의 존재(Abyssus)" }
       ]
     },
     {
