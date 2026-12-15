@@ -265,14 +265,14 @@ window.POE2_BUILD_DATA = {
           note: "하급 쥬얼러 오브(Lesser Jeweller's Orb)를 산산조각(Sunder)에 최우선 사용해 4링크(보조 3개)를 여세요. 격변(1등급)으로 3갈래 균열을 만들고 여진 I(2등급)으로 2중 폭발을 터뜨립니다."
         },
         {
-          role: "Lv.31+ · 보스 투척 화력기 (무기 세트 II · 산산조각과 비중복)",
+          role: "Lv.31+ · 보스 투척 화력기 (무기 세트 II · 대장간 망치 / 지면 분쇄 택1)",
           gems: [
             { name: "대장간 망치(Forge Hammer)", type: "str", main: true },
             { name: "화염 조율(Fire Attunement)", type: "str" },
             { name: "범위 집중(Concentrated Area)", type: "int" },
             { name: "근접 전투 I(Close Combat I)", type: "dex" }
           ],
-          note: "9레벨 스킬 젬으로 함께 해금. 보스 발밑에 망치를 던져 박아 둔 뒤 지옥불 함성(Infernal Cry)을 외치면 용암 균열이 폭발합니다."
+          note: "12/15 대장간 망치 너프가 신경 쓰인다면 투별 12/15 대체 세팅인 지면 분쇄(Earthshatter · Lv.22+) + 화염 조율(Fire Attunement) + 원소 병기 II(Elemental Armament II)를 깔고 함성으로 터뜨리는 방식으로 그대로 대체할 수 있습니다."
         },
         {
           role: "방어구 파괴 (무기 세트 III)",
@@ -396,13 +396,14 @@ window.POE2_BUILD_DATA = {
           note: "Lv.52 해금. 강력 기절(Heavy Stun)로 영광(Glory) 수치를 채워 투하하는 초고화력 스킬입니다. 산산조각(Sunder)과 겹치지 않게 II 등급 보조 젬으로 분리합니다."
         },
         {
-          role: "대장간 망치 & 방어구 파괴 (별도 슬롯)",
+          role: "대장간 망치 대체(12/15 너프 대응) & 방어구 파괴",
           standalone: true,
           gems: [
-            { name: "대장간 망치(Forge Hammer) + 화염 조율 + 근접 전투 I", type: "str", main: true },
+            { name: "지면 분쇄(Earthshatter) + 화염 조율 + 원소 병기 II", type: "str", main: true },
+            { name: "선대의 함성(Ancestral Cry) [Lv.52+] + 지속시간 연장 II + 노출의 함성 + 효력 있는 노출", type: "str", main: true },
             { name: "방어구 파괴자(Armour Breaker) + 방어구 철거자 I + 방어구 폭발", type: "str", main: true }
           ],
-          note: "보스전에서 대장간 망치를 박아 두고 지진 함성으로 터뜨리는 연계는 엔드게임까지 그대로 이어집니다."
+          note: "투별 12/15 고정 댓글 공개 대체 세팅입니다. 지면 분쇄 가시를 깔고 함성으로 폭발시키며, 5등급 보조 젬 중량(Heft)을 얻으면 지면 분쇄에 추가합니다."
         },
         {
           role: "정신력(Spirit) 버프 (각각 별도 슬롯 · 60~90)",
@@ -1163,7 +1164,9 @@ window.POE2_BUILD_DATA = {
     { cat: "ascendancy", catLabel: "전직 노드", ko: "무기 숙련: 신념", en: "Weapon Mastery: Conviction", desc: "명중의 물리 피해에 행운(Lucky) 적용, 최후의 일격 시 혈액상실 20% 생명력 흡수." },
 
     { cat: "skill", catLabel: "스킬 젬", ko: "산산조각", en: "Sunder", desc: "본 빌드의 메인 주력 철퇴 강타 스킬. 전방에 균열 파동을 일으켜 광역 충격파를 발생." },
-    { cat: "skill", catLabel: "스킬 젬", ko: "대장간 망치", en: "Forge Hammer", desc: "화염 망치를 지면에 박아 넣은 뒤 함성으로 용암 균열을 폭발시키는 보스 핵심 스킬." },
+    { cat: "skill", catLabel: "스킬 젬", ko: "대장간 망치", en: "Forge Hammer", desc: "화염 망치를 지면에 박아 넣은 뒤 함성으로 용암 균열을 폭발시키는 보스 스킬(12/15 너프 시 지면 분쇄 대체 가능)." },
+    { cat: "skill", catLabel: "스킬 젬", ko: "지면 분쇄", en: "Earthshatter", desc: "Lv.22+(7레벨 젬). 지면에 가시를 솟아오르게 한 뒤 함성으로 폭발시키는 12/15 대장간 망치 대체 주력 스킬." },
+    { cat: "skill", catLabel: "스킬 젬", ko: "선대의 함성", en: "Ancestral Cry", desc: "Lv.52+(13레벨 젬). 12/15 투별 대체 세팅에서 노출의 함성·지속시간 연장 II와 연계하는 화염 강화 함성." },
     { cat: "skill", catLabel: "스킬 젬", ko: "신들의 망치", en: "Hammer of the Gods", desc: "강력 기절(Heavy Stun)로 영광(Glory)을 쌓아 하늘에서 거대한 망치를 낙하시키는 극딜기." },
     { cat: "skill", catLabel: "스킬 젬", ko: "몰려오는 강타", en: "Rolling Slam", desc: "액트 1~2 초반 주력 스킬. 전진하며 2연속 강타로 적의 기절 게이지를 빠르게 누적." },
     { cat: "skill", catLabel: "스킬 젬", ko: "뼈 박살", en: "Boneshatter", desc: "기절 준비(Primed for Stun) 상태의 적을 타격해 강력한 광역 충격파를 발생." },
