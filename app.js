@@ -309,7 +309,7 @@
       <div class="passive-route-grid">
         <div class="card passive-diagram-card">
           <div class="diagram-frame" id="passiveDiagramTrigger" role="button" tabindex="0" aria-label="패시브 트리 도식 크게 보기">
-            <img src="${route.image}?v=7" alt="${route.title} 도식" />
+            <img src="${route.image}?v=8" alt="${route.title} 도식" />
             <span class="zoom-badge">🔍 클릭하여 크게 보기</span>
           </div>
           <div class="diagram-caption">
@@ -329,7 +329,7 @@
     `;
 
     const trigger = document.getElementById("passiveDiagramTrigger");
-    const openFn = () => openLightbox(`${route.image}?v=7`, route.title, `${route.title} — ${route.caption}`);
+    const openFn = () => openLightbox(`${route.image}?v=8`, route.title, `${route.title} — ${route.caption}`);
     trigger.addEventListener("click", openFn);
     trigger.addEventListener("keydown", (e) => {
       if (e.key === "Enter" || e.key === " ") {
@@ -386,6 +386,56 @@
     });
 
     renderAscendancyBranches();
+    renderWeaponMasteries();
+    renderCampaignBonuses();
+  }
+
+  function renderWeaponMasteries() {
+    const grid = document.getElementById("weaponMasteryGrid");
+    if (!grid || !data.weaponMasteries) return;
+    grid.innerHTML = data.weaponMasteries
+      .map(
+        (wm) => `
+        <div class="branch-option ${wm.recommended ? "recommended" : ""}">
+          <div class="branch-opt-top">
+            <h4 class="branch-opt-title">${formatTerms(wm.name)}</h4>
+            <span class="pill ${wm.pillClass}">${wm.slotBadge}</span>
+          </div>
+          <p class="branch-opt-desc">${formatTerms(wm.effects)}</p>
+          <p class="gem-note" style="margin-top:4px;"><strong>활용:</strong> ${formatTerms(wm.reason)}</p>
+        </div>
+      `
+      )
+      .join("");
+  }
+
+  function renderCampaignBonuses() {
+    const grid = document.getElementById("campaignBonusesGrid");
+    if (!grid || !data.campaignBonuses) return;
+    grid.innerHTML = data.campaignBonuses
+      .map(
+        (act) => `
+        <article class="gear-card">
+          <div class="gear-head">
+            <h3 class="gear-slot">${act.act}</h3>
+            <span class="gear-base">${act.summary}</span>
+          </div>
+          <ul class="affix-list">
+            ${act.items
+              .map(
+                (it) => `
+                <li>
+                  <span class="tier-tag tier-${it.tier}">${it.tag}</span>
+                  <span>${formatTerms(it.text)}</span>
+                </li>
+              `
+              )
+              .join("")}
+          </ul>
+        </article>
+      `
+      )
+      .join("");
   }
 
   function renderAscendancyBranches() {

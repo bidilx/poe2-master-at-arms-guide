@@ -796,6 +796,89 @@ window.POE2_BUILD_DATA = {
     }
   ],
 
+  weaponMasteries: [
+    {
+      name: "무기 숙련: 심사숙고(Weapon Mastery: Consideration)",
+      slotBadge: "무기 세트 I 추천",
+      pillClass: "pill-lavender",
+      recommended: true,
+      effects: "막기 확률 +15% · 정신력 10% 증가 · 균열이 100%의 초과 확률로 1회 추가 파생.",
+      reason: "산산조각(Sunder) 및 대장간 망치(Forge Hammer)의 균열 파생을 극대화하고, 거인의 피(Giant's Blood) 방패 막기 확률과 정신력 여유까지 챙기는 만능 1순위 숙련입니다."
+    },
+    {
+      name: "무기 숙련: 파탄(Weapon Mastery: Ruin)",
+      slotBadge: "무기 세트 II 추천",
+      pillClass: "pill-peach",
+      recommended: true,
+      effects: "타격이 방사 피해를 줌 · 적 처치 시 영광 1 생성 · 함성이 공격 1회 추가로 강화.",
+      reason: "지진 함성(Seismic Cry)의 강화 횟수를 +1 늘려 주고, 신들의 망치(Hammer of the Gods)에 필요한 영광(Glory) 수급 속도를 비약적으로 끌어올립니다."
+    },
+    {
+      name: "무기 숙련: 정밀 조준(Weapon Mastery: Pinpoint)",
+      slotBadge: "무기 세트 III 추천",
+      pillClass: "pill-sage",
+      recommended: true,
+      effects: "재사용 대기시간 회복 속도 20% 증가 · 점화 지속시간 20% 증폭 · 이동 중 스킬 사용 시 이동 속도 페널티 20% 감폭.",
+      reason: "지진 함성(Seismic Cry)·지옥불 함성(Infernal Cry)이 배정된 무기 세트 III에 두면 함성 재사용 대기시간이 20% 단축되어 보스 딜사이클이 매끄러워집니다."
+    },
+    {
+      name: "무기 숙련: 신념(Weapon Mastery: Conviction)",
+      slotBadge: "물리 극딜 대안",
+      pillClass: "pill-rose",
+      recommended: false,
+      effects: "명중의 물리 피해에 행운(Lucky) 적용 · 최후의 일격 시 혈액상실의 20% 생명력 흡수 · 최후 타격 2연속 수행 가능.",
+      reason: "철퇴처럼 최소~최대 물리 피해 편차가 큰 무기에 행운(두 번 굴려 높은 값 적용)이 들어가면 기대 DPS가 크게 상승합니다. 방패/균열 대신 순수 물리 딜을 원할 때 세트 I/II 대안으로 채택합니다."
+    },
+    {
+      name: "무기 숙련: 적의(Weapon Mastery: Malice)",
+      slotBadge: "강화 공격 특화",
+      pillClass: "pill-sky",
+      recommended: false,
+      effects: "강화된 공격 명중이 1번 꿰뚫음(Impale) · 매복 명중 시 피해의 30% 타락한 피 유발 · 어둠 최대치 +5.",
+      reason: "함성으로 강화된 공격을 자주 넣는 물리 세팅에서 꿰뚫기 추가 피해를 노릴 때 선택합니다."
+    },
+    {
+      name: "무기 숙련: 결의(Weapon Mastery: Determination)",
+      slotBadge: "근접 유틸",
+      pillClass: "pill-amber",
+      recommended: false,
+      effects: "처치 시 접근해 있는 적 위협 · 흘려보내기 디버프 지속시간 +1초 · 6초마다 타격이 흡혈귀의 힘으로 증폭.",
+      reason: "근접 위협(Intimidate) 디버프 및 6초 주기 흡혈 버프로 안정적인 근접 유지력을 보강할 때 사용합니다."
+    }
+  ],
+
+  campaignBonuses: [
+    {
+      act: "액트 1 영구 보상",
+      summary: "정신력 +30 · 냉저 +10% · 포인트 +4",
+      items: [
+        { tier: 1, tag: "정신력", text: "프레이쏜 '연무 속의 왕' 처치 → 정신력(Spirit) +30 (재의 전령 해금 필수!)" },
+        { tier: 1, tag: "저항", text: "클리어펠 '썩은 무리의 베이라' 처치 → 냉기 저항 +10% (1막 보스 필수)" },
+        { tier: 2, tag: "생명력", text: "오검 저택 '살아있는 의례 양초 덩어리' 처치 → 최대 생명력 +20" },
+        { tier: 2, tag: "포인트", text: "사냥터 '까마귀종'(+2) · 오검 농지 '우나의 류트'(+2) → 패시브 포인트 +4" }
+      ]
+    },
+    {
+      act: "액트 2 영구 보상",
+      summary: "번저 +10% · 유물 선택 · 포인트 +4",
+      items: [
+        { tier: 1, tag: "저항", text: "데샤르 첨탑 '가루칸의 자매들' 상호작용 → 번개 저항 +10% (2막 보스 필수)" },
+        { tier: 2, tag: "유물", text: "거신의 계곡 성소 유물 배치 → 호신부 재충전 +30% 또는 플라스크 회복량 증가 선택" },
+        { tier: 2, tag: "포인트", text: "케스 '여왕 카발라'(+2) · 데샤르 '마지막 편지'(+2) → 패시브 포인트 +4" }
+      ]
+    },
+    {
+      act: "액트 3 영구 보상",
+      summary: "정신력 +30 · 화저 +10% · 영약 선택",
+      items: [
+        { tier: 1, tag: "정신력", text: "아자크 습지대 '이그나그두크' 처치 → 정신력(Spirit) +30 (주운 판금 동시 유지!)" },
+        { tier: 1, tag: "저항", text: "지콰니의 기계실 '잔류하는 검은턱' → 화염 저항 +10%" },
+        { tier: 2, tag: "영약", text: "독액 지하실 영약 선택 → 근접 철퇴 빌드는 '기절 한계치 25% 증가' 또는 '원소 상태이상 한계치 30% 증가' 추천" },
+        { tier: 2, tag: "포인트", text: "밀림 유적(+2) · 아고라트 피의 희생 심장(+2) → 패시브 포인트 +4" }
+      ]
+    }
+  ],
+
   gear: [
     {
       slot: "양손 철퇴(Two Hand Mace)",
@@ -903,6 +986,10 @@ window.POE2_BUILD_DATA = {
     { cat: "ascendancy", catLabel: "전직 노드", ko: "절제", en: "Restraint", desc: "격노(Rage) 수치를 활용해 명중 생명력 상실의 최대 50%를 4초에 걸쳐 분산." },
     { cat: "ascendancy", catLabel: "전직 노드", ko: "풍요", en: "Abundance", desc: "생명력 흡수가 최대 생명력을 초과해 넘칠 수 있도록 허용." },
     { cat: "ascendancy", catLabel: "전직 노드", ko: "유인과 반격", en: "Bait and Switch", desc: "최근 4초 내 튕겨내지 않았다면 명중을 튕겨내고 격분 충전을 부여." },
+    { cat: "ascendancy", catLabel: "전직 노드", ko: "무기 숙련: 심사숙고", en: "Weapon Mastery: Consideration", desc: "막기 확률 +15%, 정신력 10% 증가, 균열 100% 초과 확률로 1회 추가 파생." },
+    { cat: "ascendancy", catLabel: "전직 노드", ko: "무기 숙련: 파탄", en: "Weapon Mastery: Ruin", desc: "타격 방사 피해, 적 처치 시 영광 1 생성, 함성이 공격 1회 추가로 강화." },
+    { cat: "ascendancy", catLabel: "전직 노드", ko: "무기 숙련: 정밀 조준", en: "Weapon Mastery: Pinpoint", desc: "재사용 대기시간 회복 속도 20% 증가, 점화 지속시간 20% 증폭, 이동 중 스킬 이속 페널티 20% 감폭." },
+    { cat: "ascendancy", catLabel: "전직 노드", ko: "무기 숙련: 신념", en: "Weapon Mastery: Conviction", desc: "명중의 물리 피해에 행운(Lucky) 적용, 최후의 일격 시 혈액상실 20% 생명력 흡수." },
 
     { cat: "skill", catLabel: "스킬 젬", ko: "산산조각", en: "Sunder", desc: "본 빌드의 메인 주력 철퇴 강타 스킬. 전방에 균열 파동을 일으켜 광역 충격파를 발생." },
     { cat: "skill", catLabel: "스킬 젬", ko: "대장간 망치", en: "Forge Hammer", desc: "화염 망치를 지면에 박아 넣은 뒤 함성으로 용암 균열을 폭발시키는 보스 핵심 스킬." },
