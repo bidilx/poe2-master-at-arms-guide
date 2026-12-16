@@ -3,10 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%236675D6'/%3E%3Ctext x='16' y='22' font-size='18' text-anchor='middle' fill='white' font-family='sans-serif'%3E%EA%B3%B5%3C/text%3E%3C/svg%3E" />
   <title>투별 POE2 마스터 앳 암즈(Master at Arms) 단계별 빌드 공략</title>
   <link rel="preconnect" href="https://cdn.jsdelivr.net" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-  <link rel="stylesheet" href="./styles.css?v=13" />
+  <link rel="stylesheet" href="./styles.css?v=14" />
 </head>
 <body>
   <!-- Sticky Header -->
@@ -22,7 +23,7 @@
 
       <nav class="top-nav" aria-label="주요 섹션">
         <a href="#overview" class="nav-link">빌드 개요</a>
-        <a href="#steps" class="nav-link">단계별 공략</a>
+        <a href="#stages" class="nav-link">구간별 공략</a>
         <a href="#passive-tree" class="nav-link">패시브 트리</a>
         <a href="#ascendancy" class="nav-link">전직 노드</a>
         <a href="#gear" class="nav-link">장비 &amp; 옵션</a>
@@ -85,7 +86,7 @@
             <strong class="meta-value">다재다능한 대가<span class="en-term">(Manifold Master)</span></strong>
           </div>
           <div class="meta-box">
-            <span class="meta-label">투별 최신 POB · 채널 (12/15 반영)</span>
+            <span class="meta-label">투별 최신 POB 5개 · 채널 (12/16 확인)</span>
             <div class="meta-links">
               <a href="https://poe.ninja/poe2/pob/2d16b" target="_blank" rel="noopener noreferrer" class="text-link">초기 스타터(2d16b) ↗</a>
               <span class="dot">·</span>
@@ -94,6 +95,8 @@
               <a href="https://poe.ninja/poe2/pob/2daa9" target="_blank" rel="noopener noreferrer" class="text-link">2차(2daa9) ↗</a>
               <span class="dot">·</span>
               <a href="https://poe.ninja/poe2/pob/2dd09" target="_blank" rel="noopener noreferrer" class="text-link">최신(2dd09) ↗</a>
+              <span class="dot">·</span>
+              <a href="https://poe.ninja/poe2/pob/2dd81" target="_blank" rel="noopener noreferrer" class="text-link">너프 대응 포위 세팅(2dd81) ↗</a>
               <span class="dot">·</span>
               <a href="https://www.youtube.com/@Twobyul" target="_blank" rel="noopener noreferrer" class="text-link">유튜브 ↗</a>
             </div>
@@ -141,20 +144,22 @@
       </aside>
     </section>
 
-    <!-- Latest 12/15 Patch & Zero-Budget Notice -->
+    <!-- Latest twobyul updates (2026-12-16 KST check) -->
     <section class="card" style="background: linear-gradient(135deg, #FDF0EA 0%, #FFFFFF 65%, #EEF0FD 100%); border-color: #F6D5C6;">
       <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:10px; margin-bottom:10px;">
         <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
-          <span class="pill pill-peach">2026. 12. 15. 최신 업데이트 반영</span>
-          <span class="pill pill-sage">무자본 · 초보자 육성 기준</span>
+          <span class="pill pill-peach">2026. 12. 16. 확인</span>
+          <span class="pill pill-sage">12/15 너프 대응 반영</span>
         </div>
-        <a href="https://www.youtube.com/watch?v=S_2g2FaZr1k" target="_blank" rel="noopener noreferrer" class="text-link" style="font-size:13px;">투별 12/15 최신 너프 대응 영상 보기 ↗</a>
+        <a href="https://www.youtube.com/@Twobyul/videos" target="_blank" rel="noopener noreferrer" class="text-link" style="font-size:13px;">투별 최신 영상 목록 보기 ↗</a>
       </div>
-      <h2 class="card-title" style="margin-bottom:8px;">무자본 초보자 가이드 원칙 &amp; 대장간 망치(Forge Hammer) 너프 대응</h2>
+      <h2 class="card-title" style="margin-bottom:8px;">12월 13~15일 투별 영상에서 반영한 것</h2>
       <ul class="clean-list" style="margin-top:6px;">
-        <li><strong>무자본·초보자 장비 원칙 (투별 고정 댓글 기준):</strong> 2차 빌드업 고가 장비는 아직 신경 쓰지 않아도 됩니다. 무기는 <strong>물리 피해가 높은 양손 철퇴 아무거나</strong>(또는 가성비 고유 철퇴 <span class="unique-item">흐림노르의 찬가 참나무 대망치<span class="en-term">(Hrimnor's Hymn)</span></span>), 나머지 방어구·장신구는 <strong>생명력 + 원소 저항</strong>만 챙기면 캠페인~초반 아틀라스까지 충분히 진행됩니다.</li>
-        <li><strong>대장간 망치(Forge Hammer) 너프 대체 스킬 (12/15 투별 공개):</strong> 너프가 부담된다면 Lv.22부터 해금되는 <strong>지면 분쇄(Earthshatter)</strong> + <strong>화염 조율(Fire Attunement)</strong> + <strong>원소 병기 II(Elemental Armament II)</strong> <em>(후반 5등급 <strong>중량(Heft)</strong> 추가)</em>를 함성으로 터뜨리는 세팅과, Lv.52+ <strong>선대의 함성(Ancestral Cry)</strong> + <strong>지속시간 연장 II(Prolonged Duration II)</strong> + <strong>노출의 함성(Exposing Cry)</strong> + <strong>효력 있는 노출(Potent Exposure)</strong> 조합으로 대체할 수 있습니다.</li>
-        <li><strong>3번 무기 세트 버그 수정 완료 (12/15 패치):</strong> 그동안 막혀 있던 3번 무기 세트 패시브 버그가 패치되어, 이제 1차 전직 <strong>다재다능한 대가(Manifold Master)</strong>의 무기 세트 III 패시브를 정상 활용할 수 있습니다.</li>
+        <li><strong>대장간 망치(Forge Hammer) → 지면 분쇄(Earthshatter) (12/15):</strong> 1.0.0b 패치에서 대장간 망치의 여진 피해가 의도보다 크게 들어가던 버그가 고쳐졌습니다. 투별은 지면 분쇄를 흙기둥으로 깔고 <strong>선대의 함성(Ancestral Cry)</strong>으로 폭발시키는 세팅을 공개했고, POB <strong>2dd09</strong>가 이 세팅입니다. 지면 분쇄는 162% 피해지만 함성 폭발 시 615%가 되고 쿨타임이 거의 없어, 기둥을 겹쳐 샷건처럼 쓸 수 있습니다.</li>
+        <li><strong>POB 5개 정리 (12/12~15):</strong> 2d16b(Lv.70, 아틀라스 입문) → 2d5c5(Lv.85, 고유 장비 전환) → 2daa9(Lv.91, 검은 근위대의 칼날·충격파 토템) → 2dd09(Lv.92, 지면 분쇄 세팅). 설명란에만 있던 <strong>2dd81</strong>은 포위(목 죄이는 명령) 세팅입니다.</li>
+        <li><strong>무자본 장비 원칙:</strong> 2차 빌드업 고가 장비는 아직 필요 없다고 투별이 말합니다. 무기는 물리 피해가 높은 양손 철퇴 아무거나(또는 저렴한 고유), 나머지는 생명력과 원소 저항만 챙기면 캠페인~초반 아틀라스까지 충분합니다.</li>
+        <li><strong>무기 세트 III 버그 수정 (12/15 핫픽스 2):</strong> 무기 세트 III에 배정한 패시브가 작동하지 않던 문제가 고쳐졌습니다. 이제 <strong>다재다능한 대가(Manifold Master)</strong>의 세트 III 패시브를 정상 사용할 수 있습니다.</li>
+        <li><strong>초반 스타터 변경 (12/12):</strong> 투별은 검 스타터가 딜이 부족해 액트 도중 철퇴로 바꿨다고 밝혔습니다. 이 공략의 액트 1~3 구간은 그 철퇴 전환 이후 흐름입니다.</li>
       </ul>
     </section>
 
@@ -179,14 +184,14 @@
       </div>
     </section>
 
-    <!-- Step-by-Step Guide Section -->
-    <section id="steps" class="section-block">
+    <!-- Stage-focused guide -->
+    <section id="stages" class="section-block">
       <div class="section-header">
         <div>
-          <span class="section-eyebrow">STEP-BY-STEP PROGRESSION</span>
-          <h2 class="section-title">단계별 육성 및 빌드업 로드맵</h2>
+          <span class="section-eyebrow">STAGE-BY-STAGE GUIDE</span>
+          <h2 class="section-title">구간별 공략</h2>
           <p class="section-sub">
-            액트 1(Lv.1)부터 피너클 엔드게임(Lv.79+)까지 모든 레벨 구간을 6단계로 빠짐없이 정리했습니다. 모든 스킬·보조 젬 해금 레벨과 장착 호환은 PoE2DB 1.0 데이터로 검증되었으며, 체크리스트는 자동 저장됩니다.
+            액트 1부터 최신 POB까지 8개 구간입니다. 구간을 고르면 그 구간의 스킬 젬·패시브·장비·전투 순서를 한 화면에 모아 보여 줍니다. 진행 상황은 브라우저에 저장됩니다.
           </p>
         </div>
         <button type="button" class="btn-ghost" id="resetChecklistBtn">체크리스트 초기화</button>
@@ -194,8 +199,8 @@
 
       <div class="trade-bar">
         <div class="trade-bar-left">
-          <strong>🛒 공식 거래소(Trade) 원클릭 링크 설정</strong>
-          <span>선택한 리그 기준으로 모든 단계별·부위별 구매 링크가 자동 생성됩니다.</span>
+          <strong>공식 거래소(Trade) 검색 리그</strong>
+          <span>선택한 리그 기준으로 장비 검색 링크가 만들어집니다.</span>
         </div>
         <label style="display:flex; align-items:center; gap:8px; font-size:12.5px; font-weight:700; color:var(--text-secondary);">
           <span>리그:</span>
@@ -207,11 +212,9 @@
         </label>
       </div>
 
-      <!-- Stepper Tabs -->
-      <div class="stepper-tabs" id="stepperTabs" role="tablist" aria-label="육성 단계 선택"></div>
-
-      <!-- Active Step Content -->
-      <div id="stepContent" class="step-content-wrap"></div>
+      <nav class="stage-rail" id="stageRail" role="tablist" aria-label="구간 선택"></nav>
+      <p class="stage-rail-hint">구간 칩을 좌우로 넘겨 고르세요.</p>
+      <div id="stagePanel" class="stage-panel-wrap"></div>
     </section>
 
     <!-- Passive Skill Tree Order Section -->
@@ -381,7 +384,8 @@
   <!-- Toast notification -->
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="./data.js?v=13"></script>
-  <script src="./app.js?v=13"></script>
+  <script src="./data.js?v=14"></script>
+  <script src="./stages-data.js?v=1"></script>
+  <script src="./app.js?v=14"></script>
 </body>
 </html>
