@@ -231,9 +231,9 @@ window.POE2_BUILD_DATA = {
         },
         {
           title: "구덩이 투사(Pit Fighter)",
-          badge: "출혈/흡수",
+          badge: "혈액상실/흡수",
           recommended: false,
-          desc: "스킬 부여: 투기장의 피(Blood of the Arena). 물리 타격 시 출혈(Blood Loss)을 유발하고 출혈량 기반 생명력을 흡수합니다. 출혈 특화 변형 빌드에 활용됩니다."
+          desc: "스킬 부여: 투기장의 피(Blood of the Arena). 물리 타격 시 혈액상실을 유발하고 그 양에 기반해 생명력을 흡수합니다. 혈액상실 특화 변형 빌드에 활용됩니다."
         }
       ]
     },
@@ -275,7 +275,7 @@ window.POE2_BUILD_DATA = {
           title: "바알 유물(Vaal Artefacts)",
           badge: "거인의 피 편의",
           recommended: false,
-          desc: "무예 무기 능력치 요구 조건 30% 감소, 화염 피해 기반 생명력 흡수, 출혈 악화 확률 10%. 거인의 피(Giant's Blood) 힘 요구치를 획기적으로 낮출 때 유용합니다."
+          desc: "무예 무기 능력치 요구 조건 30% 감소, 화염 피해 기반 생명력 흡수, 출혈 가중 확률 10%. 거인의 피(Giant's Blood) 힘 요구치를 획기적으로 낮출 때 유용합니다."
         },
         {
           title: "마라케스의 유물(Maraketh Artefacts)",
@@ -287,7 +287,7 @@ window.POE2_BUILD_DATA = {
     },
     {
       id: "defense",
-      label: "방어 양식(Defensive Style)",
+      label: "방어 방식(Defensive Styles)",
       options: [
         {
           title: "절제(Restraint)",
@@ -349,7 +349,7 @@ window.POE2_BUILD_DATA = {
       slotBadge: "강화 공격 특화",
       pillClass: "pill-sky",
       recommended: false,
-      effects: "강화된 공격 명중이 1번 꿰뚫음(Impale) · 매복 명중 시 피해의 30% 타락한 피 유발 · 어둠 최대치 +5.",
+      effects: "강화된 공격 명중이 1번 꿰뚫기(Impale) · 매복 명중 시 피해의 30% 타락한 피 유발 · 어둠 최대치 +5.",
       reason: "함성으로 강화된 공격을 자주 넣는 물리 세팅에서 꿰뚫기 추가 피해를 노릴 때 선택합니다."
     },
     {
@@ -503,7 +503,7 @@ window.POE2_BUILD_DATA = {
     { cat: "ascendancy", catLabel: "전직 노드", ko: "성장기", en: "Formative Years", desc: "전투 배경 스타일(검은 근위대 훈련 / 빈민가의 교활함 / 구덩이 투사) 중 하나를 선택." },
     { cat: "ascendancy", catLabel: "전직 노드", ko: "검은 근위대의 칼날", en: "Blades of the Blackguard", desc: "검은 근위대 훈련(Blackguard Training) 부여 스킬. 강타 범위 내 묻힌 칼날을 최대 5개 발동." },
     { cat: "ascendancy", catLabel: "전직 노드", ko: "사구의 모래", en: "Sand of the Dunes", desc: "빈민가의 교활함(Slumborn Cunning) 부여 스킬. 강력 기절 시 확장되는 모래 원반 발동." },
-    { cat: "ascendancy", catLabel: "전직 노드", ko: "투기장의 피", en: "Blood of the Arena", desc: "구덩이 투사(Pit Fighter) 부여 스킬. 출혈(Blood Loss) 기반 생명력 흡수." },
+    { cat: "ascendancy", catLabel: "전직 노드", ko: "투기장의 피", en: "Blood of the Arena", desc: "구덩이 투사(Pit Fighter) 부여 스킬. 혈액상실 기반 생명력 흡수." },
     { cat: "ascendancy", catLabel: "전직 노드", ko: "전쟁의 교훈", en: "Lessons in War", desc: "원소 무기 투척 스킬(녹아내린 신의 용광로 등) 3종 중 하나를 선택해 습득." },
     { cat: "ascendancy", catLabel: "전직 노드", ko: "녹아내린 신의 용광로", en: "Forge of the Molten One", desc: "전쟁의 교훈 화염 선택지. 화염 무기를 던져 지면에 박고 추가 화염 연계를 유발." },
     { cat: "ascendancy", catLabel: "전직 노드", ko: "전투의 전통", en: "Traditions of Combat", desc: "카루이/바알/마라케스 유물 중 하나를 선택해 생명력·물리 피해·요구치 감소 등 획득." },
@@ -521,7 +521,7 @@ window.POE2_BUILD_DATA = {
     { cat: "skill", catLabel: "스킬 젬", ko: "선대의 함성", en: "Ancestral Cry", desc: "Lv.52+(13레벨 젬). 12/15 투별 대체 세팅에서 노출의 함성·지속시간 연장 II와 연계하는 화염 강화 함성." },
     { cat: "skill", catLabel: "스킬 젬", ko: "신들의 망치", en: "Hammer of the Gods", desc: "강력 기절(Heavy Stun)로 영광(Glory)을 쌓아 하늘에서 거대한 망치를 낙하시키는 극딜기." },
     { cat: "skill", catLabel: "스킬 젬", ko: "몰려오는 강타", en: "Rolling Slam", desc: "액트 1~2 초반 주력 스킬. 전진하며 2연속 강타로 적의 기절 게이지를 빠르게 누적." },
-    { cat: "skill", catLabel: "스킬 젬", ko: "뼈 박살", en: "Boneshatter", desc: "기절 준비(Primed for Stun) 상태의 적을 타격해 강력한 광역 충격파를 발생." },
+    { cat: "skill", catLabel: "스킬 젬", ko: "뼈 박살", en: "Boneshatter", desc: "기절 준비 완료(Primed for Stun) 상태의 적을 타격해 강력한 광역 충격파를 발생." },
     { cat: "skill", catLabel: "스킬 젬", ko: "방어구 파괴자", en: "Armour Breaker", desc: "적의 방어구를 빠르게 완전히 파괴해 산산조각(Sunder) 및 주운 판금 시너지를 발동." },
     { cat: "skill", catLabel: "스킬 젬", ko: "지진 함성", en: "Seismic Cry", desc: "주변 적을 도발하고 다음 강타 공격을 강화해 추가 여진(Aftershock)을 발생시키는 핵심 함성." },
     { cat: "skill", catLabel: "스킬 젬", ko: "지옥불 함성", en: "Infernal Cry", desc: "다음 공격에 화염 피해를 부여하고 함성 범위 내 적 처치 시 화염 폭발을 유발." },

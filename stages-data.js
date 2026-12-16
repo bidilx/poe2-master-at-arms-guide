@@ -18,9 +18,21 @@ window.POE2_STAGES = [
         "title": "몰려오는 강타(Rolling Slam)",
         "role": "맵핑 · 기절 유발",
         "gems": [
-          "Rolling Slam",
-          "Brutality I",
-          "Fist of War I"
+          {
+            "ko": "몰려오는 강타",
+            "en": "Rolling Slam",
+            "verified": true
+          },
+          {
+            "ko": "포악함 I 보조",
+            "en": "Brutality I",
+            "verified": true
+          },
+          {
+            "ko": "전쟁의 주먹 I 보조",
+            "en": "Fist of War I",
+            "verified": true
+          }
         ],
         "note": "강타(Slam) 스킬이라 충돌 충격파는 붙지 않습니다. 1타로 기절 준비를 만듭니다."
       },
@@ -28,9 +40,21 @@ window.POE2_STAGES = [
         "title": "뼈 박살(Boneshatter)",
         "role": "기절 마무리 폭발",
         "gems": [
-          "Boneshatter",
-          "Impact Shockwave",
-          "Execute I"
+          {
+            "ko": "뼈 박살",
+            "en": "Boneshatter",
+            "verified": true
+          },
+          {
+            "ko": "충돌 충격파 보조",
+            "en": "Impact Shockwave",
+            "verified": true
+          },
+          {
+            "ko": "처형 I 보조",
+            "en": "Execute I",
+            "verified": true
+          }
         ],
         "note": "근접 타격이라 충돌 충격파가 정상 장착됩니다. 기절 표시가 뜨면 바로 누릅니다."
       },
@@ -38,9 +62,21 @@ window.POE2_STAGES = [
         "title": "철퇴 타격(Mace Strike)",
         "role": "보스 격노 수급",
         "gems": [
-          "Mace Strike",
-          "Rapid Attacks I",
-          "Rage I"
+          {
+            "ko": "철퇴 타격",
+            "en": "Mace Strike",
+            "verified": true
+          },
+          {
+            "ko": "빠른 공격 I 보조",
+            "en": "Rapid Attacks I",
+            "verified": true
+          },
+          {
+            "ko": "격노 I 보조",
+            "en": "Rage I",
+            "verified": true
+          }
         ],
         "note": "철퇴를 끼면 마나 소모 없이 주는 기본 스킬입니다. 격노를 쌓아 두고 시작합니다."
       },
@@ -48,17 +84,37 @@ window.POE2_STAGES = [
         "title": "방어구 파괴자(Armour Breaker)",
         "role": "Lv.6+ 방어구 파괴",
         "gems": [
-          "Armour Breaker",
-          "Armour Demolisher I",
-          "Armour Explosion"
+          {
+            "ko": "방어구 파괴자",
+            "en": "Armour Breaker",
+            "verified": true
+          },
+          {
+            "ko": "방어구 철거자 I 보조",
+            "en": "Armour Demolisher I",
+            "verified": true
+          },
+          {
+            "ko": "방어구 폭발 보조",
+            "en": "Armour Explosion",
+            "verified": true
+          }
         ]
       },
       {
         "title": "지옥불 함성(Infernal Cry)",
         "role": "Lv.6+ 화염 강화",
         "gems": [
-          "Infernal Cry",
-          "Prolonged Duration I"
+          {
+            "ko": "지옥불 함성",
+            "en": "Infernal Cry",
+            "verified": true
+          },
+          {
+            "ko": "지속시간 연장 I 보조",
+            "en": "Prolonged Duration I",
+            "verified": true
+          }
         ]
       },
       {
@@ -66,8 +122,16 @@ window.POE2_STAGES = [
         "role": "Lv.10+ · 정신력 30",
         "separate": true,
         "gems": [
-          "Herald of Ash",
-          "Scavenged Plating"
+          {
+            "ko": "재의 전령",
+            "en": "Herald of Ash",
+            "verified": true
+          },
+          {
+            "ko": "주운 판금",
+            "en": "Scavenged Plating",
+            "verified": true
+          }
         ],
         "note": "기본은 재의 전령, 보스가 아프면 주운 판금으로 바꿉니다."
       }
@@ -127,36 +191,84 @@ window.POE2_STAGES = [
         "title": "몰려오는 강타(Rolling Slam)",
         "role": "맵핑 주력 · 무기 세트 I",
         "gems": [
-          "Rolling Slam",
-          "Brutality II",
-          "Fist of War I"
+          {
+            "ko": "몰려오는 강타",
+            "en": "Rolling Slam",
+            "verified": true
+          },
+          {
+            "ko": "포악함 II 보조",
+            "en": "Brutality II",
+            "verified": true
+          },
+          {
+            "ko": "전쟁의 주먹 I 보조",
+            "en": "Fist of War I",
+            "verified": true
+          }
         ]
       },
       {
         "title": "뼈 박살(Boneshatter)",
         "role": "기절 마무리 · 무기 세트 I",
         "gems": [
-          "Boneshatter",
-          "Impact Shockwave",
-          "Execute I"
+          {
+            "ko": "뼈 박살",
+            "en": "Boneshatter",
+            "verified": true
+          },
+          {
+            "ko": "충돌 충격파 보조",
+            "en": "Impact Shockwave",
+            "verified": true
+          },
+          {
+            "ko": "처형 I 보조",
+            "en": "Execute I",
+            "verified": true
+          }
         ]
       },
       {
         "title": "도약 강타(Leap Slam)",
         "role": "Lv.22+ 이동기",
         "gems": [
-          "Leap Slam",
-          "Stun I",
-          "Magnified Area I"
+          {
+            "ko": "도약 강타",
+            "en": "Leap Slam",
+            "verified": true
+          },
+          {
+            "ko": "기절 I 보조",
+            "en": "Stun I",
+            "verified": true
+          },
+          {
+            "ko": "범위 확대 I 보조",
+            "en": "Magnified Area I",
+            "verified": true
+          }
         ]
       },
       {
         "title": "지옥불 함성 · 격노하는 함성",
         "role": "함성 · 무기 세트 III",
         "gems": [
-          "Infernal Cry",
-          "Raging Cry",
-          "Prolonged Duration I"
+          {
+            "ko": "지옥불 함성",
+            "en": "Infernal Cry",
+            "verified": true
+          },
+          {
+            "ko": "격노하는 함성 보조",
+            "en": "Raging Cry",
+            "verified": true
+          },
+          {
+            "ko": "지속시간 연장 I 보조",
+            "en": "Prolonged Duration I",
+            "verified": true
+          }
         ]
       },
       {
@@ -164,10 +276,26 @@ window.POE2_STAGES = [
         "role": "Lv.26+ · 각 30",
         "separate": true,
         "gems": [
-          "Herald of Ash",
-          "Scavenged Plating",
-          "Time of Need",
-          "Overwhelming Presence"
+          {
+            "ko": "재의 전령",
+            "en": "Herald of Ash",
+            "verified": true
+          },
+          {
+            "ko": "주운 판금",
+            "en": "Scavenged Plating",
+            "verified": true
+          },
+          {
+            "ko": "긴요한 시기",
+            "en": "Time of Need",
+            "verified": true
+          },
+          {
+            "ko": "압도적인 존재감",
+            "en": "Overwhelming Presence",
+            "verified": true
+          }
         ]
       }
     ],
@@ -230,10 +358,26 @@ window.POE2_STAGES = [
         "title": "산산조각(Sunder)",
         "role": "Lv.31+ 주력 맵핑",
         "gems": [
-          "Sunder",
-          "Fist of War I",
-          "Upheaval",
-          "Aftershock I"
+          {
+            "ko": "산산조각",
+            "en": "Sunder",
+            "verified": true
+          },
+          {
+            "ko": "전쟁의 주먹 I 보조",
+            "en": "Fist of War I",
+            "verified": true
+          },
+          {
+            "ko": "격변 보조",
+            "en": "Upheaval",
+            "verified": true
+          },
+          {
+            "ko": "여진 I 보조",
+            "en": "Aftershock I",
+            "verified": true
+          }
         ],
         "note": "전방으로 퍼지는 균열 파동입니다. 몹 코앞이 아니라 조금 떨어져 씁니다."
       },
@@ -241,35 +385,79 @@ window.POE2_STAGES = [
         "title": "대장간 망치(Forge Hammer)",
         "role": "Lv.31+ 보스 투척",
         "gems": [
-          "Forge Hammer",
-          "Fire Attunement",
-          "Concentrated Area",
-          "Close Combat I"
+          {
+            "ko": "대장간 망치",
+            "en": "Forge Hammer",
+            "verified": true
+          },
+          {
+            "ko": "화염 조율 보조",
+            "en": "Fire Attunement",
+            "verified": true
+          },
+          {
+            "ko": "범위 집중 보조",
+            "en": "Concentrated Area",
+            "verified": true
+          },
+          {
+            "ko": "근접 전투 I 보조",
+            "en": "Close Combat I",
+            "verified": true
+          }
         ]
       },
       {
         "title": "방어구 파괴자(Armour Breaker)",
         "role": "방어구 파괴 · 무기 세트 III",
         "gems": [
-          "Armour Breaker",
-          "Armour Demolisher I",
-          "Armour Explosion"
+          {
+            "ko": "방어구 파괴자",
+            "en": "Armour Breaker",
+            "verified": true
+          },
+          {
+            "ko": "방어구 철거자 I 보조",
+            "en": "Armour Demolisher I",
+            "verified": true
+          },
+          {
+            "ko": "방어구 폭발 보조",
+            "en": "Armour Explosion",
+            "verified": true
+          }
         ]
       },
       {
         "title": "지옥불 함성(Infernal Cry)",
         "role": "함성",
         "gems": [
-          "Infernal Cry",
-          "Cooldown Recovery I"
+          {
+            "ko": "지옥불 함성",
+            "en": "Infernal Cry",
+            "verified": true
+          },
+          {
+            "ko": "재사용 대기시간 회복 I 보조",
+            "en": "Cooldown Recovery I",
+            "verified": true
+          }
         ]
       },
       {
         "title": "도약 강타(Leap Slam)",
         "role": "이동기",
         "gems": [
-          "Leap Slam",
-          "Stun I"
+          {
+            "ko": "도약 강타",
+            "en": "Leap Slam",
+            "verified": true
+          },
+          {
+            "ko": "기절 I 보조",
+            "en": "Stun I",
+            "verified": true
+          }
         ]
       },
       {
@@ -277,8 +465,16 @@ window.POE2_STAGES = [
         "role": "각 30 · 별도 슬롯",
         "separate": true,
         "gems": [
-          "Herald of Ash",
-          "Scavenged Plating"
+          {
+            "ko": "재의 전령",
+            "en": "Herald of Ash",
+            "verified": true
+          },
+          {
+            "ko": "주운 판금",
+            "en": "Scavenged Plating",
+            "verified": true
+          }
         ]
       }
     ],
@@ -336,48 +532,120 @@ window.POE2_STAGES = [
         "title": "산산조각(Sunder)",
         "role": "주력 맵핑 · 무기 세트 I",
         "gems": [
-          "Sunder",
-          "Fist of War I",
-          "Aftershock I",
-          "Upheaval",
-          "Heavy Swing"
+          {
+            "ko": "산산조각",
+            "en": "Sunder",
+            "verified": true
+          },
+          {
+            "ko": "전쟁의 주먹 I 보조",
+            "en": "Fist of War I",
+            "verified": true
+          },
+          {
+            "ko": "여진 I 보조",
+            "en": "Aftershock I",
+            "verified": true
+          },
+          {
+            "ko": "격변 보조",
+            "en": "Upheaval",
+            "verified": true
+          },
+          {
+            "ko": "묵직한 휘두르기 보조",
+            "en": "Heavy Swing",
+            "verified": true
+          }
         ]
       },
       {
         "title": "지진 함성(Seismic Cry)",
         "role": "Lv.41+ 함성",
         "gems": [
-          "Seismic Cry",
-          "Cooldown Recovery I",
-          "Enraged Warcry I"
+          {
+            "ko": "지진 함성",
+            "en": "Seismic Cry",
+            "verified": true
+          },
+          {
+            "ko": "재사용 대기시간 회복 I 보조",
+            "en": "Cooldown Recovery I",
+            "verified": true
+          },
+          {
+            "ko": "격앙된 함성 I 보조",
+            "en": "Enraged Warcry I",
+            "verified": true
+          }
         ]
       },
       {
         "title": "신들의 망치(Hammer of the Gods)",
         "role": "Lv.52+ · 무기 세트 II",
         "gems": [
-          "Hammer of the Gods",
-          "Fist of War II",
-          "Aftershock II",
-          "Concentrated Area"
+          {
+            "ko": "신들의 망치",
+            "en": "Hammer of the Gods",
+            "verified": true
+          },
+          {
+            "ko": "전쟁의 주먹 II 보조",
+            "en": "Fist of War II",
+            "verified": true
+          },
+          {
+            "ko": "여진 II 보조",
+            "en": "Aftershock II",
+            "verified": true
+          },
+          {
+            "ko": "범위 집중 보조",
+            "en": "Concentrated Area",
+            "verified": true
+          }
         ]
       },
       {
         "title": "대장간 망치(Forge Hammer)",
         "role": "보스 투척",
         "gems": [
-          "Forge Hammer",
-          "Fire Attunement",
-          "Elemental Armament II"
+          {
+            "ko": "대장간 망치",
+            "en": "Forge Hammer",
+            "verified": true
+          },
+          {
+            "ko": "화염 조율 보조",
+            "en": "Fire Attunement",
+            "verified": true
+          },
+          {
+            "ko": "원소 병기 II 보조",
+            "en": "Elemental Armament II",
+            "verified": true
+          }
         ]
       },
       {
         "title": "방어구 파괴자(Armour Breaker)",
         "role": "방어구 파괴 · 무기 세트 III",
         "gems": [
-          "Armour Breaker",
-          "Armour Demolisher I",
-          "Armour Explosion"
+          {
+            "ko": "방어구 파괴자",
+            "en": "Armour Breaker",
+            "verified": true
+          },
+          {
+            "ko": "방어구 철거자 I 보조",
+            "en": "Armour Demolisher I",
+            "verified": true
+          },
+          {
+            "ko": "방어구 폭발 보조",
+            "en": "Armour Explosion",
+            "verified": true
+          }
         ]
       },
       {
@@ -385,9 +653,21 @@ window.POE2_STAGES = [
         "role": "각 30 · 압도적인 존재감은 정신력 90부터",
         "separate": true,
         "gems": [
-          "Herald of Ash",
-          "Scavenged Plating",
-          "Overwhelming Presence"
+          {
+            "ko": "재의 전령",
+            "en": "Herald of Ash",
+            "verified": true
+          },
+          {
+            "ko": "주운 판금",
+            "en": "Scavenged Plating",
+            "verified": true
+          },
+          {
+            "ko": "압도적인 존재감",
+            "en": "Overwhelming Presence",
+            "verified": true
+          }
         ]
       }
     ],
@@ -1004,12 +1284,12 @@ window.POE2_STAGES = [
         "group": "무기 세트 I·II",
         "links": [
           {
-            "title": "패리(Parry)",
+            "title": "흘려보내기(Parry)",
             "level": 1,
             "enabled": true,
             "gems": [
               {
-                "ko": "패리",
+                "ko": "흘려보내기",
                 "en": "Parry",
                 "verified": true,
                 "level": 1,
@@ -1271,12 +1551,12 @@ window.POE2_STAGES = [
         "group": "무기 세트 I",
         "links": [
           {
-            "title": "패리(Parry)",
+            "title": "흘려보내기(Parry)",
             "level": 1,
             "enabled": true,
             "gems": [
               {
-                "ko": "패리",
+                "ko": "흘려보내기",
                 "en": "Parry",
                 "verified": true,
                 "level": 1,

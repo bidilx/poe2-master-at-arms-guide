@@ -52,7 +52,7 @@ const GEM_KO = {
   "Wildwood's Gifts": "야생림의 선물",
   "Engage": "교전",
   "Sword Slash": "검 베기",
-  "Parry": "패리",
+  "Parry": "흘려보내기",
   "Scavenged Plating": "주운 판금",
   "Time of Need": "긴요한 시기",
   // support gems
@@ -492,8 +492,24 @@ const SET_LABEL = {
   "3": "무기 세트 III",
 };
 
+function enrichNarrative(stage) {
+  // Narrative stages store gems as plain English names; turn them into the
+  // same {ko, en, verified} shape the POB stages use.
+  if (stage.links) {
+    stage.links = stage.links.map((link) => ({
+      ...link,
+      gems: link.gems.map((g) => {
+        const en = typeof g === "string" ? g : g.en;
+        const ko = gemKo(en);
+        return { ko: ko || en + " — 공식 한글명 미확인", en, verified: Boolean(ko) };
+      }),
+    }));
+  }
+  return stage;
+}
+
 function enrich(stage) {
-  if (!stage.pob) return stage;
+  if (!stage.pob) return enrichNarrative(stage);
   const p = loadPob(stage.pob);
   stage.pobLevel = p.level;
 
@@ -554,6 +570,10 @@ const data = STAGES.map(enrich);
 
 /* Fail loudly if a POB stage produced no gems or no passives. */
 for (const s of data) {
+  for (const link of s.links || []) {
+    const missing = link.gems.filter((g) => !g.verified).map((g) => g.en);
+    if (missing.length) console.warn(`  ! ${s.id} ${link.title}: unverified gems: ${missing.join(", ")}`);
+  }
   if (!s.pob) continue;
   if (!s.pobLinks.length) throw new Error(`${s.id}: no gem sets parsed from ${s.pob}`);
   if (!s.pobPassives.notable.length) throw new Error(`${s.id}: no notables parsed from ${s.pob}`);
