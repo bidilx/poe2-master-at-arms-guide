@@ -3,8 +3,7 @@
   const STORAGE_KEY = "poe2_twobyul_maa_checklist_v1";
   const LEAGUE_STORAGE_KEY = "poe2_twobyul_maa_league_v1";
 
-  let activeStepIndex = 0;
-  let activePassiveIndex = 0;
+    let activePassiveIndex = 0;
   let activeBranchId = data.ascendancyBranches[0].id;
   let activeGearFilter = "all";
   let activeGlossaryCat = "all";
@@ -51,6 +50,12 @@
       sort: { price: "asc" }
     };
     return `https://www.pathofexile.com/trade2/search/poe2/${encodeURIComponent(selectedLeague)}?q=${encodeURIComponent(JSON.stringify(payload))}`;
+  }
+
+  function escapeHtml(value) {
+    return String(value == null ? "" : value)
+      .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
   }
 
   function loadChecklist() {
@@ -113,204 +118,300 @@
       .join("");
   }
 
-  // 2. Progress Calculation
+  // ------------------------------------------------------------------------
+  // 2. Stages (per-stage guide)
+  // ------------------------------------------------------------------------
+  const STAGES = window.POE2_STAGES || [];
+  const STAGE_KEY = "poe2_twobyul_maa_stage_v2";
+  const STAGE_FILTER_KEY = "poe2_twobyul_maa_stage_filter_v1";
+  function loadStageIndex() {
+    try {
+      const n = Number(localStorage.getItem(STAGE_KEY));
+      return Number.isInteger(n) && n >= 0 && n < STAGES.length ? n : 0;
+    } catch {
+      return 0;
+    }
+  }
+  let activeStageIndex = loadStageIndex();
+  let stageFilter = "all";
+  try {
+    stageFilter = localStorage.getItem(STAGE_FILTER_KEY) || "all";
+  } catch {
+    stageFilter = "all";
+  }
+
+  function stageChecks(stage) {
+    return stage.checks || [];
+  }
+  function stageProgress(stage) {
+    const list = stageChecks(stage);
+    let done = 0;
+    list.forEach((_, i) => {
+      if (checkedMap[`${stage.id}-${i}`]) done += 1;
+    });
+    return { done, total: list.length };
+  }
+
   function updateProgress() {
     let total = 0;
     let done = 0;
-    data.steps.forEach((step) => {
-      step.checklist.forEach((_, idx) => {
-        total += 1;
-        if (checkedMap[`${step.id}-${idx}`]) done += 1;
-      });
+    STAGES.forEach((stage) => {
+      const p = stageProgress(stage);
+      total += p.total;
+      done += p.done;
     });
-
     const pct = total === 0 ? 0 : Math.round((done / total) * 100);
     const fill = document.getElementById("headerProgressFill");
     const label = document.getElementById("headerProgressPct");
     if (fill) fill.style.width = `${pct}%`;
     if (label) label.textContent = `${pct}%`;
+    const rail = document.getElementById("stageRail");
+    if (rail && rail.children.length) {
+      STAGES.forEach((stage, i) => {
+        const el = rail.querySelector(`[data-stage-index="${i}"] .stage-chip-count`);
+        if (el) {
+          const p = stageProgress(stage);
+          el.textContent = p.total ? `${p.done}/${p.total}` : "";
+          el.classList.toggle("done", p.total > 0 && p.done === p.total);
+        }
+      });
+    }
   }
 
-  // 3. Render Stepper Tabs
-  function renderStepperTabs() {
-    const container = document.getElementById("stepperTabs");
-    container.innerHTML = data.steps
-      .map((step, index) => {
-        const total = step.checklist.length;
-        const completed = step.checklist.filter((_, i) => checkedMap[`${step.id}-${i}`]).length;
-        const isComplete = completed === total && total > 0;
-
-        return `
-          <button
-            type="button"
-            class="step-tab ${index === activeStepIndex ? "active" : ""}"
-            role="tab"
-            aria-selected="${index === activeStepIndex}"
-            data-step-index="${index}"
-          >
-            <div class="step-tab-top">
-              <span class="step-num">${step.shortLabel}</span>
-              <span class="step-lv">${step.levelRange.split("·")[0].trim()}</span>
-            </div>
-            <div class="step-tab-title">${formatTerms(step.title)}</div>
-            <div class="step-tab-progress ${isComplete ? "complete" : ""}">
-              ${isComplete ? "✓ 단계 완료" : `체크 ${completed}/${total}`}
-            </div>
-          </button>
-        `;
-      })
-      .join("");
-
-    container.querySelectorAll(".step-tab").forEach((btn) => {
+  function renderStageRail() {
+    const rail = document.getElementById("stageRail");
+    rail.innerHTML = STAGES.map((stage, i) => {
+      return `
+        <button type="button" class="stage-chip ${i === activeStageIndex ? "active" : ""}"
+          role="tab" aria-selected="${i === activeStageIndex}" data-stage-index="${i}">
+          <span class="stage-chip-top"><span class="stage-chip-name">${escapeHtml(stage.tab)}</span>
+          <span class="stage-chip-count"></span></span>
+          <span class="stage-chip-level">${escapeHtml(stage.level)}</span>
+        </button>`;
+    }).join("");
+    rail.querySelectorAll(".stage-chip").forEach((btn) => {
       btn.addEventListener("click", () => {
-        activeStepIndex = Number(btn.dataset.stepIndex);
-        renderStepperTabs();
-        renderStepContent();
+        activeStageIndex = Number(btn.dataset.stageIndex);
+        try { localStorage.setItem(STAGE_KEY, String(activeStageIndex)); } catch {}
+        renderStageRail();
+        renderStagePanel();
+        updateProgress();
+        const panel = document.getElementById("stageRail");
+        if (panel && panel.scrollIntoView) panel.scrollIntoView({ behavior: "smooth", block: "start" });
       });
     });
+    updateProgress();
   }
 
-  // 4. Render Active Step Detail
-  function renderStepContent() {
-    const step = data.steps[activeStepIndex];
-    const container = document.getElementById("stepContent");
+  function chip(ko, en) {
+    if (!ko) return `<span class="st-chip">${escapeHtml(en)}<span class="st-chip-tag">한글명 미확인</span></span>`;
+    return `<span class="st-chip">${escapeHtml(ko)}<span class="st-chip-en">${escapeHtml(en)}</span></span>`;
+  }
 
-    const gemSetupsHtml = step.gemSetups
-      .map(
-        (setup) => `
-        <div class="gem-setup">
-          <div class="gem-setup-head">
-            <span class="gem-role">${setup.role}</span>
+  function renderLink(link) {
+    const gems = link.gems || [];
+    const gemHtml = gems.map((g, i) => {
+      const sep = i === 0 ? "" : `<span class="gem-plus">${link.separate ? "·" : "+"}</span>`;
+      return `${sep}${chip(g.ko, g.en)}`;
+    }).join("");
+    return `
+      <div class="st-link">
+        <div class="st-link-head">
+          <strong class="st-link-title">${escapeHtml(link.title || (gems[0] && gems[0].ko) || "")}</strong>
+          ${link.role ? `<span class="st-link-role">${escapeHtml(link.role)}</span>` : ""}
+          ${link.level ? `<span class="st-level-pill">젬 Lv.${link.level}</span>` : ""}
+        </div>
+        <div class="st-chips">${gemHtml}</div>
+        ${link.note ? `<p class="st-note">${escapeHtml(link.note)}</p>` : ""}
+      </div>`;
+  }
+
+  function renderPobLinks(stage) {
+    return stage.pobLinks.map((group) => `
+      <div class="st-group">
+        <h4 class="st-group-title">${escapeHtml(group.group)}</h4>
+        <div class="st-link-list">${group.links.map(renderLink).join("")}</div>
+      </div>`).join("");
+  }
+
+  function renderGemSection(stage) {
+    const narrative = stage.links && stage.links.length
+      ? `<div class="st-link-list">${stage.links.map(renderLink).join("")}</div>` : "";
+    const pob = stage.pobLinks && stage.pobLinks.length ? renderPobLinks(stage) : "";
+    return `
+      <div class="st-section" data-section="gems">
+        <h3 class="st-section-title"><span>스킬 젬 · 보조 젬</span>
+          ${stage.pob ? `<a class="text-link" href="https://poe.ninja/poe2/pob/${stage.pob}" target="_blank" rel="noopener noreferrer">POB ${stage.pob} 열기 ↗</a>` : ""}</h3>
+        ${narrative}
+        ${pob}
+      </div>`;
+  }
+
+  function renderPassiveList(list) {
+    if (!list || !list.length) return "";
+    return `<ul class="st-passive-list">${list.map((p) => `
+      <li>
+        <div class="st-passive-head"><strong>${escapeHtml(p.name)}</strong></div>
+        <p class="st-passive-effect">${escapeHtml(p.effect)}</p>
+      </li>`).join("")}</ul>`;
+  }
+
+  function renderPobPassives(stage) {
+    const P = stage.pobPassives;
+    if (!P) return "";
+    const statList = (stats) => stats && stats.length
+      ? `<span class="st-stat-line">${stats.map(escapeHtml).join(" · ")}</span>` : "";
+    const keys = (P.keystone || []).map((p) => `
+      <div class="st-key-card">
+        <div class="st-key-name">${escapeHtml(p.ko)}<span class="en-term">(${escapeHtml(p.en)})</span></div>
+        ${statList(p.stats)}
+      </div>`).join("");
+    const asc = (P.ascendancy || []).map((p) => `
+      <li><strong>${escapeHtml(p.ko)}</strong><span class="en-term">(${escapeHtml(p.en)})</span>
+      ${statList(p.stats)}</li>`).join("");
+    const notables = (P.notable || []).map((p) => `
+      <li><strong>${escapeHtml(p.ko || p.en)}</strong>${p.ko ? `<span class="en-term">(${escapeHtml(p.en)})</span>` : ""}
+      ${statList(p.stats)}</li>`).join("");
+    return `
+      <div class="st-passive-pob">
+        ${keys ? `<div class="st-key-row">${keys}</div>` : ""}
+        ${asc ? `<details class="st-details" open><summary>전직 노드 ${P.ascendancy.length}개</summary><ul class="st-mini-list">${asc}</ul></details>` : ""}
+        ${notables ? `<details class="st-details" open><summary>주요 패시브 ${P.notable.length}개</summary><ul class="st-mini-list">${notables}</ul></details>` : ""}
+      </div>`;
+  }
+
+  function renderPassiveSection(stage) {
+    const narrativePassives = stage.passives && stage.passives.length ? `
+      <div class="st-sub">
+        <h4 class="st-group-title">이 구간에서 찍는 패시브</h4>
+        <ul class="st-passive-list">${stage.passives.map((p) => `
+          <li><div class="st-passive-head"><strong>${escapeHtml(p.name)}</strong></div>
+          <p class="st-passive-effect">${escapeHtml(p.effect)}</p></li>`).join("")}</ul>
+      </div>` : "";
+    const pob = stage.pobPassives ? `
+      <div class="st-sub">
+        <h4 class="st-group-title">POB ${stage.pob}에 찍힌 패시브</h4>
+        ${renderPobPassives(stage)}
+        <p class="st-note">전체 트리 그림과 순서는 아래 <a class="text-link" href="#passive-tree">패시브 트리</a> 구역에 있습니다.</p>
+      </div>` : "";
+    return `
+      <div class="st-section" data-section="passives">
+        <h3 class="st-section-title"><span>패시브</span></h3>
+        ${narrativePassives}
+        ${pob}
+      </div>`;
+  }
+
+  function renderGearSection(stage) {
+    const gear = (stage.gear || []).map((g) => `
+      <div class="st-gear-item">
+        <strong class="st-gear-slot">${escapeHtml(g.slot)}</strong>
+        <p>${escapeHtml(g.text)}</p>
+      </div>`).join("");
+    const uniques = (stage.pobUniques || []).map((u) => `
+      <li class="st-unique">
+        <span class="unique-name">${u.ko ? escapeHtml(u.ko) : escapeHtml(u.en)}${u.ko ? `<span class="en-term">(${escapeHtml(u.en)})</span>` : ""}</span>
+        <span class="st-unique-base">${u.baseKo ? `${escapeHtml(u.baseKo)}(<span class="en-inline">${escapeHtml(u.baseEn)}</span>)` : escapeHtml(u.baseEn)}${u.ko ? "" : ` <span class="st-chip-tag">한글명 미확인</span>`}</span>
+      </li>`).join("");
+    return `
+      <div class="st-section" data-section="gear">
+        <h3 class="st-section-title"><span>장비</span>
+          <a class="text-link" href="#gear">부위별 옵션 우선순위 보기 ↓</a></h3>
+        ${gear}
+        ${uniques ? `
+        <div class="st-sub">
+          <h4 class="st-group-title">POB ${stage.pob} 착용 고유 장비</h4>
+          <ul class="st-unique-list">${uniques}</ul>
+          <p class="st-note">POB XML에서 읽은 고유 장비만 표시합니다. 나머지 부위는 희귀 장비입니다.</p>
+        </div>` : ""}
+      </div>`;
+  }
+
+  function renderGameplaySection(stage) {
+    const combat = (stage.combat || []).map((line, i) => `
+      <div class="rotation-item"><span class="rot-num">${i + 1}</span><div>${escapeHtml(line)}</div></div>`).join("");
+    const checks = stageChecks(stage).map((item, idx) => {
+      const key = `${stage.id}-${idx}`;
+      const done = Boolean(checkedMap[key]);
+      return `
+        <label class="check-item ${done ? "done" : ""}">
+          <input type="checkbox" data-check-key="${key}" ${done ? "checked" : ""} />
+          <span class="check-text">${escapeHtml(item)}</span>
+        </label>`;
+    }).join("");
+    return `
+      <div class="st-section" data-section="gameplay">
+        <h3 class="st-section-title"><span>전투 순서 · 완료 체크</span></h3>
+        <div class="st-two-col">
+          ${combat ? `<div><h4 class="st-group-title">전투 순서</h4><div class="rotation-steps">${combat}</div></div>` : ""}
+          <div>
+            <h4 class="st-group-title">이 구간 완료 체크</h4>
+            <div class="checklist">${checks}</div>
           </div>
-          <div class="gem-chips">
-            ${setup.gems
-              .map(
-                (gem, idx) => `
-                ${idx > 0 ? `<span class="gem-plus">${setup.standalone ? "·" : "+"}</span>` : ""}
-                <span class="gem-chip ${gem.type} ${gem.main ? "main" : ""}">${formatTerms(gem.name)}</span>
-              `
-              )
-              .join("")}
-          </div>
-          <p class="gem-note">${formatTerms(setup.note)}</p>
         </div>
-      `
-      )
-      .join("");
+        ${stage.tip ? `<div class="tip-box" style="margin-top:14px;"><strong>구간 팁:</strong> ${escapeHtml(stage.tip)}</div>` : ""}
+      </div>`;
+  }
 
-    const rotationHtml = step.rotation
-      .map(
-        (line, idx) => `
-        <div class="rotation-item">
-          <span class="rot-num">${idx + 1}</span>
-          <div>${formatTerms(line)}</div>
+  function renderStagePanel() {
+    const stage = STAGES[activeStageIndex];
+    const panel = document.getElementById("stagePanel");
+    if (!stage) {
+      panel.innerHTML = "<p>구간 데이터를 불러오지 못했습니다.</p>";
+      return;
+    }
+    const filterBtn = (id, label) => `
+      <button type="button" class="seg-btn ${stageFilter === id ? "active" : ""}" data-stage-filter="${id}">${label}</button>`;
+    panel.innerHTML = `
+      <div class="st-banner">
+        <div class="st-banner-top">
+          <span class="pill pill-lavender">${escapeHtml(stage.tab)}</span>
+          <span class="pill pill-sage">${escapeHtml(stage.level)}</span>
+          ${stage.pob ? `<a class="pill pill-pob" href="https://poe.ninja/poe2/pob/${stage.pob}" target="_blank" rel="noopener noreferrer">POB ${stage.pob} ↗</a>` : ""}
         </div>
-      `
-      )
-      .join("");
-
-    const stageGearHtml = (step.stageGear || [])
-      .map(
-        (sg) => `
-        <div class="stage-gear-item">
-          <div class="stage-gear-top">
-            <span class="stage-gear-slot">${formatTerms(sg.slot)}</span>
-            <a class="btn-trade" href="${buildTradeUrl(sg.trade)}" target="_blank" rel="noopener noreferrer">
-              🛒 ${sg.tradeLabel} ↗
-            </a>
-          </div>
-          <p class="stage-gear-desc">${formatTerms(sg.desc)}</p>
-        </div>
-      `
-      )
-      .join("");
-
-    const passiveHtml = step.passiveFocus
-      .map((line) => `<li>${formatTerms(line)}</li>`)
-      .join("");
-
-    const checklistHtml = step.checklist
-      .map((item, idx) => {
-        const key = `${step.id}-${idx}`;
-        const isDone = Boolean(checkedMap[key]);
-        return `
-          <label class="check-item ${isDone ? "done" : ""}">
-            <input type="checkbox" data-check-key="${key}" ${isDone ? "checked" : ""} />
-            <span class="check-text">${formatTerms(item)}</span>
-          </label>
-        `;
-      })
-      .join("");
-
-    const targetsHtml = (step.targets || [])
-      .map(
-        (t) => `
-        <div class="target-chip">
-          <span class="target-label">${t.label}</span>
-          <span class="target-val">${formatTerms(t.value)}</span>
-        </div>
-      `
-      )
-      .join("");
-
-    container.innerHTML = `
-      <div class="step-summary-banner">
-        <div class="hero-eyebrow" style="margin-bottom:0;">
-          <span class="pill pill-lavender">${step.shortLabel}</span>
-          <span class="pill pill-sage">${step.levelRange}</span>
-        </div>
-        <h3>${formatTerms(step.title)}</h3>
-        <p>${formatTerms(step.summary)}</p>
-        ${targetsHtml ? `<div class="step-targets-grid">${targetsHtml}</div>` : ""}
+        <h3>${escapeHtml(stage.title)}</h3>
+        <p>${escapeHtml(stage.summary)}</p>
+        <ul class="st-goals">${(stage.goals || []).map((g) => `<li>${escapeHtml(g)}</li>`).join("")}</ul>
+        <p class="st-source">${escapeHtml(stage.source || stage.pobNote || "")}</p>
       </div>
-
-      <div class="step-panel" style="margin-top:18px;">
-        <div class="step-col">
-          <div class="card">
-            <h3 class="card-title">스킬 젬 &amp; 보조 젬 링크</h3>
-            <div class="gem-group-list">${gemSetupsHtml}</div>
-          </div>
-
-          <div class="card">
-            <h3 class="card-title">전투 사이클 &amp; 운용법</h3>
-            <div class="rotation-steps">${rotationHtml}</div>
-          </div>
-        </div>
-
-        <div class="step-col">
-          <div class="card">
-            <h3 class="card-title">단계 완료 체크리스트</h3>
-            <p class="mini-desc" style="margin-top:4px;">항목을 클릭해 현재 진행 상황을 기록하세요.</p>
-            <div class="checklist">${checklistHtml}</div>
-          </div>
-
-          <div class="card">
-            <h3 class="card-title">이 구간 장비 교체 &amp; 거래소 구매</h3>
-            <p class="mini-desc" style="margin-top:4px;">버튼을 누르면 현재 선택한 리그(${selectedLeague})의 공식 PoE2 거래소 검색으로 바로 이동합니다.</p>
-            <div class="stage-gear-list">${stageGearHtml}</div>
-          </div>
-
-          <div class="card">
-            <h3 class="card-title">패시브 트리 &amp; 스펙 중점</h3>
-            <ul class="clean-list">${passiveHtml}</ul>
-          </div>
-
-          <div class="tip-box">
-            <strong>💡 구간 핵심 팁:</strong> ${formatTerms(step.tip)}
-          </div>
-        </div>
+      <div class="seg-tabs st-filter" role="tablist" aria-label="구간 내용 필터">
+        ${filterBtn("all", "한눈에")}
+        ${filterBtn("gems", "젬")}
+        ${filterBtn("passives", "패시브")}
+        ${filterBtn("gear", "장비")}
+        ${filterBtn("gameplay", "전투·체크")}
+      </div>
+      <div class="st-sections ${stageFilter === "all" ? "show-all" : ""}">
+        ${renderGemSection(stage)}
+        ${renderPassiveSection(stage)}
+        ${renderGearSection(stage)}
+        ${renderGameplaySection(stage)}
       </div>
     `;
 
-    container.querySelectorAll('input[type="checkbox"]').forEach((checkbox) => {
+    panel.querySelectorAll("[data-stage-filter]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        stageFilter = btn.dataset.stageFilter;
+        try { localStorage.setItem(STAGE_FILTER_KEY, stageFilter); } catch {}
+        renderStagePanel();
+      });
+    });
+    panel.querySelectorAll('input[type="checkbox"]').forEach((checkbox) => {
       checkbox.addEventListener("change", (e) => {
-        const key = e.target.dataset.checkKey;
-        checkedMap[key] = e.target.checked;
+        checkedMap[e.target.dataset.checkKey] = e.target.checked;
         saveChecklist();
         e.target.closest(".check-item").classList.toggle("done", e.target.checked);
-        renderStepperTabs();
         updateProgress();
       });
+    });
+    applyStageFilter();
+  }
+
+  function applyStageFilter() {
+    const wrap = document.querySelector(".st-sections");
+    if (!wrap) return;
+    wrap.querySelectorAll(".st-section").forEach((el) => {
+      el.classList.toggle("st-hidden", stageFilter !== "all" && el.dataset.section !== stageFilter);
     });
   }
 
@@ -631,7 +732,7 @@
         try {
           localStorage.setItem(LEAGUE_STORAGE_KEY, selectedLeague);
         } catch {}
-        renderStepContent();
+        renderStagePanel();
         renderGear();
         showToast(`거래소 리그가 "${selectedLeague}"(으)로 변경되었습니다.`);
       });
@@ -649,10 +750,9 @@
     document.getElementById("resetChecklistBtn").addEventListener("click", () => {
       checkedMap = {};
       saveChecklist();
-      renderStepperTabs();
-      renderStepContent();
+      renderStagePanel();
       updateProgress();
-      showToast("단계별 체크리스트가 초기화되었습니다.");
+      showToast("구간 체크리스트가 초기화되었습니다.");
     });
 
     document.getElementById("gearFilterTabs").querySelectorAll(".seg-btn").forEach((btn) => {
@@ -691,8 +791,8 @@
 
   // Init
   renderRatings();
-  renderStepperTabs();
-  renderStepContent();
+  renderStageRail();
+  renderStagePanel();
   renderPassiveTabs();
   renderPassiveRoute();
   renderAscendancy();
