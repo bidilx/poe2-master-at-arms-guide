@@ -52,6 +52,39 @@
     return `https://www.pathofexile.com/trade2/search/poe2/${encodeURIComponent(selectedLeague)}?q=${encodeURIComponent(JSON.stringify(payload))}`;
   }
 
+  // Trade search for the crafting base (magic gloves/amulet with +1 melee skills, ilvl<=35, no life)
+  function buildCraftTradeUrl(q) {
+    if (!q) return `https://www.pathofexile.com/trade2/search/poe2/${encodeURIComponent(selectedLeague)}`;
+    const payload = {
+      query: {
+        status: { option: "online" },
+        stats: [
+          { type: "and", filters: [{ id: "explicit.stat_9187492", value: { min: q.meleeLevel || 1 } }] }
+        ],
+        filters: {
+          type_filters: {
+            filters: {
+              category: { option: q.category },
+              rarity: { option: q.rarity },
+              ilvl: { max: q.ilvlMax }
+            }
+          },
+          misc_filters: { filters: { fractured_item: { option: "false" } } }
+        }
+      },
+      sort: { price: "asc" }
+    };
+    if (q.excludeLife) {
+      payload.query.stats.push({ type: "not", filters: [{ id: "explicit.stat_3299347043" }] });
+    }
+    return `https://www.pathofexile.com/trade2/search/poe2/${encodeURIComponent(selectedLeague)}?q=${encodeURIComponent(JSON.stringify(payload))}`;
+  }
+
+  function buildCurrencyTradeUrl(typeName) {
+    const payload = { query: { status: { option: "online" }, type: typeName }, sort: { price: "asc" } };
+    return `https://www.pathofexile.com/trade2/search/poe2/${encodeURIComponent(selectedLeague)}?q=${encodeURIComponent(JSON.stringify(payload))}`;
+  }
+
   function escapeHtml(value) {
     return String(value == null ? "" : value)
       .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
@@ -673,6 +706,85 @@
       .join("");
   }
 
+  // 6.5 Render Crafting Section
+  function renderCraft() {
+    const wrap = document.getElementById("craftContent");
+    if (!wrap || !data.craft) return;
+    const c = data.craft;
+    const tradeLink = (url, label) =>
+      `<a class="btn-trade" href="${url}" target="_blank" rel="noopener noreferrer">${label} ↗</a>`;
+
+    const mats = c.materials
+      .map(
+        (m) => `
+        <article class="gear-card">
+          <div class="gear-head">
+            <h3 class="gear-slot">${escapeHtml(m.ko)}<span class="en-term">(${escapeHtml(m.en)})</span></h3>
+          </div>
+          <p class="mini-desc">${escapeHtml(m.use)}</p>
+          <div class="gear-footer">
+            <span class="gear-trade-hint">${escapeHtml(m.price)}</span>
+            ${tradeLink(buildCurrencyTradeUrl(m.en), "🛒 거래소 검색")}
+          </div>
+        </article>`
+      )
+      .join("");
+
+    const steps = c.steps
+      .map(
+        (st, i) => `
+        <div class="rotation-item">
+          <span class="rot-num">${i + 1}</span>
+          <div><strong>${escapeHtml(st.title)}</strong><br />${escapeHtml(st.body)}</div>
+        </div>`
+      )
+      .join("");
+
+    wrap.innerHTML = `
+      <div class="tip-box"><strong>왜 이 방법이 싼가:</strong> ${escapeHtml(c.why)}</div>
+
+      <div class="card craft-card">
+        <h3 class="card-title">필요한 재료</h3>
+        <div class="gear-grid craft-grid">${mats}</div>
+      </div>
+
+      <div class="card craft-card">
+        <h3 class="card-title">장갑 만드는 순서</h3>
+        <div class="rotation-steps">${steps}</div>
+      </div>
+
+      <div class="craft-two-col">
+        <div class="card craft-card">
+          <h3 class="card-title">재료 검색 (거래소)</h3>
+          <div class="craft-search-row">
+            <span>장갑 · 마법 등급 · 아이템 레벨 최대 35 · 모든 근접 스킬 젬 레벨 +1 · 생명력 제외 · 분열 제외</span>
+            ${tradeLink(buildCraftTradeUrl(c.trades.gloves), "🛒 장갑 검색")}
+          </div>
+          <div class="craft-search-row">
+            <span>목걸이 · 마법 등급 · 아이템 레벨 최대 35 · 모든 근접 스킬 젬 레벨 +1 · 생명력 제외 · 분열 제외</span>
+            ${tradeLink(buildCraftTradeUrl(c.trades.amulet), "🛒 목걸이 검색")}
+          </div>
+        </div>
+        <div class="card craft-card">
+          <h3 class="card-title">알아 둘 규칙</h3>
+          <ul class="clean-list">${c.rules.map((r) => `<li>${escapeHtml(r)}</li>`).join("")}</ul>
+        </div>
+      </div>
+
+      <div class="tip-box">
+        <strong>주의:</strong>
+        <ul class="clean-list" style="margin:8px 0 0;">${c.cautions.map((r) => `<li>${escapeHtml(r)}</li>`).join("")}</ul>
+      </div>
+
+      <div class="card craft-card">
+        <h3 class="card-title">목걸이도 같은 방법</h3>
+        <p class="mini-desc">${escapeHtml(c.amuletNote)}</p>
+      </div>
+
+      <p class="st-source">출처: <a class="text-link" href="${escapeHtml(c.source.video)}" target="_blank" rel="noopener noreferrer">${escapeHtml(c.source.videoTitle)}</a> · ${escapeHtml(c.source.channel)} · ${escapeHtml(c.source.date)} · ${escapeHtml(c.source.note)}</p>
+    `;
+  }
+
   // 7. Render Glossary
   function renderGlossary() {
     const tbody = document.getElementById("glossaryBody");
@@ -706,7 +818,8 @@
       support: "pill-peach",
       spirit: "pill-sky",
       notable: "pill-amber",
-      keystone: "pill-sage"
+      keystone: "pill-sage",
+      craft: "pill-sky"
     };
 
     tbody.innerHTML = filtered
@@ -734,6 +847,7 @@
         } catch {}
         renderStagePanel();
         renderGear();
+        renderCraft();
         showToast(`거래소 리그가 "${selectedLeague}"(으)로 변경되었습니다.`);
       });
     }
@@ -797,6 +911,7 @@
   renderPassiveRoute();
   renderAscendancy();
   renderGear();
+  renderCraft();
   renderGlossary();
   updateProgress();
   bindEvents();
