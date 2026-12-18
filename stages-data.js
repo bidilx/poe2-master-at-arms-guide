@@ -3777,5 +3777,2328 @@ window.POE2_STAGES = [
         "verified": true
       }
     ]
+  },
+  {
+    "id": "lv93",
+    "tab": "3차 · 묠니르",
+    "level": "Lv.93",
+    "title": "실제 POB 2ec8a · 묠니르 한손 원소 철퇴",
+    "summary": "투별이 12월 17일 공개한 3차 빌드업 POB입니다. 무기를 한손 묠니르(Mjolner)로 바꾸고 거인의 피를 빼는 대신 지능 노드로 요구치를 맞춰, 천둥신의 진노를 자동 발동시키는 원소 피해 중심으로 방향을 틉니다.",
+    "pob": "2ec8a",
+    "pobNote": "poe.ninja POB 2ec8a · Lv.93 · 2026-12-17 영상 '묠니르 사용하는 마엣암 산산조각 빌드' 설명란",
+    "goals": [
+      "한손 묠니르(Mjolner) + 체르노보그의 기둥 · 거인의 피(Giant's Blood) 해제",
+      "천둥신의 진노(Thundergod's Wrath)에 원소 약화(Elemental Weakness) 저주 연결",
+      "칼날 도관(Blade Conduit)으로 확정 감전 → 자극(Innervate) · 번개 노출(Lightning Exposure)",
+      "방어구 파괴자 대신 교전(Engage) · 흘려보내기(Parry) 디버프 운용"
+    ],
+    "passives": [],
+    "gear": [
+      {
+        "slot": "무기",
+        "text": "묠니르(Mjolner) — 룬숙련 고통 곤봉 고유. 한손 철퇴를 쥐고 방패와 함께 듭니다. POB 기준 천둥신의 진노가 Lv.14라 완벽한 주얼러 오브로 6링크를 늘립니다."
+      },
+      {
+        "slot": "방패 · 갑옷",
+        "text": "체르노보그의 기둥(Chernobog's Pillar)과 실용주의(Pragmatism). 실용주의는 호신부를 쓸 수 없는 대신 호신부 슬롯이 늘고 야생 보너스를 받습니다."
+      },
+      {
+        "slot": "머리 · 목걸이 · 부적",
+        "text": "목 죄이는 명령(Constricting Command) — 포위 판정에 필요한 적 수를 4 줄입니다. 운명의 저항(Defiance of Destiny), 산맥의 숨결(Breath of the Mountains, 10초마다 권능 충전 1개)."
+      },
+      {
+        "slot": "보조 무기 세트",
+        "text": "초록엄니(Greentusk, 성역 칼날)를 세트 III에 들고 교전(Engage) → 흘려보내기(Parry)로 적이 받는 피해를 늘립니다(영상 기준 약 109%)."
+      }
+    ],
+    "combat": [
+      "맵핑: 산산조각으로 정리하고 지면 분쇄를 깔아 두는 흐름은 이전과 같습니다.",
+      "보스: 칼날 도관을 목표 지점에 깔아 감전 지대를 만들고 → 지면 분쇄 → 산산조각.",
+      "칼날 도관 자체는 딜용이 아니라 자극 보조를 켜는 용도입니다. 우주의 영사(Astral Projection)로 목표 지점에 시전해 확정 감전을 만들고, 감전 지대 위의 적에게 번개 노출까지 묻힙니다.",
+      "돌진(함성)은 사나운 포효 한 개만 켭니다. 동물 자세에서는 다른 함성을 끼면 사나운 포효가 그 젬으로 바뀝니다."
+    ],
+    "checks": [
+      "POB 2ec8a 열어 무기 세트별 젬 배치 확인 (천둥신의 진노는 세트 I, 칼날 도관·교전은 세트 III)",
+      "천둥신의 진노 Lv.14 · 보조 5개로 6링크 확인",
+      "목 죄이는 명령의 '필요 적 수 −4' 확인 — −3이면 보스전에서 효과가 없습니다",
+      "실용주의 착용 시 호신부를 못 쓰는 대신 산맥의 숨결 야생 보너스로 권능 충전을 챙기는지 확인",
+      "변함없는 자세(Unwavering Stance)와 체력·지능 요구치 확인"
+    ],
+    "tip": "묠니르는 지능 요구치가 높습니다. 투별은 거인의 피를 빼고 힘으로 갈 노드를 지능으로 돌려 요구치를 맞췄다고 설명했습니다. 급하게 따라오면 딜이 안 나오니, 장비가 준비될 때까지는 양손 철퇴 POB를 유지하는 편이 좋다고 말합니다.",
+    "pobLevel": 93,
+    "pobLinks": [
+      {
+        "group": "무기 세트 I",
+        "links": [
+          {
+            "title": "철퇴 타격(Mace Strike)",
+            "level": 20,
+            "enabled": true,
+            "gems": [
+              {
+                "ko": "철퇴 타격",
+                "en": "Mace Strike",
+                "verified": true,
+                "level": 20,
+                "main": true
+              },
+              {
+                "ko": "근접 전투 I 보조",
+                "en": "Close Combat I",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "묵직한 휘두르기 보조",
+                "en": "Heavy Swing",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "중량 보조",
+                "en": "Heft",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "거역 II 보조",
+                "en": "Defy II",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "꿰뚫는 칼날 III 보조",
+                "en": "Impaling Blade III",
+                "verified": true,
+                "level": 1,
+                "main": false
+              }
+            ]
+          },
+          {
+            "title": "천둥신의 진노(Thundergod's Wrath)",
+            "level": 14,
+            "enabled": true,
+            "gems": [
+              {
+                "ko": "천둥신의 진노",
+                "en": "Thundergod's Wrath",
+                "verified": true,
+                "level": 14,
+                "main": true
+              },
+              {
+                "ko": "원소 약화",
+                "en": "Elemental Weakness",
+                "verified": true,
+                "level": 16,
+                "main": false
+              },
+              {
+                "ko": "고조된 저주 보조",
+                "en": "Heightened Curse",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "집중된 저주 보조",
+                "en": "Focused Curse",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "연속 주문 보조",
+                "en": "Spell Cascade",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "범위 확대 II 보조",
+                "en": "Magnified Area II",
+                "verified": true,
+                "level": 1,
+                "main": false
+              }
+            ]
+          },
+          {
+            "title": "방패 들기(Raise Shield)",
+            "level": 20,
+            "enabled": true,
+            "gems": [
+              {
+                "ko": "방패 들기",
+                "en": "Raise Shield",
+                "verified": true,
+                "level": 20,
+                "main": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "group": "무기 세트 II",
+        "links": [
+          {
+            "title": "철퇴 타격(Mace Strike)",
+            "level": 20,
+            "enabled": true,
+            "gems": [
+              {
+                "ko": "철퇴 타격",
+                "en": "Mace Strike",
+                "verified": true,
+                "level": 20,
+                "main": true
+              },
+              {
+                "ko": "지속시간 연장 II 보조",
+                "en": "Prolonged Duration II",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "운율 보조",
+                "en": "Cadence",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "고조된 충전 보조",
+                "en": "Heightened Charges",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "빠른 공격 II 보조",
+                "en": "Rapid Attacks II",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "영속적인 충전 보조",
+                "en": "Perpetual Charge",
+                "verified": true,
+                "level": 1,
+                "main": false
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "group": "공용 (세트 I·II·III)",
+        "links": [
+          {
+            "title": "검은 근위대의 칼날(Blades of the Blackguard)",
+            "level": 20,
+            "enabled": true,
+            "gems": [
+              {
+                "ko": "검은 근위대의 칼날",
+                "en": "Blades of the Blackguard",
+                "verified": true,
+                "level": 20,
+                "main": true
+              },
+              {
+                "ko": "자극하는 칼날 II 보조",
+                "en": "Galvanising Blades II",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "근접 전투 II 보조",
+                "en": "Close Combat II",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "마무리 타격 II 보조",
+                "en": "Culling Strike II",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "중량 보조",
+                "en": "Heft",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "묵직한 휘두르기 보조",
+                "en": "Heavy Swing",
+                "verified": true,
+                "level": 1,
+                "main": false
+              }
+            ]
+          },
+          {
+            "title": "사나운 포효(Ferocious Roar)",
+            "level": 18,
+            "enabled": true,
+            "gems": [
+              {
+                "ko": "사나운 포효",
+                "en": "Ferocious Roar",
+                "verified": true,
+                "level": 18,
+                "main": true
+              },
+              {
+                "ko": "재사용 대기시간 회복 II 보조",
+                "en": "Cooldown Recovery II",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "메아리치는 함성 보조",
+                "en": "Echoing Cry",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "지옥불의 강화 보조",
+                "en": "Infernal Empowerment",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "효율 II 보조",
+                "en": "Efficiency II",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "우루크의 제련 보조",
+                "en": "Uruk's Smelting",
+                "verified": true,
+                "level": 1,
+                "main": false
+              }
+            ]
+          },
+          {
+            "title": "재의 전령(Herald of Ash)",
+            "level": 18,
+            "enabled": true,
+            "gems": [
+              {
+                "ko": "재의 전령",
+                "en": "Herald of Ash",
+                "verified": true,
+                "level": 18,
+                "main": true
+              },
+              {
+                "ko": "원소 병기 II 보조",
+                "en": "Elemental Armament II",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "이글거리는 화염 III 보조",
+                "en": "Searing Flame III",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "범위 확대 II 보조",
+                "en": "Magnified Area II",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "화염 숙련 보조",
+                "en": "Fire Mastery",
+                "verified": true,
+                "level": 1,
+                "main": false
+              }
+            ]
+          },
+          {
+            "title": "압도적인 존재감(Overwhelming Presence)",
+            "level": 18,
+            "enabled": true,
+            "gems": [
+              {
+                "ko": "압도적인 존재감",
+                "en": "Overwhelming Presence",
+                "verified": true,
+                "level": 18,
+                "main": true
+              }
+            ]
+          },
+          {
+            "title": "지옥불 함성(Infernal Cry)",
+            "level": 19,
+            "enabled": true,
+            "gems": [
+              {
+                "ko": "지옥불 함성",
+                "en": "Infernal Cry",
+                "verified": true,
+                "level": 19,
+                "main": true
+              }
+            ]
+          },
+          {
+            "title": "급습(Pounce)",
+            "level": 3,
+            "enabled": true,
+            "gems": [
+              {
+                "ko": "급습",
+                "en": "Pounce",
+                "verified": true,
+                "level": 3,
+                "main": true
+              },
+              {
+                "ko": "빠른 공격 II 보조",
+                "en": "Rapid Attacks II",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "운율 보조",
+                "en": "Cadence",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "죽음의 징표 II 보조",
+                "en": "Mark for Death II",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "상서로운 비탈 보조",
+                "en": "Holy Descent",
+                "verified": true,
+                "level": 1,
+                "main": false
+              }
+            ]
+          },
+          {
+            "title": "검은 근위대의 칼날(Blades of the Blackguard)",
+            "level": 20,
+            "enabled": true,
+            "gems": [
+              {
+                "ko": "검은 근위대의 칼날",
+                "en": "Blades of the Blackguard",
+                "verified": true,
+                "level": 20,
+                "main": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "group": "무기 세트 I·II",
+        "links": [
+          {
+            "title": "지면 분쇄(Earthshatter)",
+            "level": 19,
+            "enabled": true,
+            "gems": [
+              {
+                "ko": "지면 분쇄",
+                "en": "Earthshatter",
+                "verified": true,
+                "level": 19,
+                "main": true
+              },
+              {
+                "ko": "전쟁의 주먹 II 보조",
+                "en": "Fist of War II",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "중량 보조",
+                "en": "Heft",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "거역 II 보조",
+                "en": "Defy II",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "여진 II 보조",
+                "en": "Aftershock II",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "묵직한 휘두르기 보조",
+                "en": "Heavy Swing",
+                "verified": true,
+                "level": 1,
+                "main": false
+              }
+            ]
+          },
+          {
+            "title": "산산조각(Sunder)",
+            "level": 19,
+            "enabled": true,
+            "gems": [
+              {
+                "ko": "산산조각",
+                "en": "Sunder",
+                "verified": true,
+                "level": 19,
+                "main": true
+              },
+              {
+                "ko": "전쟁의 주먹 II 보조",
+                "en": "Fist of War II",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "중량 보조",
+                "en": "Heft",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "거역 II 보조",
+                "en": "Defy II",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "여진 II 보조",
+                "en": "Aftershock II",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "아탈루이의 사혈 보조",
+                "en": "Atalui's Bloodletting",
+                "verified": true,
+                "level": 1,
+                "main": false
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "group": "무기 세트 III",
+        "links": [
+          {
+            "title": "칼날 도관(Blade Conduit)",
+            "level": 9,
+            "enabled": true,
+            "gems": [
+              {
+                "ko": "칼날 도관",
+                "en": "Blade Conduit",
+                "verified": true,
+                "level": 9,
+                "main": true
+              },
+              {
+                "ko": "우주의 영사 보조",
+                "en": "Astral Projection",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "범위 확대 II 보조",
+                "en": "Magnified Area II",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "효력 있는 노출 보조",
+                "en": "Potent Exposure",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "자극 보조",
+                "en": "Innervate",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "번개 노출 보조",
+                "en": "Lightning Exposure",
+                "verified": true,
+                "level": 1,
+                "main": false
+              }
+            ]
+          },
+          {
+            "title": "교전(Engage)",
+            "level": 3,
+            "enabled": true,
+            "gems": [
+              {
+                "ko": "교전",
+                "en": "Engage",
+                "verified": true,
+                "level": 3,
+                "main": true
+              },
+              {
+                "ko": "선대의 부름 II 보조",
+                "en": "Ancestral Call II",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "선대의 우위 보조",
+                "en": "Ancestral Advantage",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "넘치는 충전 II 보조",
+                "en": "Charge Profusion II",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "빠른 공격 II 보조",
+                "en": "Rapid Attacks II",
+                "verified": true,
+                "level": 1,
+                "main": false
+              }
+            ]
+          },
+          {
+            "title": "검 베기(Sword Slash)",
+            "level": 20,
+            "enabled": true,
+            "gems": [
+              {
+                "ko": "검 베기",
+                "en": "Sword Slash",
+                "verified": true,
+                "level": 20,
+                "main": true
+              }
+            ]
+          },
+          {
+            "title": "흘려보내기(Parry)",
+            "level": 20,
+            "enabled": true,
+            "gems": [
+              {
+                "ko": "흘려보내기",
+                "en": "Parry",
+                "verified": true,
+                "level": 20,
+                "main": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "pobPassives": {
+      "keystone": [
+        {
+          "ko": "변함없는 자세",
+          "en": "Unwavering Stance",
+          "stats": [
+            "약한 기절 불가 / 달리는 동안 받는 명중이 강력 기절 축적을 35%만 유발 / 달리기로 얻는 이동 속도 보너스 절반"
+          ],
+          "verified": true
+        }
+      ],
+      "notable": [
+        {
+          "ko": "파괴",
+          "en": "Devastation",
+          "stats": [
+            "30%의 초과 확률로 균열 1개 추가 생성"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "다급한 부름",
+          "en": "Urgent Call",
+          "stats": [
+            "함성 사용 시 생명력 및 마나의 2% 회복",
+            "함성 속도 24% 증가",
+            "함성 재사용 대기시간 회복 속도 18% 증가"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "굽히지 않음",
+          "en": "Unbending",
+          "stats": [
+            "최대 생명력 3% 증가",
+            "최근 4초 이내 적에게 명중한 횟수 1회당 기절 한계치 10% 증가, 최대 100% 증가"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "두개골 타쇄자",
+          "en": "Skullcrusher",
+          "stats": [
+            "강력 기절 상태의 적에게 철퇴로 주는 피해 20% 증폭"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "인도받는 손",
+          "en": "Guided Hand",
+          "stats": [
+            "희귀 또는 고유 적을 강력 기절시키고 4초 내에 사용하는 다음 공격이 선대의 힘으로 증폭",
+            "선대의 힘으로 증폭된 공격으로 주는 피해 30% 증가"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "거대괴수",
+          "en": "Behemoth",
+          "stats": [
+            "최대 생명력 3% 증가",
+            "공격 효과 범위 8% 증가",
+            "직접 사용하는 강타 스킬이 10%의 초과 확률로 여진 유발"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "불협화음",
+          "en": "Cacophony",
+          "stats": [
+            "함성 사용 시 피해 40% 증가",
+            "함성 스킬의 효과 범위 25% 증가"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "불타는 타격",
+          "en": "Burning Strikes",
+          "stats": [
+            "물리 피해의 12%를 추가 화염 피해로 획득"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "준비된 회복",
+          "en": "Readied Recovery",
+          "stats": [
+            "생명력을 흡수하는 동안 피해 20% 증가",
+            "준비 완료 상태인 동안 사용하는 스킬의 흡수량 30% 증가"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "빼앗기",
+          "en": "Reaving",
+          "stats": [
+            "한손 무기 공격 속도 8% 증가",
+            "민첩 +15"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "폭발성 기폭제",
+          "en": "Volatile Catalyst",
+          "stats": [
+            "효과 범위 8% 증가",
+            "재사용 대기시간 회복 속도 10% 증가"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "대지 분쇄",
+          "en": "Split the Earth",
+          "stats": [
+            "직접 사용하는 철퇴 강타 스킬이 20%의 초과 확률로 여진 유발"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "칼날 포획자",
+          "en": "Blade Catcher",
+          "stats": [
+            "치명타 명중을 방어도의 200%로 방어",
+            "힘 +15"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "전술적 후퇴",
+          "en": "Tactical Retreat",
+          "stats": [
+            "포위당한 상태일 때 회피 구르기 거리 +0.5미터",
+            "포위된 상태에서 이동 속도 10% 증가"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "타쇄하는 평결",
+          "en": "Crushing Verdict",
+          "stats": [
+            "공격 속도 5% 감소",
+            "기절 축적 30% 증가",
+            "공격 피해 50% 증가"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "보복",
+          "en": "Reprisal",
+          "stats": [
+            "흘려보내기 디버프 강도 25% 증가"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "집착",
+          "en": "Paranoia",
+          "stats": [
+            "포위 효과 범위 50% 증가"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "근력",
+          "en": "Beef",
+          "stats": [
+            "힘 +25"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "전투의 전율",
+          "en": "Thrill of Battle",
+          "stats": [
+            "포위당한 동안 공격 속도 20% 증가"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "발전하는 고함",
+          "en": "Bolstering Yell",
+          "stats": [
+            "강화된 공격이 주는 피해 30% 증가",
+            "함성 스킬의 효과 범위 30% 증가"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "거인의 고함",
+          "en": "Giants Bellow",
+          "stats": [
+            "함성 지속시간 15% 증가",
+            "직접 사용하는 강타 스킬이 10%의 초과 확률로 여진 유발"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "대규모 발작",
+          "en": "Mass Hysteria",
+          "stats": [
+            "접근해 있는 동료들의 공격 속도 6% 증가",
+            "공격 속도 6% 증가"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "포효하는 함성",
+          "en": "Roaring Cries",
+          "stats": [
+            "함성의 최소 위세 10"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "으르렁거리는 포효",
+          "en": "Guttural Roar",
+          "stats": [
+            "함성 속도 25% 증가",
+            "함성이 적에게 쇠잔 유발",
+            "함성 스킬의 효과 범위 25% 증가"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "격려의 목소리",
+          "en": "Vocal Empowerment",
+          "stats": [
+            "함성이 공격 1회 추가로 강화"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "반향하는 흘려보내기",
+          "en": "Reverberating Parry",
+          "stats": [
+            "흘려보내기 디버프 강도 15% 증가",
+            "흘려보내기 명중 효과 범위 20% 증가"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "파멸",
+          "en": "Ruination",
+          "stats": [
+            "균열이 30%의 초과 확률로 1회 추가 파생"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "꾸짖는 자",
+          "en": "Admonisher",
+          "stats": [
+            "함성 속도 25% 증가",
+            "함성 재사용 대기시간 회복 속도 25% 증가"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "전투의 무아지경",
+          "en": "Battle Trance",
+          "stats": [
+            "격노 최대치 +8"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "귀를 찢는 함성",
+          "en": "Deafening Cries",
+          "stats": [
+            "함성 재사용 대기시간 회복 속도 25% 증가",
+            "최근 4초 이내 함성 사용 횟수 하나당 피해 8% 증가"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "솟구치는 피",
+          "en": "Blood Rush",
+          "stats": [
+            "스킬 속도 6% 증가",
+            "스킬의 마나 소모의 6%가 생명력 소모로 전환"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "전투를 위하여",
+          "en": "For Battle",
+          "stats": [
+            "증폭된 스킬로 최후의 일격 시 8초 동안 맹공 획득"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "물려받은 힘",
+          "en": "Inherited Strength ",
+          "stats": [
+            "함성이 15%의 확률로 공격 3회 추가로 강화"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "손상",
+          "en": "Impair",
+          "stats": [
+            "한손 무기 피해 25% 증가",
+            "공격 명중 시 10%의 확률로 힘줄 절단"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "응혈",
+          "en": "Goring",
+          "stats": [
+            "최대 생명력 3% 증가",
+            "생명력 흡수량 20% 증가"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "파괴",
+          "en": "Devastation",
+          "stats": [
+            "공격 범위 피해 15% 증가",
+            "공격 효과 범위 12% 증가"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "광적인 투사",
+          "en": "Frantic Fighter",
+          "stats": [
+            "포위당한 상태일 때 정확도 30% 감소",
+            "포위당한 동안 공격 피해 100% 증가"
+          ],
+          "verified": true
+        }
+      ],
+      "ascendancy": [
+        {
+          "ko": "바알 유물",
+          "en": "Vaal Artefacts",
+          "stats": [
+            "플레이어가 공격으로 명중하는 대상의 출혈이 10%의 확률로 가중됨",
+            "무기의 능력치 요구사항 30% 감소",
+            "생명력 흡수가 물리 피해 및 화염 피해에 기반하여 회복"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "무기 숙련: 심사숙고",
+          "en": "Weapon Mastery: Consideration",
+          "stats": [
+            "막기 확률 +15%",
+            "정신력 10% 증가",
+            "균열이 100%의 초과 확률로 1회 추가 파생"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "성장기",
+          "en": "Formative Years",
+          "stats": [
+            "젊은 시절에 배운 영리한 재주 선택"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "무기 숙련: 파탄",
+          "en": "Weapon Mastery: Ruin",
+          "stats": [
+            "타격이 방사 피해를 줌",
+            "적 처치 시 영광 1 생성",
+            "함성이 공격 1회 추가로 강화"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "전투의 전통",
+          "en": "Traditions of Combat",
+          "stats": [
+            "문화를 선택하여 그 문화의 패시브 효과를 습득하고 해제"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "무기 숙련: 결의",
+          "en": "Weapon Mastery: Determination",
+          "stats": [
+            "처치 시 접근해 있는 적 위협",
+            "흘려보내기 디버프의 추가 지속시간 +1초",
+            "6초에 1번씩 플레이어의 타격이 흡혈귀의 힘으로 증폭됨"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "다재다능한 대가",
+          "en": "Manifold Master",
+          "stats": [
+            "무기 세트 1개 추가 획득 / 무기 세트 하나당 비용 없이 무기 숙련 1개 선택",
+            "무기의 능력치 요구사항 20% 감소",
+            "패시브 스킬 포인트 6포인트가 무기 세트 패시브 스킬 포인트가 됨"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "방어 방식",
+          "en": "Defensive Styles",
+          "stats": [],
+          "verified": true
+        }
+      ]
+    },
+    "pobUniques": [
+      {
+        "ko": "창백한 군주의 요구",
+        "en": "Pale Sovereign's Demand",
+        "baseKo": "다이아몬드",
+        "baseEn": "Diamond",
+        "verified": true
+      },
+      {
+        "ko": "초록엄니",
+        "en": "Greentusk",
+        "baseKo": "성역 칼날",
+        "baseEn": "Sanctuary Sword",
+        "verified": true
+      },
+      {
+        "ko": "운명의 저항",
+        "en": "Defiance of Destiny",
+        "baseKo": "비취 목걸이",
+        "baseEn": "Jade Amulet",
+        "verified": true
+      },
+      {
+        "ko": "실용주의",
+        "en": "Pragmatism",
+        "baseKo": "마지 판금 갑옷",
+        "baseEn": "Maji Platemail",
+        "verified": true
+      },
+      {
+        "ko": "산맥의 숨결",
+        "en": "Breath of the Mountains",
+        "baseKo": "사파이어 호신부",
+        "baseEn": "Sapphire Charm",
+        "verified": true
+      },
+      {
+        "ko": "체르노보그의 기둥",
+        "en": "Chernobog's Pillar",
+        "baseKo": "검은강철 거대 방패",
+        "baseEn": "Blacksteel Tower Shield",
+        "verified": true
+      },
+      {
+        "ko": "목 죄이는 명령",
+        "en": "Constricting Command",
+        "baseKo": "독사 모자",
+        "baseEn": "Viper Cap",
+        "verified": true
+      },
+      {
+        "ko": "초록엄니",
+        "en": "Greentusk",
+        "baseKo": "성역 칼날",
+        "baseEn": "Sanctuary Sword",
+        "verified": true
+      },
+      {
+        "ko": "피의 요람",
+        "en": "Cradle of Blood",
+        "baseKo": "빈혈 플라스크",
+        "baseEn": "Anemic Flask",
+        "verified": true
+      },
+      {
+        "ko": "묠니르",
+        "en": "Mjolner",
+        "baseKo": "룬숙련 고통 곤봉",
+        "baseEn": "Runemastered Torment Club",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "lv94",
+    "tab": "최신 · 4차",
+    "level": "Lv.94",
+    "title": "실제 POB 2edbc · 분리(Rend) + 격노 보강",
+    "summary": "투별이 12월 18일 공개한 4차 빌드업 POB입니다. 장비는 거의 그대로 두고, 세트 II 주력을 분리(Rend)로 바꾸고 격노(Berserk)를 더하는 등 패시브와 젬을 다듬어 원소 피해와 생존을 함께 올렸습니다.",
+    "pob": "2edbc",
+    "pobNote": "poe.ninja POB 2edbc · Lv.94 · 2026-12-18 영상 '4차 빌드업 가이드' 설명란",
+    "goals": [
+      "세트 II 주력: 철퇴 타격(Mace Strike) → 분리(Rend) — 권능 충전을 소모해 번개 피해 50% 추가",
+      "격노(Berserk) 추가, 함성은 사나운 포효(Ferocious Roar) + 지옥불 함성(Infernal Cry) 조합",
+      "패시브: 연장(Protraction) · 전해지는 전승(Channelled Heritage) · 용서하지 않는(Unforgiving) 추가, 거대괴수(Behemoth) · 불협화음(Cacophony) 제거",
+      "방패를 바꿔 낄 때도 저항 75% 이상 유지 (영상 설명)"
+    ],
+    "passives": [],
+    "gear": [
+      {
+        "slot": "무기 · 방패",
+        "text": "POB 기준 묠니르(Mjolner) + 체르노보그의 기둥(Chernobog's Pillar). 방패를 빼고 쌍수 묠니르를 써도 되지만, 그때는 방패에 있던 화염·카오스 저항을 다른 부위에서 채워야 합니다."
+      },
+      {
+        "slot": "갑옷 · 머리",
+        "text": "실용주의(Pragmatism)와 목 죄이는 명령(Constricting Command). 3차와 같습니다."
+      },
+      {
+        "slot": "목걸이 · 반지",
+        "text": "운명의 저항(Defiance of Destiny). 4차 POB에서는 희귀 목걸이 'Mind Cloak'(Condemned Talisman)이 한 벌 더 있습니다 — 장비 스왑용으로, 영상에서는 저항을 장화·장갑·반지에서 당겨오라고 설명합니다."
+      },
+      {
+        "slot": "주얼",
+        "text": "창백한 군주의 요구(Pale Sovereign's Demand, 다이아몬드). 영상에서는 생명력 태그 아이템이 7개일 때 효과가 커지는 생명력 주얼(바에트)을 나중에 챙길 계획이라고 말합니다."
+      }
+    ],
+    "combat": [
+      "맵핑: 산산조각. 보스: 칼날 도관을 먼저 깔고 지면 분쇄 → 산산조각.",
+      "세트 II는 분리(Rend)로 채워, 권능 충전을 소모한 평타에 번개 피해가 붙게 합니다. 권능 충전은 산맥의 숨결 야생 보너스에서 10초마다 받습니다.",
+      "생명력·마나 흡수는 한 방 피해가 커야 잘 됩니다. 흡수가 잘 안 되면 무기를 더 올리거나 양손 철퇴 구간을 유지하는 편이 낫다고 영상에서 말합니다."
+    ],
+    "checks": [
+      "POB 2edbc 열어 세트 II가 분리(Rend)로 바뀐 것 확인",
+      "격노(Berserk) 장착 확인 — 3차 POB에는 없고 4차에 새로 들어왔습니다",
+      "패시브 3개 추가 · 2개 제거 반영 여부 확인 (노드 193개)",
+      "장비 스왑 후 화염·카오스 저항이 75% 아래로 내려가지 않는지 확인",
+      "전직 노드 구성은 3차와 같습니다 (POB 기준 동일)"
+    ],
+    "tip": "4차는 장비를 새로 늘리기보다 저항·생존을 다듬은 보완 성격입니다. 영상에서는 함성 강화 공격 횟수를 늘리는 사냥꾼의 부적 접두어를 언급했는데, 실용주의는 호신부를 막는 갑옷이라 부적은 POB와 함께 직접 확인하세요.",
+    "pobLevel": 94,
+    "pobLinks": [
+      {
+        "group": "무기 세트 I",
+        "links": [
+          {
+            "title": "철퇴 타격(Mace Strike)",
+            "level": 20,
+            "enabled": true,
+            "gems": [
+              {
+                "ko": "철퇴 타격",
+                "en": "Mace Strike",
+                "verified": true,
+                "level": 20,
+                "main": true
+              },
+              {
+                "ko": "근접 전투 I 보조",
+                "en": "Close Combat I",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "묵직한 휘두르기 보조",
+                "en": "Heavy Swing",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "중량 보조",
+                "en": "Heft",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "거역 II 보조",
+                "en": "Defy II",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "꿰뚫는 칼날 III 보조",
+                "en": "Impaling Blade III",
+                "verified": true,
+                "level": 1,
+                "main": false
+              }
+            ]
+          },
+          {
+            "title": "천둥신의 진노(Thundergod's Wrath)",
+            "level": 14,
+            "enabled": true,
+            "gems": [
+              {
+                "ko": "천둥신의 진노",
+                "en": "Thundergod's Wrath",
+                "verified": true,
+                "level": 14,
+                "main": true
+              },
+              {
+                "ko": "원소 약화",
+                "en": "Elemental Weakness",
+                "verified": true,
+                "level": 16,
+                "main": false
+              },
+              {
+                "ko": "고조된 저주 보조",
+                "en": "Heightened Curse",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "집중된 저주 보조",
+                "en": "Focused Curse",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "연속 주문 보조",
+                "en": "Spell Cascade",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "범위 확대 II 보조",
+                "en": "Magnified Area II",
+                "verified": true,
+                "level": 1,
+                "main": false
+              }
+            ]
+          },
+          {
+            "title": "방패 들기(Raise Shield)",
+            "level": 20,
+            "enabled": true,
+            "gems": [
+              {
+                "ko": "방패 들기",
+                "en": "Raise Shield",
+                "verified": true,
+                "level": 20,
+                "main": true
+              }
+            ]
+          },
+          {
+            "title": "지면 분쇄(Earthshatter)",
+            "level": 19,
+            "enabled": true,
+            "gems": [
+              {
+                "ko": "지면 분쇄",
+                "en": "Earthshatter",
+                "verified": true,
+                "level": 19,
+                "main": true
+              },
+              {
+                "ko": "전쟁의 주먹 II 보조",
+                "en": "Fist of War II",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "중량 보조",
+                "en": "Heft",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "거역 II 보조",
+                "en": "Defy II",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "여진 II 보조",
+                "en": "Aftershock II",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "묵직한 휘두르기 보조",
+                "en": "Heavy Swing",
+                "verified": true,
+                "level": 1,
+                "main": false
+              }
+            ]
+          },
+          {
+            "title": "산산조각(Sunder)",
+            "level": 19,
+            "enabled": true,
+            "gems": [
+              {
+                "ko": "산산조각",
+                "en": "Sunder",
+                "verified": true,
+                "level": 19,
+                "main": true
+              },
+              {
+                "ko": "전쟁의 주먹 II 보조",
+                "en": "Fist of War II",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "중량 보조",
+                "en": "Heft",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "거역 II 보조",
+                "en": "Defy II",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "여진 II 보조",
+                "en": "Aftershock II",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "아탈루이의 사혈 보조",
+                "en": "Atalui's Bloodletting",
+                "verified": true,
+                "level": 1,
+                "main": false
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "group": "무기 세트 II",
+        "links": [
+          {
+            "title": "분리(Rend)",
+            "level": 20,
+            "enabled": true,
+            "gems": [
+              {
+                "ko": "분리",
+                "en": "Rend",
+                "verified": true,
+                "level": 20,
+                "main": true
+              },
+              {
+                "ko": "지속시간 연장 II 보조",
+                "en": "Prolonged Duration II",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "운율 보조",
+                "en": "Cadence",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "고조된 충전 보조",
+                "en": "Heightened Charges",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "빠른 공격 II 보조",
+                "en": "Rapid Attacks II",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "영속적인 충전 보조",
+                "en": "Perpetual Charge",
+                "verified": true,
+                "level": 1,
+                "main": false
+              }
+            ]
+          },
+          {
+            "title": "급습(Pounce)",
+            "level": 3,
+            "enabled": true,
+            "gems": [
+              {
+                "ko": "급습",
+                "en": "Pounce",
+                "verified": true,
+                "level": 3,
+                "main": true
+              },
+              {
+                "ko": "빠른 공격 II 보조",
+                "en": "Rapid Attacks II",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "운율 보조",
+                "en": "Cadence",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "죽음의 징표 II 보조",
+                "en": "Mark for Death II",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "상서로운 비탈 보조",
+                "en": "Holy Descent",
+                "verified": true,
+                "level": 1,
+                "main": false
+              }
+            ]
+          },
+          {
+            "title": "사나운 포효(Ferocious Roar)",
+            "level": 18,
+            "enabled": true,
+            "gems": [
+              {
+                "ko": "사나운 포효",
+                "en": "Ferocious Roar",
+                "verified": true,
+                "level": 18,
+                "main": true
+              },
+              {
+                "ko": "지옥불 함성",
+                "en": "Infernal Cry",
+                "verified": true,
+                "level": 19,
+                "main": false
+              },
+              {
+                "ko": "메아리치는 함성 보조",
+                "en": "Echoing Cry",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "격노하는 함성 보조",
+                "en": "Raging Cry",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "효율 II 보조",
+                "en": "Efficiency II",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "재사용 대기시간 회복 II 보조",
+                "en": "Cooldown Recovery II",
+                "verified": true,
+                "level": 1,
+                "main": false
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "group": "공용 (세트 I·II·III)",
+        "links": [
+          {
+            "title": "검은 근위대의 칼날(Blades of the Blackguard)",
+            "level": 20,
+            "enabled": true,
+            "gems": [
+              {
+                "ko": "검은 근위대의 칼날",
+                "en": "Blades of the Blackguard",
+                "verified": true,
+                "level": 20,
+                "main": true
+              },
+              {
+                "ko": "격노 III 보조",
+                "en": "Rage III",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "중량 보조",
+                "en": "Heft",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "묵직한 휘두르기 보조",
+                "en": "Heavy Swing",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "마무리 타격 II 보조",
+                "en": "Culling Strike II",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "자극하는 칼날 II 보조",
+                "en": "Galvanising Blades II",
+                "verified": true,
+                "level": 1,
+                "main": false
+              }
+            ]
+          },
+          {
+            "title": "광폭(Berserk)",
+            "level": 18,
+            "enabled": true,
+            "gems": [
+              {
+                "ko": "광폭",
+                "en": "Berserk",
+                "verified": true,
+                "level": 18,
+                "main": true
+              }
+            ]
+          },
+          {
+            "title": "재의 전령(Herald of Ash)",
+            "level": 18,
+            "enabled": true,
+            "gems": [
+              {
+                "ko": "재의 전령",
+                "en": "Herald of Ash",
+                "verified": true,
+                "level": 18,
+                "main": true
+              },
+              {
+                "ko": "원소 병기 II 보조",
+                "en": "Elemental Armament II",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "이글거리는 화염 III 보조",
+                "en": "Searing Flame III",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "범위 확대 II 보조",
+                "en": "Magnified Area II",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "화염 숙련 보조",
+                "en": "Fire Mastery",
+                "verified": true,
+                "level": 1,
+                "main": false
+              }
+            ]
+          },
+          {
+            "title": "압도적인 존재감(Overwhelming Presence)",
+            "level": 18,
+            "enabled": true,
+            "gems": [
+              {
+                "ko": "압도적인 존재감",
+                "en": "Overwhelming Presence",
+                "verified": true,
+                "level": 18,
+                "main": true
+              }
+            ]
+          },
+          {
+            "title": "검은 근위대의 칼날(Blades of the Blackguard)",
+            "level": 20,
+            "enabled": true,
+            "gems": [
+              {
+                "ko": "검은 근위대의 칼날",
+                "en": "Blades of the Blackguard",
+                "verified": true,
+                "level": 20,
+                "main": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "group": "무기 세트 III",
+        "links": [
+          {
+            "title": "칼날 도관(Blade Conduit)",
+            "level": 9,
+            "enabled": true,
+            "gems": [
+              {
+                "ko": "칼날 도관",
+                "en": "Blade Conduit",
+                "verified": true,
+                "level": 9,
+                "main": true
+              },
+              {
+                "ko": "우주의 영사 보조",
+                "en": "Astral Projection",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "범위 확대 II 보조",
+                "en": "Magnified Area II",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "효력 있는 노출 보조",
+                "en": "Potent Exposure",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "자극 보조",
+                "en": "Innervate",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "번개 노출 보조",
+                "en": "Lightning Exposure",
+                "verified": true,
+                "level": 1,
+                "main": false
+              }
+            ]
+          },
+          {
+            "title": "교전(Engage)",
+            "level": 3,
+            "enabled": true,
+            "gems": [
+              {
+                "ko": "교전",
+                "en": "Engage",
+                "verified": true,
+                "level": 3,
+                "main": true
+              },
+              {
+                "ko": "선대의 부름 II 보조",
+                "en": "Ancestral Call II",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "선대의 우위 보조",
+                "en": "Ancestral Advantage",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "넘치는 충전 II 보조",
+                "en": "Charge Profusion II",
+                "verified": true,
+                "level": 1,
+                "main": false
+              },
+              {
+                "ko": "빠른 공격 II 보조",
+                "en": "Rapid Attacks II",
+                "verified": true,
+                "level": 1,
+                "main": false
+              }
+            ]
+          },
+          {
+            "title": "검 베기(Sword Slash)",
+            "level": 20,
+            "enabled": true,
+            "gems": [
+              {
+                "ko": "검 베기",
+                "en": "Sword Slash",
+                "verified": true,
+                "level": 20,
+                "main": true
+              }
+            ]
+          },
+          {
+            "title": "흘려보내기(Parry)",
+            "level": 20,
+            "enabled": true,
+            "gems": [
+              {
+                "ko": "흘려보내기",
+                "en": "Parry",
+                "verified": true,
+                "level": 20,
+                "main": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "pobPassives": {
+      "keystone": [
+        {
+          "ko": "변함없는 자세",
+          "en": "Unwavering Stance",
+          "stats": [
+            "약한 기절 불가 / 달리는 동안 받는 명중이 강력 기절 축적을 35%만 유발 / 달리기로 얻는 이동 속도 보너스 절반"
+          ],
+          "verified": true
+        }
+      ],
+      "notable": [
+        {
+          "ko": "파괴",
+          "en": "Devastation",
+          "stats": [
+            "30%의 초과 확률로 균열 1개 추가 생성"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "다급한 부름",
+          "en": "Urgent Call",
+          "stats": [
+            "함성 사용 시 생명력 및 마나의 2% 회복",
+            "함성 속도 24% 증가",
+            "함성 재사용 대기시간 회복 속도 18% 증가"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "굽히지 않음",
+          "en": "Unbending",
+          "stats": [
+            "최대 생명력 3% 증가",
+            "최근 4초 이내 적에게 명중한 횟수 1회당 기절 한계치 10% 증가, 최대 100% 증가"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "두개골 타쇄자",
+          "en": "Skullcrusher",
+          "stats": [
+            "강력 기절 상태의 적에게 철퇴로 주는 피해 20% 증폭"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "인도받는 손",
+          "en": "Guided Hand",
+          "stats": [
+            "희귀 또는 고유 적을 강력 기절시키고 4초 내에 사용하는 다음 공격이 선대의 힘으로 증폭",
+            "선대의 힘으로 증폭된 공격으로 주는 피해 30% 증가"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "전해지는 전승",
+          "en": "Channelled Heritage",
+          "stats": [
+            "선대의 힘으로 증폭된 공격의 효과 범위 30% 증가"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "불타는 타격",
+          "en": "Burning Strikes",
+          "stats": [
+            "물리 피해의 12%를 추가 화염 피해로 획득"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "준비된 회복",
+          "en": "Readied Recovery",
+          "stats": [
+            "생명력을 흡수하는 동안 피해 20% 증가",
+            "준비 완료 상태인 동안 사용하는 스킬의 흡수량 30% 증가"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "용서하지 않는",
+          "en": "Unforgiving",
+          "stats": [
+            "격노 최대치 +4",
+            "기본적으로 상실하는 격노를 20% 더 느리게 상실"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "빼앗기",
+          "en": "Reaving",
+          "stats": [
+            "한손 무기 공격 속도 8% 증가",
+            "민첩 +15"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "폭발성 기폭제",
+          "en": "Volatile Catalyst",
+          "stats": [
+            "효과 범위 8% 증가",
+            "재사용 대기시간 회복 속도 10% 증가"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "대지 분쇄",
+          "en": "Split the Earth",
+          "stats": [
+            "직접 사용하는 철퇴 강타 스킬이 20%의 초과 확률로 여진 유발"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "칼날 포획자",
+          "en": "Blade Catcher",
+          "stats": [
+            "치명타 명중을 방어도의 200%로 방어",
+            "힘 +15"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "전술적 후퇴",
+          "en": "Tactical Retreat",
+          "stats": [
+            "포위당한 상태일 때 회피 구르기 거리 +0.5미터",
+            "포위된 상태에서 이동 속도 10% 증가"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "타쇄하는 평결",
+          "en": "Crushing Verdict",
+          "stats": [
+            "공격 속도 5% 감소",
+            "기절 축적 30% 증가",
+            "공격 피해 50% 증가"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "보복",
+          "en": "Reprisal",
+          "stats": [
+            "흘려보내기 디버프 강도 25% 증가"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "집착",
+          "en": "Paranoia",
+          "stats": [
+            "포위 효과 범위 50% 증가"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "근력",
+          "en": "Beef",
+          "stats": [
+            "힘 +25"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "전투의 전율",
+          "en": "Thrill of Battle",
+          "stats": [
+            "포위당한 동안 공격 속도 20% 증가"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "발전하는 고함",
+          "en": "Bolstering Yell",
+          "stats": [
+            "강화된 공격이 주는 피해 30% 증가",
+            "함성 스킬의 효과 범위 30% 증가"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "거인의 고함",
+          "en": "Giants Bellow",
+          "stats": [
+            "함성 지속시간 15% 증가",
+            "직접 사용하는 강타 스킬이 10%의 초과 확률로 여진 유발"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "대규모 발작",
+          "en": "Mass Hysteria",
+          "stats": [
+            "접근해 있는 동료들의 공격 속도 6% 증가",
+            "공격 속도 6% 증가"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "포효하는 함성",
+          "en": "Roaring Cries",
+          "stats": [
+            "함성의 최소 위세 10"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "으르렁거리는 포효",
+          "en": "Guttural Roar",
+          "stats": [
+            "함성 속도 25% 증가",
+            "함성이 적에게 쇠잔 유발",
+            "함성 스킬의 효과 범위 25% 증가"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "격려의 목소리",
+          "en": "Vocal Empowerment",
+          "stats": [
+            "함성이 공격 1회 추가로 강화"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "반향하는 흘려보내기",
+          "en": "Reverberating Parry",
+          "stats": [
+            "흘려보내기 디버프 강도 15% 증가",
+            "흘려보내기 명중 효과 범위 20% 증가"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "파멸",
+          "en": "Ruination",
+          "stats": [
+            "균열이 30%의 초과 확률로 1회 추가 파생"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "꾸짖는 자",
+          "en": "Admonisher",
+          "stats": [
+            "함성 속도 25% 증가",
+            "함성 재사용 대기시간 회복 속도 25% 증가"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "전투의 무아지경",
+          "en": "Battle Trance",
+          "stats": [
+            "격노 최대치 +8"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "귀를 찢는 함성",
+          "en": "Deafening Cries",
+          "stats": [
+            "함성 재사용 대기시간 회복 속도 25% 증가",
+            "최근 4초 이내 함성 사용 횟수 하나당 피해 8% 증가"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "솟구치는 피",
+          "en": "Blood Rush",
+          "stats": [
+            "스킬 속도 6% 증가",
+            "스킬의 마나 소모의 6%가 생명력 소모로 전환"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "전투를 위하여",
+          "en": "For Battle",
+          "stats": [
+            "증폭된 스킬로 최후의 일격 시 8초 동안 맹공 획득"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "물려받은 힘",
+          "en": "Inherited Strength ",
+          "stats": [
+            "함성이 15%의 확률로 공격 3회 추가로 강화"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "손상",
+          "en": "Impair",
+          "stats": [
+            "한손 무기 피해 25% 증가",
+            "공격 명중 시 10%의 확률로 힘줄 절단"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "응혈",
+          "en": "Goring",
+          "stats": [
+            "최대 생명력 3% 증가",
+            "생명력 흡수량 20% 증가"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "파괴",
+          "en": "Devastation",
+          "stats": [
+            "공격 범위 피해 15% 증가",
+            "공격 효과 범위 12% 증가"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "연장",
+          "en": "Protraction",
+          "stats": [
+            "스킬 효과 지속시간 20% 증가",
+            "적에게 적용되는 피해를 주는 상태 이상의 지속시간 15% 증가"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "광적인 투사",
+          "en": "Frantic Fighter",
+          "stats": [
+            "포위당한 상태일 때 정확도 30% 감소",
+            "포위당한 동안 공격 피해 100% 증가"
+          ],
+          "verified": true
+        }
+      ],
+      "ascendancy": [
+        {
+          "ko": "바알 유물",
+          "en": "Vaal Artefacts",
+          "stats": [
+            "플레이어가 공격으로 명중하는 대상의 출혈이 10%의 확률로 가중됨",
+            "무기의 능력치 요구사항 30% 감소",
+            "생명력 흡수가 물리 피해 및 화염 피해에 기반하여 회복"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "무기 숙련: 심사숙고",
+          "en": "Weapon Mastery: Consideration",
+          "stats": [
+            "막기 확률 +15%",
+            "정신력 10% 증가",
+            "균열이 100%의 초과 확률로 1회 추가 파생"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "성장기",
+          "en": "Formative Years",
+          "stats": [
+            "젊은 시절에 배운 영리한 재주 선택"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "무기 숙련: 파탄",
+          "en": "Weapon Mastery: Ruin",
+          "stats": [
+            "타격이 방사 피해를 줌",
+            "적 처치 시 영광 1 생성",
+            "함성이 공격 1회 추가로 강화"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "전투의 전통",
+          "en": "Traditions of Combat",
+          "stats": [
+            "문화를 선택하여 그 문화의 패시브 효과를 습득하고 해제"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "무기 숙련: 결의",
+          "en": "Weapon Mastery: Determination",
+          "stats": [
+            "처치 시 접근해 있는 적 위협",
+            "흘려보내기 디버프의 추가 지속시간 +1초",
+            "6초에 1번씩 플레이어의 타격이 흡혈귀의 힘으로 증폭됨"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "다재다능한 대가",
+          "en": "Manifold Master",
+          "stats": [
+            "무기 세트 1개 추가 획득 / 무기 세트 하나당 비용 없이 무기 숙련 1개 선택",
+            "무기의 능력치 요구사항 20% 감소",
+            "패시브 스킬 포인트 6포인트가 무기 세트 패시브 스킬 포인트가 됨"
+          ],
+          "verified": true
+        },
+        {
+          "ko": "방어 방식",
+          "en": "Defensive Styles",
+          "stats": [],
+          "verified": true
+        }
+      ]
+    },
+    "pobUniques": [
+      {
+        "ko": "창백한 군주의 요구",
+        "en": "Pale Sovereign's Demand",
+        "baseKo": "다이아몬드",
+        "baseEn": "Diamond",
+        "verified": true
+      },
+      {
+        "ko": "초록엄니",
+        "en": "Greentusk",
+        "baseKo": "성역 칼날",
+        "baseEn": "Sanctuary Sword",
+        "verified": true
+      },
+      {
+        "ko": "운명의 저항",
+        "en": "Defiance of Destiny",
+        "baseKo": "비취 목걸이",
+        "baseEn": "Jade Amulet",
+        "verified": true
+      },
+      {
+        "ko": "실용주의",
+        "en": "Pragmatism",
+        "baseKo": "마지 판금 갑옷",
+        "baseEn": "Maji Platemail",
+        "verified": true
+      },
+      {
+        "ko": "산맥의 숨결",
+        "en": "Breath of the Mountains",
+        "baseKo": "사파이어 호신부",
+        "baseEn": "Sapphire Charm",
+        "verified": true
+      },
+      {
+        "ko": "체르노보그의 기둥",
+        "en": "Chernobog's Pillar",
+        "baseKo": "검은강철 거대 방패",
+        "baseEn": "Blacksteel Tower Shield",
+        "verified": true
+      },
+      {
+        "ko": "목 죄이는 명령",
+        "en": "Constricting Command",
+        "baseKo": "독사 모자",
+        "baseEn": "Viper Cap",
+        "verified": true
+      },
+      {
+        "ko": "초록엄니",
+        "en": "Greentusk",
+        "baseKo": "성역 칼날",
+        "baseEn": "Sanctuary Sword",
+        "verified": true
+      },
+      {
+        "ko": "피의 요람",
+        "en": "Cradle of Blood",
+        "baseKo": "빈혈 플라스크",
+        "baseEn": "Anemic Flask",
+        "verified": true
+      },
+      {
+        "ko": "묠니르",
+        "en": "Mjolner",
+        "baseKo": "룬숙련 고통 곤봉",
+        "baseEn": "Runemastered Torment Club",
+        "verified": true
+      }
+    ]
   }
 ];
