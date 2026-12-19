@@ -755,6 +755,8 @@ window.POE2_STAGES = [
             "title": "야생림의 선물(Wildwood's Gifts)",
             "level": 14,
             "enabled": true,
+            "role": "장비 부여",
+            "note": "스킬 젬이 아니라 고유 투구 '텅 빈 가면(The Hollow Mask)'이 부여하는 스킬입니다. 미가공 젬으로 만들 수 없고, 투구를 착용하면 14레벨로 켜집니다. 주변에 고대 꽃(생명력·마나 플라스크·호신부 충전)을 생성하는 유지형 잔류물 버프입니다.",
             "gems": [
               {
                 "ko": "야생림의 선물",
@@ -1264,7 +1266,7 @@ window.POE2_STAGES = [
       },
       {
         "slot": "투구",
-        "text": "텅 빈 가면(The Hollow Mask) — 깎아낸 가면 고유."
+        "text": "텅 빈 가면(The Hollow Mask) — 깎아낸 가면 고유. 착용하면 야생림의 선물(Wildwood's Gifts) 스킬이 켜집니다. 미가공 젬으로 만드는 스킬이 아니라 장비가 부여하는 스킬입니다."
       }
     ],
     "combat": [
@@ -1425,6 +1427,8 @@ window.POE2_STAGES = [
             "title": "야생림의 선물(Wildwood's Gifts)",
             "level": 15,
             "enabled": true,
+            "role": "장비 부여",
+            "note": "스킬 젬이 아니라 고유 투구 '텅 빈 가면(The Hollow Mask)'이 부여하는 스킬입니다. 미가공 젬으로 만들 수 없고, 투구를 착용하면 15레벨로 켜집니다. 주변에 고대 꽃(생명력·마나 플라스크·호신부 충전)을 생성하는 유지형 잔류물 버프입니다.",
             "gems": [
               {
                 "ko": "야생림의 선물",

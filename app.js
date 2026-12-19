@@ -252,7 +252,7 @@
         <div class="st-link-head">
           <strong class="st-link-title">${escapeHtml(link.title || (gems[0] && gems[0].ko) || "")}</strong>
           ${link.role ? `<span class="st-link-role">${escapeHtml(link.role)}</span>` : ""}
-          ${link.level ? `<span class="st-level-pill">젬 Lv.${link.level}</span>` : ""}
+          ${link.level ? `<span class="st-level-pill">${link.role === "장비 부여" ? "부여" : "젬"} Lv.${link.level}</span>` : ""}
         </div>
         <div class="st-chips">${gemHtml}</div>
         ${link.note ? `<p class="st-note">${escapeHtml(link.note)}</p>` : ""}

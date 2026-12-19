@@ -449,7 +449,7 @@ const STAGES = [
     gear: [
       { slot: "무기", text: "흐림노르의 찬가(Hrimnor's Hymn) — 저렴한 고유 양손 철퇴. 고유 값을 지불하지 않고 쓰기 좋은 구간입니다." },
       { slot: "방패", text: "아르듀라의 문양(Crest of Ardura) — 방울 문양 방패 고유." },
-      { slot: "투구", text: "텅 빈 가면(The Hollow Mask) — 깎아낸 가면 고유." },
+      { slot: "투구", text: "텅 빈 가면(The Hollow Mask) — 깎아낸 가면 고유. 착용하면 야생림의 선물(Wildwood's Gifts) 스킬이 켜집니다. 미가공 젬으로 만드는 스킬이 아니라 장비가 부여하는 스킬입니다." },
     ],
     combat: [
       "맵핑: 산산조각. 보스: 방어구 파괴자 → 대장간 망치 → 함성 → 산산조각.",
@@ -624,6 +624,15 @@ function enrichNarrative(stage) {
   return stage;
 }
 
+/* Skills that POB lists like gems but are granted by an item, not cut from an
+ * uncut gem. Shown with a label and a note so the list is not misleading. */
+const ITEM_GRANTED = {
+  "Wildwood's Gifts": {
+    role: "장비 부여",
+    note: (lv) => `스킬 젬이 아니라 고유 투구 '텅 빈 가면(The Hollow Mask)'이 부여하는 스킬입니다. 미가공 젬으로 만들 수 없고, 투구를 착용하면 ${lv}레벨로 켜집니다. 주변에 고대 꽃(생명력·마나 플라스크·호신부 충전)을 생성하는 유지형 잔류물 버프입니다.`,
+  },
+};
+
 function enrich(stage) {
   if (!stage.pob) return enrichNarrative(stage);
   const p = loadPob(stage.pob);
@@ -639,10 +648,12 @@ function enrich(stage) {
     const label = SET_LABEL[gs.sets.join(",")] || `무기 세트 ${gs.sets.join("+")}`;
     if (!groups.has(label)) groups.set(label, []);
     const primary = gs.gems[0];
+    const granted = ITEM_GRANTED[primary.name];
     groups.get(label).push({
       title: `${gemKo(primary.name) || primary.name}(${primary.name})`,
       level: primary.level,
       enabled: gs.enabled,
+      ...(granted ? { role: granted.role, note: granted.note(primary.level) } : {}),
       gems: gs.gems.map((g, i) => ({
         ko: gemKo(g.name) || g.name + " — 공식 한글명 미확인",
         en: g.name,
