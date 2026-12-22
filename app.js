@@ -109,11 +109,23 @@
   }
 
   const UNIQUE_PATTERNS = [
+    "신념의 망치 거대 대형 망치\\(The Hammer of Faith\\)",
+    "신념의 망치\\(The Hammer of Faith\\)",
     "신앙의 망치\\(The Hammer of Faith\\)",
+    "체르노보그의 기둥 검은강철 거대 방패\\(Chernobog's Pillar\\)",
     "체르노보그의 기둥\\(Chernobog's Pillar\\)",
+    "깊은 심연 골리앗 대헬름\\(Abyssus\\)",
+    "깊은 심연\\(Abyssus\\)",
     "심연의 존재\\(Abyssus\\)",
+    "목 죄이는 명령 독사 모자\\(Constricting Command\\)",
+    "목 죄이는 명령\\(Constricting Command\\)",
     "흐림노르의 찬가 참나무 대망치\\(Hrimnor's Hymn\\)",
-    "흐림노르의 찬가\\(Hrimnor's Hymn\\)"
+    "흐림노르의 찬가\\(Hrimnor's Hymn\\)",
+    "묠니르\\(Mjolner\\)",
+    "실용주의\\(Pragmatism\\)",
+    "운명의 저항\\(Defiance of Destiny\\)",
+    "초록엄니\\(Greentusk[^)]*\\)",
+    "산맥의 숨결\\(Breath of the Mountains[^)]*\\)"
   ];
   const UNIQUE_REGEX = new RegExp(`(${UNIQUE_PATTERNS.join("|")})`, "g");
 
